@@ -1,0 +1,12 @@
+{
+    "logistic_regression": {
+        "macro_f1": 0.971394503747445,
+        "implementation_precision": 1.0,
+        "model_path": "D:\\voice-coding\\intent_ml\\models\\logistic_regression.joblib"
+    },
+    "svm": {
+        "macro_f1": 0.956971975393028,
+        "implementation_precision": 1.0,
+        "model_path": "D:\\voice-coding\\intent_ml\\models\\svm.joblib"
+    }
+}

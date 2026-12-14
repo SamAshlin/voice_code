@@ -1,0 +1,612 @@
+example_id,text,label,group_id
+EXP_0002,"just curious, what happens when an array index goes out of bounds",EXPLANATION,grp_0005
+EXP_0003,Why do we need higher order functions,EXPLANATION,grp_0006
+EXP_0006,Explain the difference between REST and GraphQL,EXPLANATION,grp_0014
+PRO_0006,"for practice, show me a complete solution to reverse a singly linked list",PROBLEM_LEVEL,grp_0016
+EXP_0009,What is the difference between a thread and a process pool?,EXPLANATION,grp_0022
+PRO_0011,Can you write the full Python solution to compress a string using run length encoding?,PROBLEM_LEVEL,grp_0025
+AMB_0008,Break format_name into smaller pieces,AMBIGUOUS,grp_0031
+IMP_0008,Extract the body of the loop in format_name into a new function called find_duplicates,IMPLEMENTATION,grp_0031
+PRO_0016,I need the code for permutations II,PROBLEM_LEVEL,grp_0037
+AMB_0012,Add a factory to Invoice asap,AMBIGUOUS,grp_0039
+IMP_0012,Add a static method filter_records to Invoice that returns a new instance with current set to 60,IMPLEMENTATION,grp_0039
+AMB_0013,Don't hard code how many times the orders loop runs,AMBIGUOUS,grp_0047
+IMP_0013,Change the loop bound from 2 to len(orders) so it no longer uses a fixed count asap,IMPLEMENTATION,grp_0047
+AMB_0015,Tidy the remaining update,AMBIGUOUS,grp_0049
+IMP_0015,Replace remaining = remaining + 1 with remaining += 1,IMPLEMENTATION,grp_0049
+EXP_0018,quick question: teach me how a pointer to a pointer works in C,EXPLANATION,grp_0052
+AMB_0018,Add a factory to Book,AMBIGUOUS,grp_0055
+IMP_0018,Add a static method find_max to Book that returns a new instance with speed set to 2,IMPLEMENTATION,grp_0055
+AMB_0019,Don't hard code how many times the products loop runs,AMBIGUOUS,grp_0056
+IMP_0019,change the loop bound from 60 to len(products) so it no longer uses a fixed count,IMPLEMENTATION,grp_0056
+AMB_0020,please order events properly,AMBIGUOUS,grp_0057
+IMP_0020,i need you to sort events in descending order by the score field,IMPLEMENTATION,grp_0057
+PRO_0021,Show me a complete solution to read an Excel sheet and print rows where the salary is above a threshold,PROBLEM_LEVEL,grp_0058
+EXP_0020,Give me a simple explanation of fine tuning a language model,EXPLANATION,grp_0069
+PRO_0026,I want you to check whether a given number is a sphenic number for me,PROBLEM_LEVEL,grp_0070
+AMB_0027,can you clean up the repeated values in items?,AMBIGUOUS,grp_0072
+IMP_0027,"next, remove duplicates from items by converting it to a set and back to a list",IMPLEMENTATION,grp_0072
+AMB_0030,Make this reusable,AMBIGUOUS,grp_0077
+AMB_0031,just make it match the spec,AMBIGUOUS,grp_0078
+EXP_0021,Explain when to use a stack instead of recursion,EXPLANATION,grp_0089
+AMB_0036,could you make it work like the other module,AMBIGUOUS,grp_0090
+EXP_0022,What are the benefits of using TypeScript over JavaScript?,EXPLANATION,grp_0091
+AMB_0039,can you fix the arguments passed to update_inventory,AMBIGUOUS,grp_0095
+IMP_0036,just swap the order of the distance and index arguments in the call to update_inventory,IMPLEMENTATION,grp_0095
+AMB_0040,Can you help with reservoir sampling?,AMBIGUOUS,grp_0098
+PRO_0038,Can you write the full C++ solution to pick k random items from a stream of unknown length,PROBLEM_LEVEL,grp_0098
+EXP_0023,"hey, what is reservoir sampling",EXPLANATION,grp_0098
+EXP_0024,Explain what a race condition is,EXPLANATION,grp_0099
+AMB_0044,add an exception handler around this file operation,AMBIGUOUS,grp_0105
+EXP_0031,Why do I get 'Cannot add or update a child row: a foreign key constraint fails' in MySQL,EXPLANATION,grp_0123
+PRO_0046,Write the complete C code to create a tiny shell that runs commands and supports cd,PROBLEM_LEVEL,grp_0125
+AMB_0060,Support more input types,AMBIGUOUS,grp_0133
+AMB_0061,Simplify the nested conditions on speed and age,AMBIGUOUS,grp_0135
+IMP_0048,Replace the nested ifs with one if that checks speed > 0 and age > 0,IMPLEMENTATION,grp_0135
+AMB_0064,Pick a better list type in check_password,AMBIGUOUS,grp_0140
+IMP_0050,go ahead and replace the ArrayList of results with a LinkedList in check_password,IMPLEMENTATION,grp_0140
+EXP_0037,Give me an intuition for the learning rate,EXPLANATION,grp_0145
+PRO_0055,Write the complete Go code to build a minesweeper game on the console,PROBLEM_LEVEL,grp_0149
+AMB_0074,just fix the boundary in the distance condition,AMBIGUOUS,grp_0158
+IMP_0059,Change the condition from distance > 500 to distance >= 500,IMPLEMENTATION,grp_0158
+AMB_0076,Optimize the current solution,AMBIGUOUS,grp_0165
+PRO_0067,could you show me a complete solution to build a movie ticket booking system,PROBLEM_LEVEL,grp_0177
+AMB_0081,Modify this section a little,AMBIGUOUS,grp_0182
+PRO_0069,Need a working program to convert a binary tree into its mirror image,PROBLEM_LEVEL,grp_0184
+PRO_0070,Can you rotate an array to the right by k steps?,PROBLEM_LEVEL,grp_0188
+EXP_0048,How is == different from ===,EXPLANATION,grp_0192
+PRO_0074,I need a SQL statement to find the second highest salary from the employees table,PROBLEM_LEVEL,grp_0198
+PRO_0076,I need a JavaScript function to print all the substrings of a string,PROBLEM_LEVEL,grp_0200
+PRO_0078,Need a working program to check whether a password is strong,PROBLEM_LEVEL,grp_0206
+PRO_0079,Generate the complete code for a linked list implementation,PROBLEM_LEVEL,grp_0207
+EXP_0055,What is the meaning of Deadlock found when trying to get lock in MySQL?,EXPLANATION,grp_0217
+AMB_0095,Handle invalid values,AMBIGUOUS,grp_0219
+IMP_0075,Raise a ValueError when the supplied quantity is negative,IMPLEMENTATION,grp_0219
+EXP_0057,"Can you explain this line: setTimeout(() => console.log('hi'), 0)",EXPLANATION,grp_0221
+PRO_0087,"I want you to create a React todo app with add, edit and delete",PROBLEM_LEVEL,grp_0222
+PRO_0089,"for my assignment, show me a complete solution to print an hourglass pattern of stars",PROBLEM_LEVEL,grp_0225
+EXP_0064,Why do I get 'RecursionError: maximum recursion depth exceeded' in Python?,EXPLANATION,grp_0239
+AMB_0098,Improve how the sentence message is built,AMBIGUOUS,grp_0241
+AMB_0102,can you make calculate_total compare the elements of names with each other,AMBIGUOUS,grp_0248
+IMP_0082,Add a nested for loop in calculate_total that compares every pair of elements in names,IMPLEMENTATION,grp_0248
+EXP_0068,How do I decide between SQL and MongoDB for a project,EXPLANATION,grp_0255
+PRO_0099,Solve the container with most water problem,PROBLEM_LEVEL,grp_0256
+PRO_0104,Write the full solution to the subsets LeetCode problem,PROBLEM_LEVEL,grp_0267
+EXP_0073,describe why binary search needs a sorted array,EXPLANATION,grp_0268
+AMB_0110,Change the behaviour for the other case,AMBIGUOUS,grp_0269
+PRO_0105,Solve LeetCode pacific atlantic water flow,PROBLEM_LEVEL,grp_0270
+PRO_0106,Write a JavaScript program to find the peak element in an array asap,PROBLEM_LEVEL,grp_0274
+PRO_0107,Give me the solution for task scheduler,PROBLEM_LEVEL,grp_0275
+PRO_0109,Code a solution to check whether a given number is an Armstrong number,PROBLEM_LEVEL,grp_0281
+AMB_0115,Sort this out,AMBIGUOUS,grp_0284
+AMB_0116,Protect length from changes,AMBIGUOUS,grp_0285
+IMP_0090,Declare length as final in find_max,IMPLEMENTATION,grp_0285
+AMB_0122,Make the lookups in prices faster,AMBIGUOUS,grp_0297
+IMP_0096,Convert prices from a list to a set before the membership checks,IMPLEMENTATION,grp_0297
+EXP_0084,"I don't understand arr[::-1], what does it mean?",EXPLANATION,grp_0311
+PRO_0122,Please build a bus ticket reservation system,PROBLEM_LEVEL,grp_0319
+PRO_0123,alien dictionary leetcode solution in JavaScript,PROBLEM_LEVEL,grp_0320
+AMB_0131,please order queue properly,AMBIGUOUS,grp_0323
+IMP_0105,Sort queue in descending order by the name field thanks,IMPLEMENTATION,grp_0323
+EXP_0088,Can you explain eventual consistency to a beginner?,EXPLANATION,grp_0328
+EXP_0089,"i'm confused, explain how memoization speeds up recursive functions",EXPLANATION,grp_0329
+AMB_0133,make get_user give back its output,AMBIGUOUS,grp_0330
+IMP_0107,return length instead of printing it in get_user,IMPLEMENTATION,grp_0330
+EXP_0090,What does docker run -p 8080:80 nginx do,EXPLANATION,grp_0331
+EXP_0092,Does Python have private variables?,EXPLANATION,grp_0335
+PRO_0125,I need a Java function to build an LRU cache with get and put in constant time,PROBLEM_LEVEL,grp_0338
+EXP_0094,"hey, explain LRU caching",EXPLANATION,grp_0338
+PRO_0126,Show me a complete solution to remove consecutive duplicate characters from a string,PROBLEM_LEVEL,grp_0341
+PRO_0130,Can you create an Express server with a login route that issues a JWT please,PROBLEM_LEVEL,grp_0347
+EXP_0099,"I keep seeing IndexError: list index out of range, what does it actually mean?",EXPLANATION,grp_0353
+AMB_0145,Speed up the students table,AMBIGUOUS,grp_0358
+IMP_0116,Add an index on the last_login column in the CREATE TABLE statement for students,IMPLEMENTATION,grp_0358
+EXP_0104,Explain the difference between an in order traversal and a level order traversal,EXPLANATION,grp_0363
+PRO_0141,I need a C function to find the sum of all left leaves of a binary tree,PROBLEM_LEVEL,grp_0372
+AMB_0153,Limit min_value to a sensible value,AMBIGUOUS,grp_0381
+IMP_0121,"Cap min_value at 15 using min(min_value, 15)",IMPLEMENTATION,grp_0381
+EXP_0108,Explain what list.stream().filter(n -> n % 2 == 0).count() does in Java,EXPLANATION,grp_0382
+PRO_0146,I need a JavaScript function to rotate a matrix by 90 degrees,PROBLEM_LEVEL,grp_0386
+AMB_0158,Add type information to clean_rows asap,AMBIGUOUS,grp_0392
+IMP_0126,Add a list[int] type hint to the names parameter of clean_rows,IMPLEMENTATION,grp_0392
+PRO_0152,Need a working program to check whether a string can be rearranged to form a palindrome,PROBLEM_LEVEL,grp_0399
+IMP_0133,Add a comparison between the current value and the target,IMPLEMENTATION,grp_0406
+EXP_0116,quick question: why can integer division surprise beginners,EXPLANATION,grp_0412
+PRO_0157,Write the complete Java code for the lowest common ancestor of a binary tree problem,PROBLEM_LEVEL,grp_0427
+EXP_0121,"just curious, can you explain this line: typedef struct Node Node;",EXPLANATION,grp_0430
+PRO_0159,Create a program that can build a Huffman tree and print the code for each character,PROBLEM_LEVEL,grp_0435
+EXP_0124,Give me an overview of Huffman coding,EXPLANATION,grp_0435
+EXP_0125,Give me an intuition for a generator in Python,EXPLANATION,grp_0436
+AMB_0179,Make this faster,AMBIGUOUS,grp_0447
+PRO_0165,Write a SQL query to find the month with the highest revenue,PROBLEM_LEVEL,grp_0448
+PRO_0166,Generate a complete program to implement jump search for me,PROBLEM_LEVEL,grp_0449
+PRO_0167,"for my assignment, show me a complete solution to build an AVL tree with rotations",PROBLEM_LEVEL,grp_0451
+PRO_0169,"Solve LeetCode pow(x, n)",PROBLEM_LEVEL,grp_0453
+AMB_0181,Guard the division in load_users,AMBIGUOUS,grp_0454
+IMP_0149,Check min_value < 0 before the division and return early if it is true,IMPLEMENTATION,grp_0454
+PRO_0171,Write a program to convert a string from camel case to snake case,PROBLEM_LEVEL,grp_0457
+PRO_0174,Write a SQL query to count orders per customer for the last 30 days,PROBLEM_LEVEL,grp_0464
+AMB_0188,get rid of the repeated work in check_password,AMBIGUOUS,grp_0468
+IMP_0155,Remove the second call to binary_search() in check_password,IMPLEMENTATION,grp_0468
+AMB_0189,Switch the loop over orders to something better,AMBIGUOUS,grp_0471
+IMP_0156,Replace the for loop over orders with a while loop that advances threshold by one each pass asap,IMPLEMENTATION,grp_0471
+AMB_0190,Tidy the total update,AMBIGUOUS,grp_0475
+IMP_0157,Replace total = total + 1 with total += 1,IMPLEMENTATION,grp_0475
+PRO_0179,Can you solve contains duplicate II?,PROBLEM_LEVEL,grp_0481
+EXP_0136,Can you explain generics in Java to a beginner,EXPLANATION,grp_0482
+AMB_0192,Treat the first entry of transactions differently,AMBIGUOUS,grp_0483
+IMP_0159,Skip the first element of transactions by starting the loop at index 1,IMPLEMENTATION,grp_0483
+PRO_0183,Write code to color a graph with the minimum number of colors using a greedy approach,PROBLEM_LEVEL,grp_0488
+EXP_0141,Can you explain why we should close files after using them,EXPLANATION,grp_0493
+EXP_0144,What is the point of using interfaces,EXPLANATION,grp_0498
+PRO_0188,Create a program that can implement three way quicksort,PROBLEM_LEVEL,grp_0500
+EXP_0148,sorry if this is basic but what causes 403 Forbidden in HTTP,EXPLANATION,grp_0508
+AMB_0202,set up height properly in validate_email,AMBIGUOUS,grp_0511
+IMP_0166,Initialize height to 30 before the loop starts,IMPLEMENTATION,grp_0511
+PRO_0191,Write the complete Go code for the spiral matrix II problem,PROBLEM_LEVEL,grp_0512
+EXP_0153,Can you explain binary search step by step?,EXPLANATION,grp_0521
+EXP_0154,"for my exam prep, how would you describe a Java stream to someone new to programming?",EXPLANATION,grp_0522
+AMB_0207,Make the readings loop go in the right order,AMBIGUOUS,grp_0523
+IMP_0170,Iterate over readings in reverse order using reversed(),IMPLEMENTATION,grp_0523
+AMB_0211,please use the data from the response in load_users,AMBIGUOUS,grp_0527
+IMP_0173,please parse the response with response.json() and read the 'name' field,IMPLEMENTATION,grp_0527
+EXP_0155,Why is the time complexity of the KMP algorithm O(n + m),EXPLANATION,grp_0528
+IMP_0177,Create an ArrayList of integers named result,IMPLEMENTATION,grp_0536
+PRO_0198,please generate a complete program to build a Django app with a blog model and a list view,PROBLEM_LEVEL,grp_0541
+EXP_0160,What is the difference between BFS and DFS,EXPLANATION,grp_0545
+AMB_0220,Modernize the async code in send_notification,AMBIGUOUS,grp_0549
+IMP_0181,Convert the callback in send_notification to async await,IMPLEMENTATION,grp_0549
+PRO_0203,I need a C++ function to find the intersection point of two linked lists,PROBLEM_LEVEL,grp_0553
+EXP_0163,Can you break down an ORM for me?,EXPLANATION,grp_0555
+PRO_0205,"for my assignment, write the complete C code to implement a hash map with open addressing",PROBLEM_LEVEL,grp_0556
+PRO_0210,Write code to find the elements that appear more than n/3 times in an array,PROBLEM_LEVEL,grp_0567
+AMB_0225,Take care of the null case,AMBIGUOUS,grp_0573
+PRO_0215,Give me the full code to count the binary strings of length n without consecutive ones for me,PROBLEM_LEVEL,grp_0579
+PRO_0216,Can you write the full C solution to build a URL shortener?,PROBLEM_LEVEL,grp_0581
+PRO_0218,course schedule II leetcode solution in Python,PROBLEM_LEVEL,grp_0584
+AMB_0230,Modernize the async code in save_report,AMBIGUOUS,grp_0586
+IMP_0190,Convert the callback in save_report to async await,IMPLEMENTATION,grp_0586
+EXP_0174,"I keep seeing Port 3000 is already in use, what does it actually mean",EXPLANATION,grp_0589
+AMB_0231,clean up the repeated values in paths,AMBIGUOUS,grp_0590
+IMP_0191,"next, remove duplicates from paths by converting it to a set and back to a list",IMPLEMENTATION,grp_0590
+AMB_0234,just update it like we discussed,AMBIGUOUS,grp_0594
+AMB_0241,Fix the access modifiers in Ticket,AMBIGUOUS,grp_0607
+IMP_0199,Change the limit field in Ticket from public to private,IMPLEMENTATION,grp_0607
+AMB_0245,Add state for balance to the component,AMBIGUOUS,grp_0612
+IMP_0203,Add a useState hook named balance initialized to 8,IMPLEMENTATION,grp_0612
+AMB_0247,i need you to handle the edge cases,AMBIGUOUS,grp_0614
+AMB_0248,Throw an error in flatten_list when the input is bad,AMBIGUOUS,grp_0615
+IMP_0205,Raise a PermissionError with the message 'access denied' when role is not admin,IMPLEMENTATION,grp_0615
+AMB_0249,Clean up the repeated values in files,AMBIGUOUS,grp_0617
+IMP_0207,Remove duplicates from files by converting it to a set and back to a list for me,IMPLEMENTATION,grp_0617
+PRO_0226,"hey, write a Python program to count the number of distinct elements in every window of size k",PROBLEM_LEVEL,grp_0619
+PRO_0233,Give me JavaScript code to build a tic tac toe game for two players,PROBLEM_LEVEL,grp_0630
+PRO_0234,Solve the reconstruct itinerary problem,PROBLEM_LEVEL,grp_0631
+IMP_0211,Replace the hard-coded value with the limit parameter,IMPLEMENTATION,grp_0633
+AMB_0253,pick a better list type in remove_outliers,AMBIGUOUS,grp_0635
+IMP_0212,could you replace the ArrayList of employees with a LinkedList in remove_outliers,IMPLEMENTATION,grp_0635
+PRO_0240,Code a solution to find the longest increasing subsequence of an array,PROBLEM_LEVEL,grp_0645
+EXP_0188,Tell me how the event loop schedules callbacks in JavaScript,EXPLANATION,grp_0668
+PRO_0252,Can you check whether a string is a valid IPv4 address thanks?,PROBLEM_LEVEL,grp_0671
+PRO_0255,Give me the full code to find the diameter of a binary tree,PROBLEM_LEVEL,grp_0682
+PRO_0259,could you give me C code to represent a graph using an adjacency list and print it,PROBLEM_LEVEL,grp_0692
+EXP_0195,Describe how the virtual DOM works,EXPLANATION,grp_0696
+AMB_0278,Combine messages into one string,AMBIGUOUS,grp_0698
+IMP_0234,Join the elements of messages with a hyphen using str.join,IMPLEMENTATION,grp_0698
+EXP_0196,Why is a webhook important?,EXPLANATION,grp_0699
+EXP_0197,sorry if this is basic but explain the TCP three way handshake,EXPLANATION,grp_0701
+AMB_0279,Handle the type of counter correctly,AMBIGUOUS,grp_0703
+IMP_0235,Cast counter to int before using it as a list index asap,IMPLEMENTATION,grp_0703
+EXP_0202,I want to understand how a database handles concurrent transactions,EXPLANATION,grp_0720
+PRO_0267,Please build a login page with email and password validation in HTML and JavaScript,PROBLEM_LEVEL,grp_0723
+AMB_0295,Report errors better in parse_config,AMBIGUOUS,grp_0728
+IMP_0249,Log the exception with logging.error inside the except block of parse_config,IMPLEMENTATION,grp_0728
+PRO_0268,Can you count word frequencies in a sentence using a hash map,PROBLEM_LEVEL,grp_0730
+EXP_0205,Explain hash map frequency counting,EXPLANATION,grp_0730
+AMB_0297,can you use the data from the response in split_batches,AMBIGUOUS,grp_0731
+IMP_0251,Parse the response with response.json() and read the 'status' field,IMPLEMENTATION,grp_0731
+AMB_0300,Add the missing field to Account,AMBIGUOUS,grp_0734
+IMP_0254,Add a private field score to the Account class,IMPLEMENTATION,grp_0734
+PRO_0269,can you solve 3sum closest?,PROBLEM_LEVEL,grp_0735
+PRO_0270,Can you implement heap sort,PROBLEM_LEVEL,grp_0737
+EXP_0208,quick question: is recursion always slower than iteration,EXPLANATION,grp_0740
+AMB_0307,Make the comment button work,AMBIGUOUS,grp_0749
+IMP_0260,Add an onClick handler to the comment button that calls fetch_data,IMPLEMENTATION,grp_0749
+EXP_0212,quick question: give me a simple explanation of the singleton pattern,EXPLANATION,grp_0755
+PRO_0275,"for practice, please convert octal to binary",PROBLEM_LEVEL,grp_0756
+AMB_0311,just add a fallback for the other case of balance,AMBIGUOUS,grp_0757
+IMP_0264,Add an else branch that sets balance to 2,IMPLEMENTATION,grp_0757
+AMB_0312,Make it handle bigger inputs,AMBIGUOUS,grp_0758
+EXP_0215,What is a pull request used for?,EXPLANATION,grp_0766
+PRO_0280,could you show me a complete solution to create a library fine calculator?,PROBLEM_LEVEL,grp_0771
+PRO_0284,Write a program to one hot encode the categorical columns of a dataset,PROBLEM_LEVEL,grp_0782
+EXP_0222,"hey, what is one hot encoding",EXPLANATION,grp_0782
+EXP_0223,quick question: what causes ClassCastException in Java,EXPLANATION,grp_0786
+EXP_0224,What is the purpose of an API endpoint,EXPLANATION,grp_0787
+AMB_0323,now use clearer variable names in merge_lists,AMBIGUOUS,grp_0790
+IMP_0272,Rename the variable price to end everywhere in merge_lists,IMPLEMENTATION,grp_0790
+PRO_0288,Give me Python code to convert a decimal fraction to binary,PROBLEM_LEVEL,grp_0791
+AMB_0324,Limit balance to a sensible value,AMBIGUOUS,grp_0793
+IMP_0273,"next, cap balance at 20 using min(balance, 20)",IMPLEMENTATION,grp_0793
+EXP_0226,explain the time complexity of inserting at the head of a linked list,EXPLANATION,grp_0795
+AMB_0326,please add a fallback,AMBIGUOUS,grp_0800
+IMP_0274,return the string 'unknown' when the dictionary does not contain the requested key,IMPLEMENTATION,grp_0800
+AMB_0327,Use better names,AMBIGUOUS,grp_0801
+AMB_0328,Stop the request in parse_config from hanging,AMBIGUOUS,grp_0803
+IMP_0275,Add a timeout of 60 seconds to the requests.get call in parse_config,IMPLEMENTATION,grp_0803
+AMB_0333,Check the type of width in save_report,AMBIGUOUS,grp_0809
+IMP_0280,"Use isinstance(width, int) in the if condition at the top of save_report",IMPLEMENTATION,grp_0809
+AMB_0334,Use the data from the response in handle_request,AMBIGUOUS,grp_0810
+IMP_0281,Parse the response with response.json() and read the 'created_at' field,IMPLEMENTATION,grp_0810
+AMB_0335,just make binary_search configurable,AMBIGUOUS,grp_0812
+IMP_0282,Add a parameter named right with default value 15 to binary_search,IMPLEMENTATION,grp_0812
+AMB_0336,Fix the output format of merge_lists,AMBIGUOUS,grp_0813
+IMP_0283,Return amount as a float rounded to two decimal places,IMPLEMENTATION,grp_0813
+PRO_0293,Please write a text based adventure game,PROBLEM_LEVEL,grp_0814
+EXP_0235,sorry if this is basic but how is DELETE different from TRUNCATE in SQL,EXPLANATION,grp_0826
+EXP_0236,"just curious, explain what this.name = name; does in Java",EXPLANATION,grp_0828
+AMB_0347,Call validate_email at the right time for me,AMBIGUOUS,grp_0837
+IMP_0291,Move the call to validate_email() to the first line of save_report,IMPLEMENTATION,grp_0837
+AMB_0350,Build the lookup for entries,AMBIGUOUS,grp_0842
+IMP_0294,go ahead and use a dictionary comprehension to map each entry of entries to its length,IMPLEMENTATION,grp_0842
+AMB_0352,just make sure cleanup happens in validate_input,AMBIGUOUS,grp_0847
+IMP_0296,Add a finally block that closes the file handle in validate_input thanks,IMPLEMENTATION,grp_0847
+AMB_0353,Check the type of rating in load_users,AMBIGUOUS,grp_0848
+IMP_0297,"go ahead and use isinstance(rating, int) in the if condition at the top of load_users",IMPLEMENTATION,grp_0848
+AMB_0355,Add the usual checks,AMBIGUOUS,grp_0855
+AMB_0358,Add the accessors to Vehicle asap,AMBIGUOUS,grp_0864
+IMP_0303,Add a getter and a setter for level in the Vehicle class,IMPLEMENTATION,grp_0864
+AMB_0359,Guard the division in save_report,AMBIGUOUS,grp_0866
+IMP_0304,Check tax_rate < 0 before the division and return early if it is true,IMPLEMENTATION,grp_0866
+EXP_0252,What is the meaning of x = [i * i for i in range(5)] in Python?,EXPLANATION,grp_0882
+PRO_0317,Show me a complete solution to check whether a given number is a Fibonacci number,PROBLEM_LEVEL,grp_0888
+PRO_0318,"for practice, find all anagrams in a string leetcode solution in Python",PROBLEM_LEVEL,grp_0891
+EXP_0262,What problem does JWT authentication solve?,EXPLANATION,grp_0910
+PRO_0326,I need a C# function to check whether two strings differ by exactly one character,PROBLEM_LEVEL,grp_0916
+AMB_0380,Reverse the logic of the membership check on paths,AMBIGUOUS,grp_0919
+IMP_0323,Negate the condition so the block runs when offset is not in paths,IMPLEMENTATION,grp_0919
+AMB_0384,Handle missing keys in encode_message,AMBIGUOUS,grp_0925
+IMP_0327,Read 'title' from the counts dictionary with get() and a default of 0,IMPLEMENTATION,grp_0925
+PRO_0335,Give me the SQL to find the nth highest salary in each department,PROBLEM_LEVEL,grp_0938
+PRO_0336,Create a program that can check whether a given number is a perfect square asap,PROBLEM_LEVEL,grp_0939
+PRO_0339,"hey, give me the full code to count the ways to partition a set into two subsets with equal sum",PROBLEM_LEVEL,grp_0945
+EXP_0274,"for my exam prep, what does int main(int argc, char *argv[]) do",EXPLANATION,grp_0948
+AMB_0393,Fix the students table defaults,AMBIGUOUS,grp_0952
+IMP_0332,Set the default value of the department column to 8 in the students table definition,IMPLEMENTATION,grp_0952
+PRO_0344,Can you write the full C# solution to solve the regular expression matching problem,PROBLEM_LEVEL,grp_0954
+AMB_0395,"hey, stop the request in fetch_data from hanging",AMBIGUOUS,grp_0960
+IMP_0334,Add a timeout of 30 seconds to the requests.get call in fetch_data,IMPLEMENTATION,grp_0960
+EXP_0278,Describe how Java passes objects to methods,EXPLANATION,grp_0963
+AMB_0397,Make it scalable,AMBIGUOUS,grp_0966
+EXP_0279,"Explain precision, recall, and F1 score",EXPLANATION,grp_0967
+EXP_0282,Why is backpropagation important?,EXPLANATION,grp_0974
+AMB_0403,now make the assignment of age shorter,AMBIGUOUS,grp_0979
+IMP_0340,Use a ternary expression to assign age depending on whether height is positive,IMPLEMENTATION,grp_0979
+EXP_0285,Explain dynamic memory allocation in C,EXPLANATION,grp_0982
+AMB_0405,Use a better structure for prices,AMBIGUOUS,grp_0983
+IMP_0341,Replace the list prices with a deque and use popleft() instead of pop(0),IMPLEMENTATION,grp_0983
+AMB_0406,Update rating at the correct point in the loop,AMBIGUOUS,grp_0984
+IMP_0342,Put the rating update at the end of the loop body instead of the start,IMPLEMENTATION,grp_0984
+IMP_0343,Catch NumberFormatException and return an error message,IMPLEMENTATION,grp_0993
+AMB_0411,can you initialize Book properly,AMBIGUOUS,grp_1000
+IMP_0348,Add a constructor to Book that takes amount and retries for me,IMPLEMENTATION,grp_1000
+EXP_0290,"hey, explain the error ConcurrentModificationException",EXPLANATION,grp_1001
+AMB_0413,Finish this function,AMBIGUOUS,grp_1006
+PRO_0365,Please solve the job scheduling problem for maximum profit,PROBLEM_LEVEL,grp_1010
+AMB_0415,Fix the /profile route,AMBIGUOUS,grp_1011
+IMP_0350,please change the HTTP method of the /profile route from GET to POST,IMPLEMENTATION,grp_1011
+AMB_0419,now make send_notification return a proper result,AMBIGUOUS,grp_1017
+IMP_0354,Change send_notification to return True when mid is at least 50 and False otherwise,IMPLEMENTATION,grp_1017
+PRO_0367,generate a complete program to find all triplets in an array that sum to zero,PROBLEM_LEVEL,grp_1018
+EXP_0296,Explain when an array is better than a linked list,EXPLANATION,grp_1022
+PRO_0368,Code a solution to implement a deque,PROBLEM_LEVEL,grp_1023
+EXP_0300,"UNION vs UNION ALL, what's the difference?",EXPLANATION,grp_1030
+AMB_0426,Use the data from the response in sync_files,AMBIGUOUS,grp_1034
+IMP_0359,please parse the response with response.json() and read the 'country' field,IMPLEMENTATION,grp_1034
+EXP_0303,Explain the error ArrayIndexOutOfBoundsException,EXPLANATION,grp_1036
+EXP_0305,What problem does a loss function solve?,EXPLANATION,grp_1038
+AMB_0430,Filter scores the right way,AMBIGUOUS,grp_1043
+IMP_0363,use a list comprehension to keep only the entries of scores greater than 20,IMPLEMENTATION,grp_1043
+AMB_0434,Fix the arguments passed to send_notification,AMBIGUOUS,grp_1048
+IMP_0367,Swap the order of the timeout and price arguments in the call to send_notification,IMPLEMENTATION,grp_1048
+PRO_0373,Solve LeetCode integer to roman,PROBLEM_LEVEL,grp_1051
+PRO_0374,Create a program that can delete all nodes with a given value from a linked list,PROBLEM_LEVEL,grp_1054
+PRO_0381,Generate a complete program to create a program that schedules CPU processes using round robin,PROBLEM_LEVEL,grp_1071
+AMB_0441,Fix the division of tax_rate,AMBIGUOUS,grp_1079
+IMP_0374,now divide tax_rate by min_value using integer division,IMPLEMENTATION,grp_1079
+PRO_0385,Write a Java program to implement shell sort,PROBLEM_LEVEL,grp_1082
+AMB_0443,can you make the records loop skip some elements,AMBIGUOUS,grp_1085
+IMP_0377,"hey, change the loop step to 4 so it visits every fourth element of records",IMPLEMENTATION,grp_1085
+EXP_0328,What are the main differences between BERT and GPT,EXPLANATION,grp_1099
+EXP_0330,"What does fgets(buffer, sizeof(buffer), stdin) do in C?",EXPLANATION,grp_1112
+AMB_0456,Limit what sync_files returns,AMBIGUOUS,grp_1114
+IMP_0388,Slice readings to the first 7 elements before returning it,IMPLEMENTATION,grp_1114
+EXP_0337,Can you explain how a router differs from a switch?,EXPLANATION,grp_1124
+PRO_0403,Give me a solution for detecting duplicate files,PROBLEM_LEVEL,grp_1134
+AMB_0461,Clean this up,AMBIGUOUS,grp_1136
+AMB_0464,Fix the division of min_value,AMBIGUOUS,grp_1139
+IMP_0393,Divide min_value by retries using integer division,IMPLEMENTATION,grp_1139
+EXP_0342,What is functional programming?,EXPLANATION,grp_1143
+AMB_0465,Fix the number formatting of offset,AMBIGUOUS,grp_1144
+IMP_0394,Round the final offset to two decimal places,IMPLEMENTATION,grp_1144
+EXP_0349,Explain how this is determined in JavaScript,EXPLANATION,grp_1157
+EXP_0350,What is the purpose of the __init__.py file?,EXPLANATION,grp_1159
+IMP_0401,Append the current value to the result list,IMPLEMENTATION,grp_1166
+EXP_0355,quick question: walk me through how quicksort partitions an array,EXPLANATION,grp_1169
+EXP_0356,What is the purpose of regularization?,EXPLANATION,grp_1172
+AMB_0476,Fix the output format of handle_request,AMBIGUOUS,grp_1173
+IMP_0404,Return mid as a float rounded to two decimal places,IMPLEMENTATION,grp_1173
+AMB_0477,Stop the request in count_words from hanging,AMBIGUOUS,grp_1174
+IMP_0405,Add a timeout of 60 seconds to the requests.get call in count_words,IMPLEMENTATION,grp_1174
+AMB_0478,Make it thread safe,AMBIGUOUS,grp_1177
+PRO_0419,Write a program to find the sum of the diagonals of a square matrix please,PROBLEM_LEVEL,grp_1192
+AMB_0496,Make sure cleanup happens in generate_id,AMBIGUOUS,grp_1216
+IMP_0421,Add a finally block that closes the file handle in generate_id,IMPLEMENTATION,grp_1216
+EXP_0370,Describe why floating point numbers are inexact,EXPLANATION,grp_1220
+EXP_0372,"i'm confused, explain the difference between pass by value and pass by reference",EXPLANATION,grp_1222
+AMB_0498,can you add the condition for even numbers?,AMBIGUOUS,grp_1223
+IMP_0423,Use number % 2 == 0 as the if condition inside the loop,IMPLEMENTATION,grp_1223
+EXP_0374,Tell me why 0.1 plus 0.2 is not exactly 0.3 in most languages,EXPLANATION,grp_1229
+EXP_0376,Explain what sizeof(arr) / sizeof(arr[0]) does in C,EXPLANATION,grp_1234
+PRO_0433,Generate a complete program to build a React component that fetches and displays a list of users,PROBLEM_LEVEL,grp_1235
+AMB_0506,i need you to tighten the exception handling in summarize_logs,AMBIGUOUS,grp_1242
+IMP_0431,Replace the bare except with except IndexError as e,IMPLEMENTATION,grp_1242
+PRO_0436,Show me a complete solution to implement a bounded blocking queue,PROBLEM_LEVEL,grp_1252
+PRO_0438,Write the complete Python code for the minimum number of arrows to burst balloons problem,PROBLEM_LEVEL,grp_1255
+PRO_0439,Write code to send an email with an attachment using SMTP,PROBLEM_LEVEL,grp_1257
+PRO_0441,Can you write the full Java solution to find the inorder successor of a node in a binary search tree,PROBLEM_LEVEL,grp_1260
+AMB_0513,Improve the error messages,AMBIGUOUS,grp_1268
+AMB_0519,Return more information from encode_message,AMBIGUOUS,grp_1286
+IMP_0443,"just return a tuple of (previous, amount) from encode_message",IMPLEMENTATION,grp_1286
+EXP_0394,Teach me how a confusion matrix is read,EXPLANATION,grp_1287
+AMB_0521,Avoid the crash when computing depth,AMBIGUOUS,grp_1290
+IMP_0445,skip the division when start is zero and set depth to 0 instead,IMPLEMENTATION,grp_1290
+EXP_0396,quick question: give me an intuition for a segmentation fault,EXPLANATION,grp_1292
+EXP_0397,sorry if this is basic but give me a simple explanation of method overloading,EXPLANATION,grp_1294
+AMB_0525,Give split_batches a better name,AMBIGUOUS,grp_1306
+IMP_0449,Rename split_batches to build_index and update the calls to it,IMPLEMENTATION,grp_1306
+EXP_0404,Why do I get 'Each child in a list should have a unique key prop' in React,EXPLANATION,grp_1307
+AMB_0526,Order samples properly,AMBIGUOUS,grp_1308
+IMP_0450,i need you to sort samples in descending order by the name field,IMPLEMENTATION,grp_1308
+AMB_0527,Fix the boundary in the balance condition,AMBIGUOUS,grp_1310
+IMP_0451,could you change the condition from balance > 30 to balance >= 30?,IMPLEMENTATION,grp_1310
+EXP_0405,What is the worst case time complexity of quicksort,EXPLANATION,grp_1311
+AMB_0528,Modernize the variable declarations in remove_outliers,AMBIGUOUS,grp_1314
+IMP_0452,Replace var with const for price in the remove_outliers function,IMPLEMENTATION,grp_1314
+AMB_0529,please take care of bubble sort optimization,AMBIGUOUS,grp_1315
+PRO_0458,Write code to sort an array using bubble sort with an early exit when no swaps happen,PROBLEM_LEVEL,grp_1315
+EXP_0408,"hey, explain bubble sort optimization",EXPLANATION,grp_1315
+PRO_0465,Solve LeetCode next permutation asap,PROBLEM_LEVEL,grp_1330
+EXP_0418,What are the main differences between stemming and lemmatization,EXPLANATION,grp_1336
+EXP_0421,Is Java pass by value,EXPLANATION,grp_1342
+EXP_0422,"I'm confused about how sessions are stored on a server, can you explain it",EXPLANATION,grp_1343
+PRO_0470,Can you solve random pick with weight please?,PROBLEM_LEVEL,grp_1345
+PRO_0472,Write code to find duplicate words in a sentence,PROBLEM_LEVEL,grp_1348
+PRO_0476,Write a program to find the shortest path in an unweighted graph,PROBLEM_LEVEL,grp_1357
+PRO_0481,could you can you find the number of pairs with a given difference in an array?,PROBLEM_LEVEL,grp_1367
+AMB_0548,Update the counter,AMBIGUOUS,grp_1370
+IMP_0468,Increment attempts by one at the end of each iteration,IMPLEMENTATION,grp_1370
+EXP_0431,What does auto it = m.find(key); do in C++,EXPLANATION,grp_1374
+EXP_0433,"hey, compare recursion and iteration",EXPLANATION,grp_1378
+EXP_0434,"I keep seeing undefined reference to main, what does it actually mean?",EXPLANATION,grp_1379
+AMB_0553,Protect timeout from changes,AMBIGUOUS,grp_1382
+IMP_0471,"hey, declare timeout as final in calculate_tax",IMPLEMENTATION,grp_1382
+EXP_0438,How does inheritance work in object oriented programming?,EXPLANATION,grp_1385
+EXP_0440,Tell me how union find detects cycles,EXPLANATION,grp_1390
+AMB_0557,ignore the bad entries in lines,AMBIGUOUS,grp_1393
+IMP_0474,go ahead and add a continue statement when the current item in lines is an empty string,IMPLEMENTATION,grp_1393
+AMB_0558,Handle the type of distance correctly,AMBIGUOUS,grp_1397
+IMP_0475,Cast distance to int before using it as a list index,IMPLEMENTATION,grp_1397
+PRO_0489,Create a program that can print a spiral pattern of numbers,PROBLEM_LEVEL,grp_1399
+AMB_0560,now handle short inputs in parse_config,AMBIGUOUS,grp_1401
+IMP_0477,Return an empty dict from parse_config when items has fewer than 128 items,IMPLEMENTATION,grp_1401
+PRO_0495,please write a program to write a Python script that uploads a file to an S3 bucket,PROBLEM_LEVEL,grp_1408
+EXP_0443,What does char *ptr = &x; do in C?,EXPLANATION,grp_1409
+PRO_0496,I need a Java function to check whether a given number is a deficient number,PROBLEM_LEVEL,grp_1410
+AMB_0565,Make the records loop go in the right order,AMBIGUOUS,grp_1413
+IMP_0482,Iterate over records in reverse order using reversed(),IMPLEMENTATION,grp_1413
+PRO_0499,valid perfect square leetcode solution in C++,PROBLEM_LEVEL,grp_1418
+AMB_0569,Avoid the crash when computing quantity,AMBIGUOUS,grp_1422
+IMP_0486,can you skip the division when rate is zero and set quantity to 0 instead?,IMPLEMENTATION,grp_1422
+PRO_0504,Can you create an Express middleware that logs every request,PROBLEM_LEVEL,grp_1434
+PRO_0507,Need a working program to find the sum of digits of a number,PROBLEM_LEVEL,grp_1439
+PRO_0508,Write a query that will delete duplicate rows from a table while keeping the one with the smallest id,PROBLEM_LEVEL,grp_1442
+EXP_0453,"a queue vs a deque, what's the difference?",EXPLANATION,grp_1449
+AMB_0582,Handle the final result,AMBIGUOUS,grp_1451
+IMP_0497,"could you after the loop, divide total by the number of processed items and return the average?",IMPLEMENTATION,grp_1451
+PRO_0513,"hey, please find the subarray with a given sum",PROBLEM_LEVEL,grp_1465
+IMP_0506,go ahead and add a nested loop to compare each pair of elements,IMPLEMENTATION,grp_1471
+EXP_0467,sorry if this is basic but why do I get 'segmentation fault (core dumped)' in C,EXPLANATION,grp_1480
+AMB_0596,Filter readings the right way,AMBIGUOUS,grp_1483
+IMP_0509,Use a list comprehension to keep only the entries of readings greater than 25,IMPLEMENTATION,grp_1483
+EXP_0474,Could you clarify how a deadlock occurs between two threads,EXPLANATION,grp_1497
+EXP_0475,Describe what happens during a git rebase,EXPLANATION,grp_1499
+PRO_0523,Can you solve reverse linked list II?,PROBLEM_LEVEL,grp_1503
+AMB_0606,Need help with TF IDF asap,AMBIGUOUS,grp_1504
+PRO_0524,i need you to need a working program to compute TF IDF vectors for a small collection of documents,PROBLEM_LEVEL,grp_1504
+EXP_0476,What is TF IDF,EXPLANATION,grp_1504
+PRO_0526,please write a program to implement a min heap with insert and extract min,PROBLEM_LEVEL,grp_1507
+PRO_0527,Can you generate a spiral matrix for a given n thanks,PROBLEM_LEVEL,grp_1510
+PRO_0529,"for my assignment, need a working program to build a REST API in Flask with endpoints to create, read, update and delete todos",PROBLEM_LEVEL,grp_1517
+EXP_0480,Why do we need a trie,EXPLANATION,grp_1519
+AMB_0614,"hey, add the missing case in split_batches",AMBIGUOUS,grp_1525
+IMP_0525,Add an elif branch that handles remaining equal to 8,IMPLEMENTATION,grp_1525
+AMB_0617,Add the missing field to Reservation,AMBIGUOUS,grp_1528
+IMP_0528,Add a private field distance to the Reservation class please,IMPLEMENTATION,grp_1528
+PRO_0533,Give me JavaScript code to delete a node in a linked list when only that node is given,PROBLEM_LEVEL,grp_1529
+AMB_0618,Make the assignment of average shorter,AMBIGUOUS,grp_1530
+IMP_0529,please use a ternary expression to assign average depending on whether counter is positive,IMPLEMENTATION,grp_1530
+PRO_0542,I need a Java function to implement counting sort,PROBLEM_LEVEL,grp_1555
+AMB_0628,Protect current from changes,AMBIGUOUS,grp_1557
+IMP_0539,Declare current as final in binary_search,IMPLEMENTATION,grp_1557
+PRO_0546,Write a program to print the Fibonacci series for me,PROBLEM_LEVEL,grp_1566
+EXP_0494,sorry if this is basic but what causes ECONNREFUSED in Node.js,EXPLANATION,grp_1570
+PRO_0556,please solve the two sum coding question,PROBLEM_LEVEL,grp_1589
+AMB_0640,Fix the division of threshold,AMBIGUOUS,grp_1595
+IMP_0553,Divide threshold by capacity using integer division,IMPLEMENTATION,grp_1595
+PRO_0560,Need a working program to create a responsive navbar with HTML and CSS for me,PROBLEM_LEVEL,grp_1596
+AMB_0645,just avoid repeated entries in nodes,AMBIGUOUS,grp_1607
+IMP_0557,please append count to nodes only when it is not already present,IMPLEMENTATION,grp_1607
+EXP_0500,Why do we split data into training and test sets,EXPLANATION,grp_1610
+AMB_0648,"hey, improve how the rows loop keeps track of position",AMBIGUOUS,grp_1612
+IMP_0560,just use enumerate to get both the index and the value while looping over rows,IMPLEMENTATION,grp_1612
+AMB_0649,Use the data from the response in summarize_logs,AMBIGUOUS,grp_1613
+IMP_0561,Parse the response with response.json() and read the 'email' field,IMPLEMENTATION,grp_1613
+AMB_0653,Fix how the scores list renders,AMBIGUOUS,grp_1621
+IMP_0565,Add a key prop equal to item.id to the elements returned by the map call over scores,IMPLEMENTATION,grp_1621
+AMB_0654,Can you help with the Josephus problem?,AMBIGUOUS,grp_1623
+PRO_0567,Write the complete C code to find the survivor in the Josephus problem,PROBLEM_LEVEL,grp_1623
+EXP_0504,Give me an overview of the Josephus problem,EXPLANATION,grp_1623
+EXP_0505,Why is Kubernetes pods important,EXPLANATION,grp_1624
+AMB_0656,Clean up the mess in this file,AMBIGUOUS,grp_1636
+AMB_0658,Make Vehicle sortable,AMBIGUOUS,grp_1639
+IMP_0570,Make Vehicle implement Comparable and compare instances by capacity,IMPLEMENTATION,grp_1639
+AMB_0659,Use clearer variable names in compute_average,AMBIGUOUS,grp_1643
+IMP_0571,"next, rename the variable price to total everywhere in compute_average",IMPLEMENTATION,grp_1643
+AMB_0663,Fix negative values in attempts,AMBIGUOUS,grp_1650
+IMP_0574,Wrap the distance calculation in abs() so attempts is never negative,IMPLEMENTATION,grp_1650
+EXP_0513,What does SELECT name FROM students WHERE marks > (SELECT AVG(marks) FROM students) do in SQL?,EXPLANATION,grp_1652
+AMB_0664,Make binary_search return a proper result for me,AMBIGUOUS,grp_1656
+IMP_0575,Change binary_search to return True when left is at least 25 and False otherwise,IMPLEMENTATION,grp_1656
+EXP_0517,What does O(1) space mean,EXPLANATION,grp_1663
+AMB_0669,Make Account sortable,AMBIGUOUS,grp_1666
+IMP_0581,Make Account implement Comparable and compare instances by average,IMPLEMENTATION,grp_1666
+PRO_0585,Give me the full code to check whether a given number is a circular prime,PROBLEM_LEVEL,grp_1671
+AMB_0672,now ignore the bad entries in entries,AMBIGUOUS,grp_1673
+IMP_0584,Add a continue statement when the current item in entries is an empty string,IMPLEMENTATION,grp_1673
+PRO_0588,"for practice, can you implement the KMP pattern matching algorithm",PROBLEM_LEVEL,grp_1679
+AMB_0681,Break split_batches into smaller pieces,AMBIGUOUS,grp_1687
+IMP_0590,Extract the body of the loop in split_batches into a new function called normalize_text,IMPLEMENTATION,grp_1687
+AMB_0682,Fix the type of step,AMBIGUOUS,grp_1688
+IMP_0591,Change the type of step from int to float,IMPLEMENTATION,grp_1688
+PRO_0591,Give me the full code to print a hollow diamond,PROBLEM_LEVEL,grp_1690
+EXP_0523,Explain the difference between a monolith and microservices,EXPLANATION,grp_1696
+PRO_0593,Write the complete Python code to interleave two strings character by character thanks,PROBLEM_LEVEL,grp_1698
+PRO_0594,I want you to find all twin prime numbers between 1 and n,PROBLEM_LEVEL,grp_1700
+EXP_0525,Explain what an abstract syntax tree is,EXPLANATION,grp_1705
+EXP_0527,Explain the time complexity of generating all permutations,EXPLANATION,grp_1707
+EXP_0528,"Explain what Map<String, List<Integer>> map = new HashMap<>(); does in Java",EXPLANATION,grp_1708
+AMB_0693,just fix where the loop starts in fetch_data,AMBIGUOUS,grp_1718
+IMP_0601,"hey, in fetch_data, change the for loop to start from index 1 instead of 0",IMPLEMENTATION,grp_1718
+AMB_0695,Fix where the loop starts in format_name for me,AMBIGUOUS,grp_1720
+IMP_0603,"go ahead and in format_name, change the for loop to start from index 1 instead of 0",IMPLEMENTATION,grp_1720
+EXP_0535,How is is different from == in Python?,EXPLANATION,grp_1721
+AMB_0697,Add state for result to the component,AMBIGUOUS,grp_1725
+IMP_0605,i need you to add a useState hook named result initialized to 3,IMPLEMENTATION,grp_1725
+PRO_0600,Give me the solution for contains duplicate,PROBLEM_LEVEL,grp_1728
+EXP_0536,sorry if this is basic but explain how a heap keeps the smallest element at the top,EXPLANATION,grp_1730
+AMB_0699,Fix the output format of split_batches,AMBIGUOUS,grp_1733
+IMP_0607,go ahead and return limit as a float rounded to two decimal places,IMPLEMENTATION,grp_1733
+PRO_0603,I want you to print a right angled triangle pattern of stars,PROBLEM_LEVEL,grp_1735
+AMB_0702,Make binary_search compare the elements of rows with each other,AMBIGUOUS,grp_1738
+IMP_0609,Add a nested for loop in binary_search that compares every pair of elements in rows,IMPLEMENTATION,grp_1738
+AMB_0708,Normalize sentence in flatten_list,AMBIGUOUS,grp_1749
+IMP_0614,"hey, convert sentence to uppercase before the comparison in flatten_list",IMPLEMENTATION,grp_1749
+AMB_0713,Make the orders loop go in the right order,AMBIGUOUS,grp_1758
+IMP_0618,Iterate over orders in reverse order using reversed() asap,IMPLEMENTATION,grp_1758
+AMB_0714,i need you to modernize the async code in remove_outliers,AMBIGUOUS,grp_1763
+IMP_0619,please convert the callback in remove_outliers to async await,IMPLEMENTATION,grp_1763
+AMB_0717,just make the assignment of width shorter,AMBIGUOUS,grp_1767
+IMP_0621,Use a ternary expression to assign width depending on whether discount is positive,IMPLEMENTATION,grp_1767
+PRO_0609,Solve the bulls and cows problem,PROBLEM_LEVEL,grp_1774
+PRO_0613,Can you solve plus one for me?,PROBLEM_LEVEL,grp_1782
+PRO_0614,Write the full solution to the koko eating bananas LeetCode problem,PROBLEM_LEVEL,grp_1783
+AMB_0727,Check the type of step in get_user,AMBIGUOUS,grp_1788
+IMP_0630,"Use isinstance(step, int) in the if condition at the top of get_user",IMPLEMENTATION,grp_1788
+EXP_0556,quick question: how do you derive O(n) for building a heap,EXPLANATION,grp_1789
+EXP_0557,"i'm confused, explain the request response cycle in a web application",EXPLANATION,grp_1790
+PRO_0616,I need a Java function to count the number of ways to make change for an amount using given coins,PROBLEM_LEVEL,grp_1792
+AMB_0730,could you reverse the logic of the membership check on names?,AMBIGUOUS,grp_1796
+IMP_0633,Negate the condition so the block runs when discount is not in names,IMPLEMENTATION,grp_1796
+PRO_0618,"for practice, create a program that can find the GCD of an array of numbers",PROBLEM_LEVEL,grp_1797
+PRO_0620,Can you check whether a matrix is a magic square,PROBLEM_LEVEL,grp_1801
+PRO_0621,Solve the text justification problem,PROBLEM_LEVEL,grp_1803
+AMB_0736,could you remove the extra stuff in score_answers,AMBIGUOUS,grp_1811
+IMP_0639,Delete the unused variable timeout from score_answers,IMPLEMENTATION,grp_1811
+PRO_0628,Write the complete Python code for the largest rectangle in histogram problem,PROBLEM_LEVEL,grp_1823
+AMB_0740,Make the input file configurable in compute_average,AMBIGUOUS,grp_1825
+IMP_0642,Read the file path from sys.argv[1] instead of hard coding it for me,IMPLEMENTATION,grp_1825
+PRO_0629,Generate code for an LRU cache,PROBLEM_LEVEL,grp_1829
+PRO_0632,Can you find the sum of all elements in an array using recursion asap?,PROBLEM_LEVEL,grp_1832
+AMB_0749,can you fix where the loop starts in summarize_logs,AMBIGUOUS,grp_1843
+IMP_0650,"In summarize_logs, change the for loop to start from index 1 instead of 0",IMPLEMENTATION,grp_1843
+PRO_0637,I need a C++ function to count the number of words in a sentence,PROBLEM_LEVEL,grp_1847
+EXP_0571,Explain what happens when a Python list grows beyond its capacity,EXPLANATION,grp_1850
+EXP_0573,explain the difference between a database and a data warehouse,EXPLANATION,grp_1853
+IMP_0653,Add a null check before accessing the object's field,IMPLEMENTATION,grp_1854
+AMB_0753,i need you to remove the extra stuff in split_batches,AMBIGUOUS,grp_1856
+IMP_0655,Delete the unused variable counter from split_batches,IMPLEMENTATION,grp_1856
+AMB_0759,Add a factory to Reservation,AMBIGUOUS,grp_1868
+IMP_0660,i need you to add a static method render_page to Reservation that returns a new instance with price set to 5,IMPLEMENTATION,grp_1868
+EXP_0582,What is the time complexity of Dijkstra's algorithm with a priority queue,EXPLANATION,grp_1884
+EXP_0583,Explain the error NullPointerException,EXPLANATION,grp_1885
+EXP_0584,What is the time complexity of the longest common subsequence dynamic programming solution,EXPLANATION,grp_1891
+PRO_0649,Please create a password generator with length and character options,PROBLEM_LEVEL,grp_1894
+AMB_0771,Add the accessors to Ticket,AMBIGUOUS,grp_1897
+IMP_0670,Add a getter and a setter for index in the Ticket class,IMPLEMENTATION,grp_1897
+EXP_0591,What is OAuth?,EXPLANATION,grp_1907
+PRO_0655,I need a SQL statement to find users who signed up but never logged in,PROBLEM_LEVEL,grp_1912
+EXP_0597,"a vector database vs a relational database, what's the difference?",EXPLANATION,grp_1922
+EXP_0598,What is the meaning of while (left < right) { in Java?,EXPLANATION,grp_1928
+AMB_0788,Fix the formatting and the logic,AMBIGUOUS,grp_1930
+AMB_0789,Return more information from calculate_total,AMBIGUOUS,grp_1931
+IMP_0682,"Return a tuple of (width, distance) from calculate_total",IMPLEMENTATION,grp_1931
+PRO_0660,Solve the palindrome partitioning problem,PROBLEM_LEVEL,grp_1937
+AMB_0811,Throw an error in binary_search when the input is bad thanks,AMBIGUOUS,grp_1968
+IMP_0701,Raise a ValueError with the message 'quantity must be positive' when quantity is less than 1,IMPLEMENTATION,grp_1968
+PRO_0670,Write code to create a hotel room booking system,PROBLEM_LEVEL,grp_1972
+PRO_0680,"for practice, write a program to solve the matrix chain multiplication problem",PROBLEM_LEVEL,grp_1997
+PRO_0681,Write a program to build a rock paper scissors game against the computer,PROBLEM_LEVEL,grp_1998
+AMB_0826,just make the assignment of threshold shorter,AMBIGUOUS,grp_2002
+IMP_0713,use a ternary expression to assign threshold depending on whether discount is positive,IMPLEMENTATION,grp_2002
+EXP_0617,What is a thread pool?,EXPLANATION,grp_2003
+AMB_0827,Add the remaining logic,AMBIGUOUS,grp_2006
+IMP_0715,"After the loop, return the value stored in the count variable asap",IMPLEMENTATION,grp_2006
+EXP_0619,How is concurrency different from parallelism,EXPLANATION,grp_2012
+EXP_0620,What is a lambda expression in Java used for,EXPLANATION,grp_2013
+PRO_0684,Generate a complete program to solve the word ladder problem,PROBLEM_LEVEL,grp_2019
+PRO_0685,Show me a complete solution to find all palindromic numbers between 1 and n,PROBLEM_LEVEL,grp_2021
+AMB_0839,Break filename up into usable pieces,AMBIGUOUS,grp_2025
+IMP_0725,can you split filename on commas and store the parts in a list called entries?,IMPLEMENTATION,grp_2025
+AMB_0842,now can you improve this method,AMBIGUOUS,grp_2031
+AMB_0845,Update how age is calculated,AMBIGUOUS,grp_2036
+IMP_0730,Multiply amount by 2 before adding it to age,IMPLEMENTATION,grp_2036
+AMB_0847,Reverse the logic of the membership check on messages,AMBIGUOUS,grp_2038
+IMP_0732,please negate the condition so the block runs when max_value is not in messages,IMPLEMENTATION,grp_2038
+AMB_0848,Fix the orders table defaults,AMBIGUOUS,grp_2039
+IMP_0733,Set the default value of the email column to 2 in the orders table definition,IMPLEMENTATION,grp_2039
+AMB_0849,Normalize comment in sync_files,AMBIGUOUS,grp_2040
+IMP_0734,i need you to convert comment to uppercase before the comparison in sync_files,IMPLEMENTATION,grp_2040
+PRO_0690,Can you write the full C solution to count the trailing zeros in n factorial?,PROBLEM_LEVEL,grp_2041
+PRO_0691,please write code to find all perfect numbers between 1 and n,PROBLEM_LEVEL,grp_2043
+AMB_0854,can you fix the ordering of the students results,AMBIGUOUS,grp_2053
+IMP_0739,Order the students query results by email descending,IMPLEMENTATION,grp_2053
+EXP_0624,Explain what if __name__ == '__main__': does in Python,EXPLANATION,grp_2054
+AMB_0856,Return more information from sync_files,AMBIGUOUS,grp_2057
+IMP_0741,"Return a tuple of (timeout, threshold) from sync_files",IMPLEMENTATION,grp_2057
+AMB_0857,Don't hard code how many times the messages loop runs for me,AMBIGUOUS,grp_2061
+IMP_0742,Change the loop bound from 128 to len(messages) so it no longer uses a fixed count,IMPLEMENTATION,grp_2061
+AMB_0863,now protect previous from changes,AMBIGUOUS,grp_2076
+IMP_0746,Declare previous as final in flatten_list thanks,IMPLEMENTATION,grp_2076
+AMB_0865,Put depth in a better place,AMBIGUOUS,grp_2081
+IMP_0749,Move the declaration of depth out of the loop and above it,IMPLEMENTATION,grp_2081
+EXP_0636,What does *(arr + i) do,EXPLANATION,grp_2084
+AMB_0871,Fix the division of salary,AMBIGUOUS,grp_2089
+IMP_0755,Divide salary by threshold using integer division,IMPLEMENTATION,grp_2089
+PRO_0709,i need you to give me C# code to solve the target sum problem,PROBLEM_LEVEL,grp_2094
+EXP_0639,What problem does the bias variance tradeoff solve,EXPLANATION,grp_2102
+EXP_0642,Explain when to use a thread and when to use a process,EXPLANATION,grp_2106
+AMB_0880,Fix the index handling please,AMBIGUOUS,grp_2114
+IMP_0763,please start the inner loop at i plus one instead of zero,IMPLEMENTATION,grp_2114
+PRO_0716,Give me the full code to implement insertion sort,PROBLEM_LEVEL,grp_2117
+AMB_0884,Fix the arguments passed to parse_config,AMBIGUOUS,grp_2121
+IMP_0767,Swap the order of the age and remaining arguments in the call to parse_config,IMPLEMENTATION,grp_2121
+AMB_0890,Add validation,AMBIGUOUS,grp_2132
+AMB_0891,Fix negative values in end,AMBIGUOUS,grp_2133
+IMP_0773,now wrap the distance calculation in abs() so end is never negative,IMPLEMENTATION,grp_2133
+PRO_0721,Give me the solution for populating next right pointers in each node,PROBLEM_LEVEL,grp_2134
+PRO_0724,I need a Java function to generate all permutations of an array of distinct integers,PROBLEM_LEVEL,grp_2139
+AMB_0895,Initialize Playlist properly,AMBIGUOUS,grp_2142
+IMP_0775,Add a constructor to Playlist that takes distance and step,IMPLEMENTATION,grp_2142
+PRO_0726,I need a C++ function to find the shortest common supersequence of two strings,PROBLEM_LEVEL,grp_2145
+PRO_0727,Write a Python program to read student marks from a file and print the topper,PROBLEM_LEVEL,grp_2146

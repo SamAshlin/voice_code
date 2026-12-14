@@ -1,0 +1,18 @@
+{
+    "logistic_regression": {
+        "cv_macro_f1_mean": 0.9280459738583309,
+        "cv_macro_f1_std": 0.04448384380066162,
+        "test_macro_f1": 0.9117398565674428,
+        "implementation_precision": 0.8,
+        "implementation_recall": 0.8571428571428571,
+        "model_path": "D:\\voice-coding\\intent_ml\\models\\logistic_regression.joblib"
+    },
+    "linear_svm": {
+        "cv_macro_f1_mean": 0.9280459738583309,
+        "cv_macro_f1_std": 0.04448384380066162,
+        "test_macro_f1": 0.909920634920635,
+        "implementation_precision": 0.8461538461538461,
+        "implementation_recall": 0.7857142857142857,
+        "model_path": "D:\\voice-coding\\intent_ml\\models\\linear_svm.joblib"
+    }
+}
