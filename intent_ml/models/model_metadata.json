@@ -1,0 +1,43 @@
+{
+    "model_name": "Calibrated Linear SVM",
+    "model_type": "LinearSVC",
+    "feature_extraction": {
+        "type": "FeatureUnion",
+        "word_tfidf": {
+            "ngram_range": [
+                1,
+                2
+            ],
+            "sublinear_tf": true
+        },
+        "character_tfidf": {
+            "analyzer": "char_wb",
+            "ngram_range": [
+                3,
+                5
+            ],
+            "sublinear_tf": true
+        }
+    },
+    "classifier": {
+        "C": 1.0,
+        "class_weight": "balanced"
+    },
+    "calibration": {
+        "method": "sigmoid",
+        "cv": "StratifiedGroupKFold",
+        "n_splits": 3,
+        "random_state": 42
+    },
+    "authorization_threshold": 0.9,
+    "training_dataset": "intent_ml\\data\\development.csv",
+    "training_rows": 3247,
+    "unique_groups": 2119,
+    "classes": [
+        "AMBIGUOUS",
+        "EXPLANATION",
+        "IMPLEMENTATION",
+        "PROBLEM_LEVEL"
+    ],
+    "sklearn_version": "1.9.1"
+}

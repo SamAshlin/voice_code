@@ -3057,3 +3057,1003 @@ PRO_0728,Can you write the full C++ solution to remove duplicates from an unsort
 AMB_0900,Fix negative values in max_value,AMBIGUOUS,grp_2150
 IMP_0779,Wrap the distance calculation in abs() so max_value is never negative,IMPLEMENTATION,grp_2150
 PRO_0729,I want you to create a FastAPI endpoint that uploads an image and returns its size,PROBLEM_LEVEL,grp_2151
+PRO_0730,Write a Java solution for word break II with a few test cases,PROBLEM_LEVEL,grp_2152
+EXP_0651,Can you explain the intuition behind word break II?,EXPLANATION,grp_2152
+AMB_0901,"can you in Python, return the most frequent items in this function",AMBIGUOUS,grp_2153
+IMP_0780,"In Python, use sorted(counts.items(), key=lambda x: -x[1])[:k] to get the top k items in this function",IMPLEMENTATION,grp_2153
+AMB_0902,Prepare the intervals before merging in this code,AMBIGUOUS,grp_2154
+IMP_0781,Sort intervals with intervals.sort(key=lambda x: x[0]) before the merge loop in this code,IMPLEMENTATION,grp_2154
+AMB_0903,Fix the overflow problem,AMBIGUOUS,grp_2155
+IMP_0782,Use long instead of int for sum to avoid overflow for me,IMPLEMENTATION,grp_2155
+EXP_0652,"for my exam prep, can you explain this line: int[][] dp = new int[m + 1][n + 1];",EXPLANATION,grp_2156
+AMB_0904,Work on kth largest element in a stream,AMBIGUOUS,grp_2157
+PRO_0731,"for my assignment, give me the optimal Java solution for kth largest element in a stream",PROBLEM_LEVEL,grp_2157
+EXP_0653,Why is a min heap of size k a good fit for kth largest element in a stream,EXPLANATION,grp_2157
+AMB_0905,Ignore the unwanted characters in my submission,AMBIGUOUS,grp_2158
+IMP_0783,Use Character.isLetterOrDigit(c) to skip every other character in the palindrome check in my submission,IMPLEMENTATION,grp_2158
+EXP_0654,What is the purpose of int[] result = list.stream().mapToInt(Integer::intValue).toArray(); in this Java solution?,EXPLANATION,grp_2159
+AMB_0906,Skip the duplicates in the loop in this function,AMBIGUOUS,grp_2160
+IMP_0784,can you sort heights first and add a continue when heights[i] == heights[i - 1] in this function?,IMPLEMENTATION,grp_2160
+AMB_0907,Keep only the recent values,AMBIGUOUS,grp_2161
+IMP_0785,Use a deque(maxlen=k) to keep only the last k values,IMPLEMENTATION,grp_2161
+AMB_0908,Count the matching subarrays properly,AMBIGUOUS,grp_2162
+IMP_0786,"Add count += seen.get(prefix - k, 0) before updating seen[prefix]",IMPLEMENTATION,grp_2162
+PRO_0732,"hey, write a complete Python solution for additive number using backtracking",PROBLEM_LEVEL,grp_2163
+EXP_0655,What is the time and space complexity of solving additive number with backtracking?,EXPLANATION,grp_2163
+AMB_0909,Use a heap ordered the right way in this code,AMBIGUOUS,grp_2164
+IMP_0787,"Use PriorityQueue<int[]> pq = new PriorityQueue<>((a, b) -> a[1] - b[1]); in this code for me",IMPLEMENTATION,grp_2164
+AMB_0910,"In Python, stop the traversal from revisiting nodes",AMBIGUOUS,grp_2165
+IMP_0788,"go ahead and in Python, add a visited set and continue when the node is already in it",IMPLEMENTATION,grp_2165
+PRO_0733,Write a Java class for a union find structure with union by rank,PROBLEM_LEVEL,grp_2166
+AMB_0911,Prepare the intervals before merging in my submission,AMBIGUOUS,grp_2167
+IMP_0789,Sort intervals with intervals.sort(key=lambda x: x[0]) before the merge loop in my submission,IMPLEMENTATION,grp_2167
+AMB_0912,"hey, do minimum falling path sum for me",AMBIGUOUS,grp_2168
+PRO_0734,Solve minimum falling path sum in Java,PROBLEM_LEVEL,grp_2168
+EXP_0656,Why do we need in place dynamic programming for minimum falling path sum,EXPLANATION,grp_2168
+AMB_0913,Track the best window,AMBIGUOUS,grp_2169
+IMP_0790,"Update max_len with max(max_len, window_sum) after every window move",IMPLEMENTATION,grp_2169
+AMB_0914,please build the graph from the edges in the Solution class,AMBIGUOUS,grp_2170
+IMP_0791,"Build the adjacency list with map.computeIfAbsent(u, x -> new ArrayList<>()).add(v); in the Solution class asap",IMPLEMENTATION,grp_2170
+AMB_0915,Handle all the neighbors in the grid in my attempt,AMBIGUOUS,grp_2171
+IMP_0792,"Loop over the four neighbors with for dx, dy in [(1, 0), (-1, 0), (0, 1), (0, -1)] in my attempt",IMPLEMENTATION,grp_2171
+AMB_0916,i need you to fix the variable scope in the inner function in my submission,AMBIGUOUS,grp_2172
+IMP_0793,Declare nonlocal total at the top of the inner dfs function in my submission,IMPLEMENTATION,grp_2172
+PRO_0735,"for practice, solve the ones and zeroes problem in Java with optimal time complexity",PROBLEM_LEVEL,grp_2173
+EXP_0657,What is the brute force approach for ones and zeroes and why is it slow?,EXPLANATION,grp_2173
+PRO_0736,Solve reorganize string in Java thanks,PROBLEM_LEVEL,grp_2174
+EXP_0658,What is the idea behind using a max heap of character counts in reorganize string,EXPLANATION,grp_2174
+PRO_0737,Code peeking iterator in Java,PROBLEM_LEVEL,grp_2175
+EXP_0659,What is the brute force approach for peeking iterator and why is it slow?,EXPLANATION,grp_2175
+AMB_0917,Use a heap ordered the right way,AMBIGUOUS,grp_2176
+IMP_0794,"can you use PriorityQueue<int[]> pq = new PriorityQueue<>((a, b) -> a[1] - b[1]);",IMPLEMENTATION,grp_2176
+AMB_0918,Fix the pointer updates in the list reversal in my solution,AMBIGUOUS,grp_2177
+IMP_0795,Set prev = None before the loop and assign curr.next = prev on every iteration in my solution,IMPLEMENTATION,grp_2177
+AMB_0919,"can you in Java, fix what gets stored in the result list?",AMBIGUOUS,grp_2178
+IMP_0796,"In Java, add new ArrayList<>(path) to res instead of path",IMPLEMENTATION,grp_2178
+PRO_0738,"Solve find minimum in rotated sorted array II using binary search with duplicates, give the full Python program",PROBLEM_LEVEL,grp_2179
+EXP_0660,What is the time and space complexity of solving find minimum in rotated sorted array II with binary search with duplicates,EXPLANATION,grp_2179
+EXP_0661,"just curious, what does char[] chars = s.toCharArray(); Arrays.sort(chars); do in Java",EXPLANATION,grp_2180
+AMB_0920,Handle the head node case in the linked list in this method,AMBIGUOUS,grp_2181
+IMP_0797,"Create dummy = ListNode(0), set dummy.next = head and return dummy.next in this method",IMPLEMENTATION,grp_2181
+AMB_0921,Detect the repeated value in this method,AMBIGUOUS,grp_2182
+IMP_0798,"Return True as soon as prices[i] is found in seen, otherwise add it to seen in this method",IMPLEMENTATION,grp_2182
+PRO_0739,Write the Java class Solution for find if path exists in graph,PROBLEM_LEVEL,grp_2183
+EXP_0662,"i'm confused, explain the approach for find if path exists in graph",EXPLANATION,grp_2183
+AMB_0922,just update the heap for the neighbors in this method,AMBIGUOUS,grp_2184
+IMP_0799,"Use heapq.heappush(heap, (dist, node)) to push each neighbor onto the heap in this method",IMPLEMENTATION,grp_2184
+PRO_0740,Give me the optimal Java solution for design hit counter please,PROBLEM_LEVEL,grp_2185
+EXP_0663,Explain the optimal solution of design hit counter without writing code,EXPLANATION,grp_2185
+AMB_0923,"can you in Python, keep only the recent values in my interview prep code?",AMBIGUOUS,grp_2186
+IMP_0800,"In Python, use a deque(maxlen=k) to keep only the last k values in my interview prep code",IMPLEMENTATION,grp_2186
+AMB_0924,"could you in Python, maintain the stack properly in my LeetCode solution",AMBIGUOUS,grp_2187
+IMP_0801,"In Python, pop from the stack while stack and heights[stack[-1]] < heights[i] before pushing i in my LeetCode solution",IMPLEMENTATION,grp_2187
+AMB_0925,"In Java, stop the same cell being counted twice in my interview prep code",AMBIGUOUS,grp_2188
+IMP_0802,"In Java, set grid[i][j] = '0' before the recursive calls in my interview prep code please",IMPLEMENTATION,grp_2188
+EXP_0664,What does 1 << i do in Python,EXPLANATION,grp_2189
+EXP_0665,"hey, explain what map.put(nums[i], i); does in a LeetCode solution",EXPLANATION,grp_2190
+PRO_0741,could you write a Python class for a segment tree with range minimum queries?,PROBLEM_LEVEL,grp_2191
+EXP_0666,Can you explain this line: Deque<Integer> stack = new ArrayDeque<>();?,EXPLANATION,grp_2192
+PRO_0742,Write a Java solution for convert sorted list to binary search tree with a few test cases,PROBLEM_LEVEL,grp_2193
+EXP_0667,What is the idea behind using slow and fast pointers in convert sorted list to binary search tree,EXPLANATION,grp_2193
+AMB_0926,Speed up the recursive solution in my interview prep code,AMBIGUOUS,grp_2194
+IMP_0803,Decorate the recursive function with @lru_cache(maxsize=None) in my interview prep code,IMPLEMENTATION,grp_2194
+AMB_0927,"In Java, make the string building efficient in this method for me",AMBIGUOUS,grp_2195
+IMP_0804,"In Java, use StringBuilder sb and call sb.append(c) inside the loop, then return sb.toString() in this method thanks",IMPLEMENTATION,grp_2195
+EXP_0668,Explain what dp = [[0] * (n + 1) for _ in range(m + 1)] does in a LeetCode solution,EXPLANATION,grp_2196
+PRO_0743,i need you to write a Python solution for graph valid tree with a few test cases,PROBLEM_LEVEL,grp_2197
+EXP_0669,Can you explain the intuition behind graph valid tree?,EXPLANATION,grp_2197
+EXP_0670,"Can you explain this line: q = deque([(0, 0)])",EXPLANATION,grp_2198
+AMB_0928,can you make the heap return the largest item?,AMBIGUOUS,grp_2199
+IMP_0805,i need you to push -num onto the heap to simulate a max heap with heapq,IMPLEMENTATION,grp_2199
+PRO_0744,Write a Python program that generates all subsets using bitmasks,PROBLEM_LEVEL,grp_2200
+EXP_0671,"i'm confused, why do we write return max(self.maxDepth(root.left), self.maxDepth(root.right)) + 1 in Python DSA problems",EXPLANATION,grp_2201
+AMB_0929,Count the frequencies properly in the Solution class,AMBIGUOUS,grp_2202
+IMP_0806,"Update the count with map.put(c, map.getOrDefault(c, 0) + 1); in the Solution class",IMPLEMENTATION,grp_2202
+AMB_0930,"In Python, simplify the pair generation",AMBIGUOUS,grp_2203
+IMP_0807,"please in Python, use itertools.combinations(nums, 2) instead of the nested loops",IMPLEMENTATION,grp_2203
+AMB_0931,Help me with sum of two integers,AMBIGUOUS,grp_2204
+PRO_0745,I need the full Python code for sum of two integers,PROBLEM_LEVEL,grp_2204
+EXP_0672,Walk me through solving sum of two integers using bit manipulation,EXPLANATION,grp_2204
+AMB_0932,Return the right array type in my attempt,AMBIGUOUS,grp_2205
+IMP_0808,now convert the list to an int[] with list.stream().mapToInt(Integer::intValue).toArray() in my attempt,IMPLEMENTATION,grp_2205
+PRO_0746,Write a complete Java solution for ransom note using a frequency array,PROBLEM_LEVEL,grp_2206
+EXP_0673,Why is a frequency array a good fit for ransom note?,EXPLANATION,grp_2206
+PRO_0747,i need you to solve convert BST to greater tree in Python,PROBLEM_LEVEL,grp_2207
+EXP_0674,Why is reverse inorder traversal a good fit for convert BST to greater tree?,EXPLANATION,grp_2207
+PRO_0748,Give me the optimal Python solution for delete nodes and return forest,PROBLEM_LEVEL,grp_2208
+EXP_0675,Walk me through solving delete nodes and return forest using dfs with a hash set,EXPLANATION,grp_2208
+AMB_0933,"hey, set up the cache table correctly in my submission",AMBIGUOUS,grp_2209
+IMP_0809,Initialize cache as [[0] * (n + 1) for _ in range(m + 1)] before filling the table in my submission asap,IMPLEMENTATION,grp_2209
+AMB_0934,Stop the traversal from revisiting nodes thanks,AMBIGUOUS,grp_2210
+IMP_0810,Add a lookup set and continue when the node is already in it,IMPLEMENTATION,grp_2210
+EXP_0676,"Explain what PriorityQueue<int[]> pq = new PriorityQueue<>((a, b) -> a[1] - b[1]); does in a LeetCode solution",EXPLANATION,grp_2211
+AMB_0935,Fix the midpoint calculation,AMBIGUOUS,grp_2212
+IMP_0811,Compute mid with (left + right) // 2 inside the while loop,IMPLEMENTATION,grp_2212
+PRO_0749,Write a Python solution for design a text editor with a few test cases,PROBLEM_LEVEL,grp_2213
+EXP_0677,How does two stacks help in solving design a text editor?,EXPLANATION,grp_2213
+AMB_0936,Count the frequencies properly in this method,AMBIGUOUS,grp_2214
+IMP_0812,"just update the count with map.put(c, map.getOrDefault(c, 0) + 1); in this method",IMPLEMENTATION,grp_2214
+PRO_0750,keys and rooms leetcode solution in Java,PROBLEM_LEVEL,grp_2215
+EXP_0678,sorry if this is basic but can you explain the intuition behind keys and rooms,EXPLANATION,grp_2215
+AMB_0937,Make dfs return something useful in my solution,AMBIGUOUS,grp_2216
+IMP_0813,Change the return type of dfs from void to int and return the subtree sum in my solution,IMPLEMENTATION,grp_2216
+PRO_0751,Write a complete Java solution for longest word in dictionary using a trie,PROBLEM_LEVEL,grp_2217
+EXP_0679,What is the time and space complexity of solving longest word in dictionary with a trie,EXPLANATION,grp_2217
+AMB_0938,"In Python, return the result as a string in my submission",AMBIGUOUS,grp_2218
+IMP_0814,"In Python, return ''.join(res) instead of the list res in my submission",IMPLEMENTATION,grp_2218
+AMB_0939,Handle the grid edges in my DSA practice code,AMBIGUOUS,grp_2219
+IMP_0815,Add 0 <= r < rows and 0 <= c < cols before accessing matrix[r][c] in my DSA practice code,IMPLEMENTATION,grp_2219
+AMB_0940,Take a look at string compression,AMBIGUOUS,grp_2220
+PRO_0752,please give me the Java solution for LeetCode string compression,PROBLEM_LEVEL,grp_2220
+EXP_0680,Explain the approach for string compression,EXPLANATION,grp_2220
+AMB_0941,Remove the recursion from the traversal,AMBIGUOUS,grp_2221
+IMP_0816,Replace the recursion with an iterative inorder traversal using a Deque<TreeNode> asap,IMPLEMENTATION,grp_2221
+PRO_0753,Can you solve stream of characters in Java using a trie of reversed words please?,PROBLEM_LEVEL,grp_2222
+EXP_0681,How does a trie of reversed words help in solving stream of characters?,EXPLANATION,grp_2222
+PRO_0754,Give me the optimal Java solution for hamming distance,PROBLEM_LEVEL,grp_2223
+EXP_0682,sorry if this is basic but explain the hamming distance solution that uses XOR and bit counting,EXPLANATION,grp_2223
+PRO_0755,could you write a Java program that solves the N Queens problem and prints all board configurations,PROBLEM_LEVEL,grp_2224
+AMB_0942,I'm stuck on interleaving string,AMBIGUOUS,grp_2225
+PRO_0756,interleaving string leetcode solution in Java,PROBLEM_LEVEL,grp_2225
+EXP_0683,Explain the optimal solution of interleaving string without writing code,EXPLANATION,grp_2225
+AMB_0943,Fix the queue handling in the BFS in my DSA practice code,AMBIGUOUS,grp_2226
+IMP_0817,Use collections.deque and popleft() for the BFS queue instead of a list in my DSA practice code,IMPLEMENTATION,grp_2226
+AMB_0944,Build the graph from the edges in this code,AMBIGUOUS,grp_2227
+IMP_0818,Use collections.defaultdict(list) to build the adjacency list from the edges in this code,IMPLEMENTATION,grp_2227
+AMB_0945,"now in Python, avoid recomputing the subproblems in this function",AMBIGUOUS,grp_2228
+IMP_0819,"In Python, return cache[i][j] when it is already computed, otherwise store the result in cache[i][j] in this function",IMPLEMENTATION,grp_2228
+AMB_0946,Avoid stale entries from the heap in the Solution class,AMBIGUOUS,grp_2229
+IMP_0820,Skip the popped node with continue if dist > distances[node] in the Solution class,IMPLEMENTATION,grp_2229
+PRO_0757,"Write the Python code for shortest bridge, both brute force and optimized asap",PROBLEM_LEVEL,grp_2230
+EXP_0684,What is the time and space complexity of solving shortest bridge with dfs and bfs?,EXPLANATION,grp_2230
+AMB_0947,"In Python, precompute the running sums in this function",AMBIGUOUS,grp_2231
+IMP_0821,"In Python, fill prefix[i + 1] = prefix[i] + heights[i] in a prefix sum array in this function",IMPLEMENTATION,grp_2231
+PRO_0758,"Solve max area of island using dfs, give the full Python program",PROBLEM_LEVEL,grp_2232
+EXP_0685,What is the time and space complexity of solving max area of island with dfs,EXPLANATION,grp_2232
+PRO_0759,Write a complete Python solution for open the lock using bfs for me,PROBLEM_LEVEL,grp_2233
+EXP_0686,Explain the open the lock solution that uses bfs,EXPLANATION,grp_2233
+PRO_0760,Write a Python class for a doubly linked list with insert at head and delete by value,PROBLEM_LEVEL,grp_2234
+AMB_0948,Update the window sum when the window moves in the Solution class,AMBIGUOUS,grp_2235
+IMP_0822,Subtract scores[left] from window_sum before incrementing left in the Solution class,IMPLEMENTATION,grp_2235
+PRO_0761,Can you solve shortest path in binary matrix in Java using bfs?,PROBLEM_LEVEL,grp_2236
+EXP_0687,What is the time and space complexity of solving shortest path in binary matrix with bfs,EXPLANATION,grp_2236
+PRO_0762,"for practice, create a Java class for a hash map with separate chaining and resizing",PROBLEM_LEVEL,grp_2237
+AMB_0949,"In Java, sort the intervals correctly in my LeetCode solution",AMBIGUOUS,grp_2238
+IMP_0823,"In Java, call Arrays.sort(intervals, (a, b) -> Integer.compare(a[0], b[0])); before merging in my LeetCode solution",IMPLEMENTATION,grp_2238
+PRO_0763,Give me the Java solution for LeetCode find the difference,PROBLEM_LEVEL,grp_2239
+EXP_0688,"just curious, what is the idea behind using XOR in find the difference",EXPLANATION,grp_2239
+PRO_0764,Give me the optimal Python solution for odd even linked list for me,PROBLEM_LEVEL,grp_2240
+EXP_0689,Explain the odd even linked list solution that uses pointer rewiring,EXPLANATION,grp_2240
+AMB_0950,"In Python, stop cells from being counted twice in my interview prep code",AMBIGUOUS,grp_2241
+IMP_0824,"In Python, set board[r][c] = '0' before the recursive calls in my interview prep code",IMPLEMENTATION,grp_2241
+AMB_0951,"hey, get the smallest items efficiently in this method",AMBIGUOUS,grp_2242
+IMP_0825,Call heapq.heapify(tasks) before popping the smallest elements in this method,IMPLEMENTATION,grp_2242
+AMB_0952,Fix the results list in the backtracking in my interview prep code,AMBIGUOUS,grp_2243
+IMP_0826,Append path[:] instead of path to res when a full combination is found in my interview prep code,IMPLEMENTATION,grp_2243
+AMB_0953,I'm stuck on beautiful arrangement asap,AMBIGUOUS,grp_2244
+PRO_0765,Provide a Python implementation that solves beautiful arrangement,PROBLEM_LEVEL,grp_2244
+EXP_0690,Explain the approach for beautiful arrangement,EXPLANATION,grp_2244
+PRO_0766,Code cherry pickup in Python please,PROBLEM_LEVEL,grp_2245
+EXP_0691,What is the time and space complexity of solving cherry pickup with 3D dynamic programming?,EXPLANATION,grp_2245
+EXP_0692,Can you explain this line: for (int[] dir : dirs)?,EXPLANATION,grp_2246
+PRO_0767,"Write a Java class for a generic stack with push, pop, peek and isEmpty",PROBLEM_LEVEL,grp_2247
+AMB_0954,please sort the intervals correctly in my solution,AMBIGUOUS,grp_2248
+IMP_0827,"Call Arrays.sort(intervals, (a, b) -> Integer.compare(a[0], b[0])); before merging in my solution",IMPLEMENTATION,grp_2248
+AMB_0955,Flip the matrix the right way in my DSA practice code,AMBIGUOUS,grp_2249
+IMP_0828,Transpose the matrix with board = list(zip(*board)) in my DSA practice code,IMPLEMENTATION,grp_2249
+AMB_0956,Can you help with expression add operators in Python?,AMBIGUOUS,grp_2250
+PRO_0768,Solve expression add operators in Python,PROBLEM_LEVEL,grp_2250
+EXP_0693,What is the time and space complexity of solving expression add operators with backtracking?,EXPLANATION,grp_2250
+AMB_0957,Fix the loop condition in the search in this code thanks,AMBIGUOUS,grp_2251
+IMP_0829,Change the condition from left < right to left <= right in the while loop in this code,IMPLEMENTATION,grp_2251
+PRO_0769,Solve the combination sum III problem in Java with optimal time complexity,PROBLEM_LEVEL,grp_2252
+EXP_0694,Explain the combination sum III solution that uses backtracking,EXPLANATION,grp_2252
+AMB_0958,Make s editable in my submission,AMBIGUOUS,grp_2253
+IMP_0830,Convert s to a list with list(s) so that characters can be swapped in place in my submission,IMPLEMENTATION,grp_2253
+AMB_0959,"just in Python, skip the duplicates in the loop in this function",AMBIGUOUS,grp_2254
+IMP_0831,"In Python, sort scores first and add a continue when scores[i] == scores[i - 1] in this function",IMPLEMENTATION,grp_2254
+AMB_0960,Prevent the recursion error in my solution,AMBIGUOUS,grp_2255
+IMP_0832,Call sys.setrecursionlimit(10**6) at the top of the file in my solution,IMPLEMENTATION,grp_2255
+PRO_0770,Provide a Java implementation that solves bus routes,PROBLEM_LEVEL,grp_2256
+EXP_0695,What is the brute force approach for bus routes and why is it slow,EXPLANATION,grp_2256
+AMB_0961,Fix the pointer updates in the list reversal in my DSA practice code,AMBIGUOUS,grp_2257
+IMP_0833,Set prev = None before the loop and assign curr.next = prev on every iteration in my DSA practice code,IMPLEMENTATION,grp_2257
+AMB_0962,Make the grid access safe in my DSA practice code,AMBIGUOUS,grp_2258
+IMP_0834,Add i < 0 || j < 0 || i >= m || j >= n as a guard before accessing grid[i][j] in my DSA practice code,IMPLEMENTATION,grp_2258
+AMB_0963,"In Python, fix the window shrinking logic in my LeetCode solution",AMBIGUOUS,grp_2259
+IMP_0835,"In Python, move the left pointer forward while the window holds more than 2 distinct characters in my LeetCode solution",IMPLEMENTATION,grp_2259
+PRO_0771,Can you solve maximum number of balloons in Python using character counting,PROBLEM_LEVEL,grp_2260
+EXP_0696,Explain the approach for maximum number of balloons,EXPLANATION,grp_2260
+PRO_0772,"Write a Java class that implements a singly linked list with add, remove and reverse methods",PROBLEM_LEVEL,grp_2261
+EXP_0697,"What does curr.next, prev, curr = prev, curr, curr.next do in Python?",EXPLANATION,grp_2262
+PRO_0773,Write a Python solution for subtree of another tree with a few test cases,PROBLEM_LEVEL,grp_2263
+EXP_0698,How does recursion help in solving subtree of another tree,EXPLANATION,grp_2263
+AMB_0964,please skip the duplicates in the loop in my submission,AMBIGUOUS,grp_2264
+IMP_0836,Sort costs first and add a continue when costs[i] == costs[i - 1] in my submission,IMPLEMENTATION,grp_2264
+PRO_0774,i need you to matchsticks to square leetcode solution in Python,PROBLEM_LEVEL,grp_2265
+EXP_0699,Why is backtracking a good fit for matchsticks to square?,EXPLANATION,grp_2265
+PRO_0775,Can you solve car pooling in Java using a difference array,PROBLEM_LEVEL,grp_2266
+EXP_0700,Explain the optimal solution of car pooling without writing code,EXPLANATION,grp_2266
+AMB_0965,Handle the not found case in the search,AMBIGUOUS,grp_2267
+IMP_0837,just return -1 after the loop when no index matches,IMPLEMENTATION,grp_2267
+EXP_0701,What is the purpose of res.add(new ArrayList<>(path)); in this Java solution,EXPLANATION,grp_2268
+EXP_0702,Why do we write int[] count = new int[26]; count[c - 'a']++; in Java DSA problems,EXPLANATION,grp_2269
+AMB_0966,Handle the empty tree case in the Solution class for me,AMBIGUOUS,grp_2270
+IMP_0838,Add if (root == null) return 0; as the first line of the method in the Solution class,IMPLEMENTATION,grp_2270
+AMB_0967,Add the missing base case to the tree function in my DSA practice code,AMBIGUOUS,grp_2271
+IMP_0839,go ahead and return 0 when root is None at the start of the recursive function in my DSA practice code,IMPLEMENTATION,grp_2271
+AMB_0968,Handle the trivial amount,AMBIGUOUS,grp_2272
+IMP_0840,Return 0 at the start when amount == 0,IMPLEMENTATION,grp_2272
+AMB_0969,Track which items are used in my interview prep code,AMBIGUOUS,grp_2273
+IMP_0841,please test whether item i is used with mask & (1 << i) and set it with mask | (1 << i) in my interview prep code,IMPLEMENTATION,grp_2273
+AMB_0970,please can you help with jump game III in Java,AMBIGUOUS,grp_2274
+PRO_0776,"hey, solve jump game III in Java",PROBLEM_LEVEL,grp_2274
+EXP_0703,Why is bfs a good fit for jump game III,EXPLANATION,grp_2274
+PRO_0777,i need you to write a complete Java solution for boats to save people using sorting and two pointers,PROBLEM_LEVEL,grp_2275
+EXP_0704,"I understand the code for boats to save people but not why sorting and two pointers works, can you explain",EXPLANATION,grp_2275
+AMB_0971,can you update the answer at the right place in my LeetCode solution,AMBIGUOUS,grp_2276
+IMP_0842,Move the update of best out of the inner loop and place it right after the inner loop ends in my LeetCode solution,IMPLEMENTATION,grp_2276
+EXP_0705,"Why do we write left, right = 0, len(nums) - 1 in Python DSA problems?",EXPLANATION,grp_2277
+PRO_0778,squares of a sorted array leetcode solution in Python for me,PROBLEM_LEVEL,grp_2278
+EXP_0706,What is the idea behind using two pointers in squares of a sorted array?,EXPLANATION,grp_2278
+PRO_0779,Solve the max consecutive ones III problem in Python with optimal time complexity,PROBLEM_LEVEL,grp_2279
+EXP_0707,"just curious, explain the optimal solution of max consecutive ones III without writing code",EXPLANATION,grp_2279
+PRO_0780,Solve the making a large island problem in Python with optimal time complexity,PROBLEM_LEVEL,grp_2280
+EXP_0708,"I understand the code for making a large island but not why union find works, can you explain",EXPLANATION,grp_2280
+PRO_0781,Solve the encode and decode strings problem in Python with optimal time complexity,PROBLEM_LEVEL,grp_2281
+EXP_0709,What is the idea behind using length prefix encoding in encode and decode strings,EXPLANATION,grp_2281
+AMB_0972,Count the letters efficiently in my DSA practice code,AMBIGUOUS,grp_2282
+IMP_0843,please use int[] count = new int[26] and increment count[c - 'a'] for each character in my DSA practice code,IMPLEMENTATION,grp_2282
+PRO_0782,Write a Python class for a graph using an adjacency list with BFS and DFS methods,PROBLEM_LEVEL,grp_2283
+AMB_0973,"In Python, replace the manual search with something better in my solution",AMBIGUOUS,grp_2284
+IMP_0844,"In Python, use bisect_left(nums, k) to find the insertion index instead of the manual loop in my solution",IMPLEMENTATION,grp_2284
+PRO_0783,Write a Python program that finds the longest common subsequence and prints the subsequence itself,PROBLEM_LEVEL,grp_2285
+PRO_0784,Give me the optimal Java solution for employee free time,PROBLEM_LEVEL,grp_2286
+EXP_0710,Can you explain the intuition behind employee free time?,EXPLANATION,grp_2286
+EXP_0711,sorry if this is basic but why do we write graph = defaultdict(list) in Python DSA problems,EXPLANATION,grp_2287
+PRO_0785,Provide a Java implementation that solves unique binary search trees II,PROBLEM_LEVEL,grp_2288
+EXP_0712,How does recursion help in solving unique binary search trees II,EXPLANATION,grp_2288
+PRO_0786,diagonal traverse leetcode solution in Python please,PROBLEM_LEVEL,grp_2289
+EXP_0713,Why do we need index arithmetic for diagonal traverse,EXPLANATION,grp_2289
+AMB_0974,Fix the string comparison in the Solution class for me,AMBIGUOUS,grp_2290
+IMP_0845,could you change == to .equals() when comparing the two Strings in the Solution class,IMPLEMENTATION,grp_2290
+AMB_0975,Fix what the recursive function returns in my interview prep code,AMBIGUOUS,grp_2291
+IMP_0846,"Return max(left_depth, right_depth) + 1 at the end of the function in my interview prep code asap",IMPLEMENTATION,grp_2291
+PRO_0787,Solve the design twitter problem in Python with optimal time complexity,PROBLEM_LEVEL,grp_2292
+EXP_0714,What is the brute force approach for design twitter and why is it slow?,EXPLANATION,grp_2292
+PRO_0788,Write a complete Java solution for next greater element II using a monotonic stack on a circular array,PROBLEM_LEVEL,grp_2293
+EXP_0715,Explain the optimal solution of next greater element II without writing code,EXPLANATION,grp_2293
+PRO_0789,Give me the optimal Python solution for queue reconstruction by height for me,PROBLEM_LEVEL,grp_2294
+EXP_0716,sorry if this is basic but what is the brute force approach for queue reconstruction by height and why is it slow,EXPLANATION,grp_2294
+PRO_0790,Provide a Java implementation that solves maximum product of splitted binary tree,PROBLEM_LEVEL,grp_2295
+EXP_0717,What is the time and space complexity of solving maximum product of splitted binary tree with dfs,EXPLANATION,grp_2295
+AMB_0976,can you update the window sum when the window moves?,AMBIGUOUS,grp_2296
+IMP_0847,Subtract values[left] from window_sum before incrementing left,IMPLEMENTATION,grp_2296
+PRO_0791,Can you solve longest substring with at least k repeating characters in Python using divide and conquer?,PROBLEM_LEVEL,grp_2297
+EXP_0718,"i'm confused, how does divide and conquer help in solving longest substring with at least k repeating characters",EXPLANATION,grp_2297
+EXP_0719,"Why do we write for a, b in zip(s, s[1:]): in Python DSA problems?",EXPLANATION,grp_2298
+AMB_0977,"In Python, finish the rotation in my interview prep code",AMBIGUOUS,grp_2299
+IMP_0848,"In Python, reverse each row with row.reverse() after the transpose in my interview prep code",IMPLEMENTATION,grp_2299
+PRO_0792,Write a Python program that implements Kruskal's algorithm with a union find class,PROBLEM_LEVEL,grp_2300
+PRO_0793,Code 132 pattern in Java,PROBLEM_LEVEL,grp_2301
+EXP_0720,Why do we need a monotonic stack for 132 pattern,EXPLANATION,grp_2301
+PRO_0794,Write the Python class Solution for allocate minimum number of pages,PROBLEM_LEVEL,grp_2302
+EXP_0721,Why do we need binary search on the answer for allocate minimum number of pages?,EXPLANATION,grp_2302
+PRO_0795,Write the Python class Solution for possible bipartition,PROBLEM_LEVEL,grp_2303
+EXP_0722,Explain the approach for possible bipartition,EXPLANATION,grp_2303
+AMB_0978,Fix the window shrinking logic in my DSA practice code,AMBIGUOUS,grp_2304
+IMP_0849,Move the left pointer forward while the window holds more than 10 distinct characters in my DSA practice code,IMPLEMENTATION,grp_2304
+AMB_0979,"i need you to in Python, fix the variable scope in the inner function",AMBIGUOUS,grp_2305
+IMP_0850,"In Python, declare nonlocal longest at the top of the inner traverse function",IMPLEMENTATION,grp_2305
+PRO_0796,assign cookies leetcode solution in Java,PROBLEM_LEVEL,grp_2306
+EXP_0723,Walk me through solving assign cookies using greedy sorting,EXPLANATION,grp_2306
+PRO_0797,Can you solve maximum sum circular subarray in Python using Kadane's algorithm,PROBLEM_LEVEL,grp_2307
+EXP_0724,What is the brute force approach for maximum sum circular subarray and why is it slow?,EXPLANATION,grp_2307
+AMB_0980,Fix the starting value of min_len in the Solution class,AMBIGUOUS,grp_2308
+IMP_0851,i need you to initialize min_len to float('inf') instead of 0 in the Solution class,IMPLEMENTATION,grp_2308
+PRO_0798,Give me the Java solution for LeetCode most stones removed with same row or column,PROBLEM_LEVEL,grp_2309
+EXP_0725,How does union find help in solving most stones removed with same row or column,EXPLANATION,grp_2309
+AMB_0981,Visit all the neighbors in my attempt,AMBIGUOUS,grp_2310
+IMP_0852,"i need you to iterate with for (int[] d : dirs) where dirs = {{1, 0}, {-1, 0}, {0, 1}, {0, -1}} in my attempt",IMPLEMENTATION,grp_2310
+AMB_0982,"In Java, keep track of the best ans in my attempt",AMBIGUOUS,grp_2311
+IMP_0853,"In Java, use Math.max to update ans inside the loop in my attempt",IMPLEMENTATION,grp_2311
+PRO_0799,Solve reverse vowels of a string in Java,PROBLEM_LEVEL,grp_2312
+EXP_0726,Explain the reverse vowels of a string solution that uses two pointers,EXPLANATION,grp_2312
+PRO_0800,can you give me the Python solution for LeetCode single element in a sorted array?,PROBLEM_LEVEL,grp_2313
+EXP_0727,What is the brute force approach for single element in a sorted array and why is it slow,EXPLANATION,grp_2313
+AMB_0983,Flip the matrix the right way,AMBIGUOUS,grp_2314
+IMP_0854,Transpose the matrix with board = list(zip(*board)) asap,IMPLEMENTATION,grp_2314
+AMB_0984,"In Python, fix the binary search bounds in my LeetCode solution",AMBIGUOUS,grp_2315
+IMP_0855,"In Python, change right = len(values) to right = len(values) - 1 in the binary search setup in my LeetCode solution",IMPLEMENTATION,grp_2315
+AMB_0985,Keep a count of the matches in this method,AMBIGUOUS,grp_2316
+IMP_0856,Add a counter max_len and increment it each time heights[i] equals goal in this method,IMPLEMENTATION,grp_2316
+AMB_0986,Handle all the neighbors in the grid,AMBIGUOUS,grp_2317
+IMP_0857,"Loop over the four neighbors with for dx, dy in [(1, 0), (-1, 0), (0, 1), (0, -1)]",IMPLEMENTATION,grp_2317
+EXP_0728,What is the difference between ArrayList and LinkedList in Java for DSA problems?,EXPLANATION,grp_2318
+AMB_0987,Precompute the running sums in my interview prep code,AMBIGUOUS,grp_2319
+IMP_0858,please fill prefix[i + 1] = prefix[i] + tasks[i] in a prefix sum array in my interview prep code,IMPLEMENTATION,grp_2319
+AMB_0988,"In Java, return the right array type",AMBIGUOUS,grp_2320
+IMP_0859,"In Java, convert the list to an int[] with list.stream().mapToInt(Integer::intValue).toArray()",IMPLEMENTATION,grp_2320
+PRO_0801,"Solve 01 matrix using multi source bfs, give the full Java program",PROBLEM_LEVEL,grp_2321
+EXP_0729,What is the time and space complexity of solving 01 matrix with multi source bfs?,EXPLANATION,grp_2321
+AMB_0989,"In Python, count the matching subarrays properly",AMBIGUOUS,grp_2322
+IMP_0860,"In Python, add count += seen.get(prefix - k, 0) before updating seen[prefix]",IMPLEMENTATION,grp_2322
+PRO_0802,I need the full Python code for trim a binary search tree,PROBLEM_LEVEL,grp_2323
+EXP_0730,How does recursion help in solving trim a binary search tree?,EXPLANATION,grp_2323
+AMB_0990,Keep track of the previous node,AMBIGUOUS,grp_2324
+IMP_0861,Add a TreeNode prev = null field and update it after visiting each node,IMPLEMENTATION,grp_2324
+EXP_0731,When does binary search on the answer apply,EXPLANATION,grp_2325
+PRO_0803,Provide a Python implementation that solves number of 1 bits,PROBLEM_LEVEL,grp_2326
+EXP_0732,What is the time and space complexity of solving number of 1 bits with Brian Kernighan's trick,EXPLANATION,grp_2326
+AMB_0991,now make s editable in the Solution class,AMBIGUOUS,grp_2327
+IMP_0862,Convert s to a list with list(s) so that characters can be swapped in place in the Solution class,IMPLEMENTATION,grp_2327
+AMB_0992,"In Java, make the string building efficient in my LeetCode solution",AMBIGUOUS,grp_2328
+IMP_0863,"In Java, use StringBuilder sb and call sb.append(c) inside the loop, then return sb.toString() in my LeetCode solution",IMPLEMENTATION,grp_2328
+AMB_0993,can you count the matching subarrays properly in the Solution class?,AMBIGUOUS,grp_2329
+IMP_0864,"Add count += seen.get(prefix - k, 0) before updating seen[prefix] in the Solution class",IMPLEMENTATION,grp_2329
+EXP_0733,How does Java's StringBuilder differ from String in performance,EXPLANATION,grp_2330
+EXP_0734,Explain what ListNode dummy = new ListNode(0); dummy.next = head; does in a LeetCode solution,EXPLANATION,grp_2331
+AMB_0994,Count the letters efficiently,AMBIGUOUS,grp_2332
+IMP_0865,Use int[] count = new int[26] and increment count[c - 'a'] for each character,IMPLEMENTATION,grp_2332
+PRO_0804,i need you to write a Python solution for as far from land as possible with a few test cases,PROBLEM_LEVEL,grp_2333
+EXP_0735,Why do we need multi source bfs for as far from land as possible?,EXPLANATION,grp_2333
+AMB_0995,please count the frequencies properly in this function,AMBIGUOUS,grp_2334
+IMP_0866,"go ahead and update the count with map.put(c, map.getOrDefault(c, 0) + 1); in this function",IMPLEMENTATION,grp_2334
+PRO_0805,determine if two strings are close leetcode solution in Python,PROBLEM_LEVEL,grp_2335
+EXP_0736,sorry if this is basic but explain the determine if two strings are close solution that uses frequency comparison,EXPLANATION,grp_2335
+PRO_0806,Code top k frequent words in Java,PROBLEM_LEVEL,grp_2336
+EXP_0737,Explain the optimal solution of top k frequent words without writing code,EXPLANATION,grp_2336
+AMB_0996,just fix the window shrinking logic,AMBIGUOUS,grp_2337
+IMP_0867,Move the left pointer forward while the window holds more than 7 distinct characters,IMPLEMENTATION,grp_2337
+PRO_0807,Give me the Python solution for LeetCode longest repeating character replacement,PROBLEM_LEVEL,grp_2338
+EXP_0738,Walk me through solving longest repeating character replacement using a sliding window with character counts,EXPLANATION,grp_2338
+AMB_0997,"In Java, fix what gets stored in the result list in my submission",AMBIGUOUS,grp_2339
+IMP_0868,"In Java, add new ArrayList<>(path) to res instead of path in my submission thanks",IMPLEMENTATION,grp_2339
+AMB_0998,Fix the string comparison in my submission,AMBIGUOUS,grp_2340
+IMP_0869,Change == to .equals() when comparing the two Strings in my submission,IMPLEMENTATION,grp_2340
+PRO_0808,Write the Python class Solution for maximum length of repeated subarray,PROBLEM_LEVEL,grp_2341
+EXP_0739,Explain the optimal solution of maximum length of repeated subarray without writing code,EXPLANATION,grp_2341
+AMB_0999,Need help with the find all duplicates in an array leetcode question,AMBIGUOUS,grp_2342
+PRO_0809,"for my assignment, code find all duplicates in an array in Python",PROBLEM_LEVEL,grp_2342
+EXP_0740,What is the idea behind using index marking in find all duplicates in an array,EXPLANATION,grp_2342
+AMB_1000,i need you to detect the duplicate in this code,AMBIGUOUS,grp_2343
+IMP_0870,Use Set<Integer> seen = new HashSet<>(); and return true if !seen.add(num) in this code,IMPLEMENTATION,grp_2343
+PRO_0810,"please write the Python code for last stone weight, both brute force and optimized",PROBLEM_LEVEL,grp_2344
+EXP_0741,"just curious, explain the last stone weight solution that uses a max heap",EXPLANATION,grp_2344
+PRO_0811,i need you to write a Python solution for smallest range covering elements from k lists with a few test cases,PROBLEM_LEVEL,grp_2345
+EXP_0742,How does a min heap help in solving smallest range covering elements from k lists,EXPLANATION,grp_2345
+AMB_1001,Clean up the indexing in the loop in my DSA practice code,AMBIGUOUS,grp_2346
+IMP_0871,Use enumerate(scores) to get the index and the value in the loop in my DSA practice code thanks,IMPLEMENTATION,grp_2346
+AMB_1002,Stop the same cell being counted twice in my submission,AMBIGUOUS,grp_2347
+IMP_0872,Set matrix[i][j] = '0' before the recursive calls in my submission,IMPLEMENTATION,grp_2347
+AMB_1003,Speed up the recursive solution asap,AMBIGUOUS,grp_2348
+IMP_0873,Decorate the recursive function with @lru_cache(maxsize=None),IMPLEMENTATION,grp_2348
+PRO_0812,Provide a Python implementation that solves count of smaller numbers after self,PROBLEM_LEVEL,grp_2349
+EXP_0743,Walk me through solving count of smaller numbers after self using a Fenwick tree,EXPLANATION,grp_2349
+AMB_1004,Update the answer at the right place in my attempt,AMBIGUOUS,grp_2350
+IMP_0874,Move the update of min_len out of the inner loop and place it right after the inner loop ends in my attempt,IMPLEMENTATION,grp_2350
+EXP_0744,Explain what while (!queue.isEmpty()) { int size = queue.size(); does in a LeetCode solution,EXPLANATION,grp_2351
+AMB_1005,Sort the intervals correctly in the Solution class,AMBIGUOUS,grp_2352
+IMP_0875,"Call Arrays.sort(intervals, (a, b) -> Integer.compare(a[0], b[0])); before merging in the Solution class",IMPLEMENTATION,grp_2352
+AMB_1006,Make the pair search over values faster,AMBIGUOUS,grp_2353
+IMP_0876,i need you to replace the nested loop with a dictionary lookup of goal - values[i] in a single pass,IMPLEMENTATION,grp_2353
+AMB_1007,could you detect the repeated value?,AMBIGUOUS,grp_2354
+IMP_0877,"Return True as soon as costs[i] is found in visited, otherwise add it to visited",IMPLEMENTATION,grp_2354
+AMB_1008,Fix the dp transition in my DSA practice code,AMBIGUOUS,grp_2355
+IMP_0878,"Change dp[i] = dp[i - 1] + 1 to dp[i] = min(dp[i], dp[i - coin] + 1) in my DSA practice code",IMPLEMENTATION,grp_2355
+AMB_1009,"In Python, return the most frequent items in my interview prep code",AMBIGUOUS,grp_2356
+IMP_0879,"In Python, use sorted(counts.items(), key=lambda x: -x[1])[:k] to get the top k items in my interview prep code please",IMPLEMENTATION,grp_2356
+PRO_0813,Write the Python class Solution for minimum cost for tickets,PROBLEM_LEVEL,grp_2357
+EXP_0745,"I understand the code for minimum cost for tickets but not why dynamic programming over days works, can you explain",EXPLANATION,grp_2357
+PRO_0814,could you write a Java solution for restore ip addresses with a few test cases,PROBLEM_LEVEL,grp_2358
+EXP_0746,Explain the approach for restore ip addresses,EXPLANATION,grp_2358
+AMB_1010,now help me with magnetic force between two balls,AMBIGUOUS,grp_2359
+PRO_0815,"Solve magnetic force between two balls using binary search on the answer, give the full Python program",PROBLEM_LEVEL,grp_2359
+EXP_0747,Can you explain the intuition behind magnetic force between two balls?,EXPLANATION,grp_2359
+PRO_0816,Write a Python program that reads numbers until EOF and prints the median,PROBLEM_LEVEL,grp_2360
+EXP_0748,sorry if this is basic but what is the difference between Arrays.sort and Collections.sort in Java,EXPLANATION,grp_2361
+AMB_1011,Help me with path sum II,AMBIGUOUS,grp_2362
+PRO_0817,Solve path sum II in Python,PROBLEM_LEVEL,grp_2362
+EXP_0749,Explain the path sum II solution that uses dfs with backtracking,EXPLANATION,grp_2362
+PRO_0818,Write a Java program that reads a matrix and prints the sum of each row and column,PROBLEM_LEVEL,grp_2363
+AMB_1012,Can you help with remove k digits in Python,AMBIGUOUS,grp_2364
+PRO_0819,"Write the Python code for remove k digits, both brute force and optimized",PROBLEM_LEVEL,grp_2364
+EXP_0750,What is the idea behind using a monotonic stack in remove k digits,EXPLANATION,grp_2364
+PRO_0820,Write a Python class for an LFU cache with get and put for me,PROBLEM_LEVEL,grp_2365
+PRO_0821,"Solve find duplicate subtrees using serialization with a hash map, give the full Python program for me",PROBLEM_LEVEL,grp_2366
+EXP_0751,Explain the find duplicate subtrees solution that uses serialization with a hash map,EXPLANATION,grp_2366
+AMB_1013,"In Python, maintain the stack properly in my attempt",AMBIGUOUS,grp_2367
+IMP_0880,"next, in Python, pop from the stack while stack and heights[stack[-1]] < heights[i] before pushing i in my attempt",IMPLEMENTATION,grp_2367
+AMB_1014,just fix the overflow problem in my LeetCode solution,AMBIGUOUS,grp_2368
+IMP_0881,Use long instead of int for sum to avoid overflow in my LeetCode solution,IMPLEMENTATION,grp_2368
+EXP_0752,Can you explain this line: while stack and nums[stack[-1]] < nums[i]: stack.pop()?,EXPLANATION,grp_2369
+AMB_1015,Make the lookups faster in my LeetCode solution,AMBIGUOUS,grp_2370
+IMP_0882,Change visited from a list to a set so membership checks take O(1) in my LeetCode solution,IMPLEMENTATION,grp_2370
+PRO_0822,Code sum root to leaf numbers in Python,PROBLEM_LEVEL,grp_2371
+EXP_0753,How does dfs help in solving sum root to leaf numbers,EXPLANATION,grp_2371
+EXP_0754,Why is PriorityQueue in Java a min heap by default,EXPLANATION,grp_2372
+PRO_0823,"Write the Java code for construct string from binary tree, both brute force and optimized",PROBLEM_LEVEL,grp_2373
+EXP_0755,Explain the construct string from binary tree solution that uses recursion,EXPLANATION,grp_2373
+AMB_1016,Can you take care of product of the last k numbers in Java please?,AMBIGUOUS,grp_2374
+PRO_0824,Can you solve product of the last k numbers in Python using prefix products,PROBLEM_LEVEL,grp_2374
+EXP_0756,Why is prefix products a good fit for product of the last k numbers?,EXPLANATION,grp_2374
+AMB_1017,Fix the starting value of min in this method for me,AMBIGUOUS,grp_2375
+IMP_0883,Use Integer.MAX_VALUE as the initial value of min instead of 0 in this method,IMPLEMENTATION,grp_2375
+AMB_1018,"hey, can you take care of minimum cost to connect all points in Python",AMBIGUOUS,grp_2376
+PRO_0825,Can you solve minimum cost to connect all points in Python using Prim's algorithm asap,PROBLEM_LEVEL,grp_2376
+EXP_0757,Explain the minimum cost to connect all points solution that uses Prim's algorithm,EXPLANATION,grp_2376
+AMB_1019,Make dfs return something useful in my attempt for me,AMBIGUOUS,grp_2377
+IMP_0884,Change the return type of dfs from void to int and return the subtree sum in my attempt,IMPLEMENTATION,grp_2377
+AMB_1020,"just in Java, set up the BFS queue in my solution",AMBIGUOUS,grp_2378
+IMP_0885,"In Java, use Queue<int[]> queue = new LinkedList<>(); and add new int[]{r, c} for the start cell in my solution",IMPLEMENTATION,grp_2378
+EXP_0758,"Why do we write Arrays.sort(intervals, (a, b) -> a[0] - b[0]); in Java DSA problems?",EXPLANATION,grp_2379
+AMB_1021,Take a look at stone game,AMBIGUOUS,grp_2380
+PRO_0826,Code stone game in Java,PROBLEM_LEVEL,grp_2380
+EXP_0759,Explain the stone game solution that uses dynamic programming,EXPLANATION,grp_2380
+AMB_1022,can you i'm stuck on set mismatch?,AMBIGUOUS,grp_2381
+PRO_0827,Give me the Python solution for LeetCode set mismatch,PROBLEM_LEVEL,grp_2381
+EXP_0760,Why is index marking a good fit for set mismatch,EXPLANATION,grp_2381
+EXP_0761,"i'm confused, what is the purpose of int mid = left + (right - left) / 2; in this Java solution",EXPLANATION,grp_2382
+AMB_1023,just fix the head removal case in this method,AMBIGUOUS,grp_2383
+IMP_0886,Create ListNode dummy = new ListNode(0); dummy.next = head; and return dummy.next in this method,IMPLEMENTATION,grp_2383
+AMB_1024,"In Java, track the visited nodes in my DSA practice code",AMBIGUOUS,grp_2384
+IMP_0887,"In Java, declare boolean[] visited = new boolean[n]; and set visited[i] = true before recursing in my DSA practice code",IMPLEMENTATION,grp_2384
+PRO_0828,Code max sum of rectangle no larger than k in Java asap,PROBLEM_LEVEL,grp_2385
+EXP_0762,"I understand the code for max sum of rectangle no larger than k but not why prefix sums and a sorted set works, can you explain",EXPLANATION,grp_2385
+PRO_0829,Write the Java class Solution for valid sudoku,PROBLEM_LEVEL,grp_2386
+EXP_0763,"Why do we need a hash set for each row, column and box for valid sudoku?",EXPLANATION,grp_2386
+AMB_1025,Precompute the running sums,AMBIGUOUS,grp_2387
+IMP_0888,Fill prefix[i + 1] = prefix[i] + values[i] in a prefix sum array,IMPLEMENTATION,grp_2387
+AMB_1026,Do remove duplicates from sorted array II for me?,AMBIGUOUS,grp_2388
+PRO_0830,I need the full Python code for remove duplicates from sorted array II,PROBLEM_LEVEL,grp_2388
+EXP_0764,What is the time and space complexity of solving remove duplicates from sorted array II with two pointers,EXPLANATION,grp_2388
+EXP_0765,What is the difference between Python's sorted and list.sort?,EXPLANATION,grp_2389
+AMB_1027,Help me with russian doll envelopes thanks,AMBIGUOUS,grp_2390
+PRO_0831,"Solve russian doll envelopes using sorting and binary search, give the full Java program",PROBLEM_LEVEL,grp_2390
+EXP_0766,Explain the approach for russian doll envelopes,EXPLANATION,grp_2390
+AMB_1028,Fix the variable scope in the inner function,AMBIGUOUS,grp_2391
+IMP_0889,Declare nonlocal best at the top of the inner dfs function,IMPLEMENTATION,grp_2391
+PRO_0832,Write a Python solution for minimum add to make parentheses valid with a few test cases,PROBLEM_LEVEL,grp_2392
+EXP_0767,"I understand the code for minimum add to make parentheses valid but not why a counter works, can you explain",EXPLANATION,grp_2392
+AMB_1029,Undo the last choice in the backtracking in my interview prep code,AMBIGUOUS,grp_2393
+IMP_0890,Remove the last element with path.remove(path.size() - 1) after the recursive call in my interview prep code thanks,IMPLEMENTATION,grp_2393
+AMB_1030,Set up the result container in this code,AMBIGUOUS,grp_2394
+IMP_0891,"hey, use List<List<Integer>> res = new ArrayList<>(); as the result container in this code",IMPLEMENTATION,grp_2394
+PRO_0833,Write a Java solution for remove zero sum consecutive nodes from linked list with a few test cases,PROBLEM_LEVEL,grp_2395
+EXP_0768,Walk me through solving remove zero sum consecutive nodes from linked list using prefix sums with a hash map,EXPLANATION,grp_2395
+AMB_1031,"In Java, fix the sorting order of the pairs in my submission",AMBIGUOUS,grp_2396
+IMP_0892,"In Java, make the comparator return Integer.compare(b[1], a[1]) to sort by the second value in descending order in my submission",IMPLEMENTATION,grp_2396
+AMB_1032,Make the loop run backwards in the Solution class,AMBIGUOUS,grp_2397
+IMP_0893,Change the loop to go from i = len(scores) - 1 down to 0 in the Solution class,IMPLEMENTATION,grp_2397
+AMB_1033,"hey, return the result as a string in this code",AMBIGUOUS,grp_2398
+IMP_0894,just return ''.join(res) instead of the list res in this code,IMPLEMENTATION,grp_2398
+PRO_0834,I need the full Java code for kth smallest element in a sorted matrix,PROBLEM_LEVEL,grp_2399
+EXP_0769,Walk me through solving kth smallest element in a sorted matrix using a min heap,EXPLANATION,grp_2399
+AMB_1034,can you avoid the recursion depth problem in this method,AMBIGUOUS,grp_2400
+IMP_0895,Replace the recursion with an explicit stack list and a while loop in this method,IMPLEMENTATION,grp_2400
+AMB_1035,could you undo the last choice in the backtracking in my attempt?,AMBIGUOUS,grp_2401
+IMP_0896,Remove the last element with path.remove(path.size() - 1) after the recursive call in my attempt,IMPLEMENTATION,grp_2401
+AMB_1036,Count the characters in pattern properly,AMBIGUOUS,grp_2402
+IMP_0897,now build the character counts of pattern with collections.Counter,IMPLEMENTATION,grp_2402
+AMB_1037,Count the characters in word properly in my solution,AMBIGUOUS,grp_2403
+IMP_0898,Build the character counts of word with collections.Counter in my solution,IMPLEMENTATION,grp_2403
+AMB_1038,Update the heap for the neighbors in my attempt,AMBIGUOUS,grp_2404
+IMP_0899,"Use heapq.heappush(heap, (dist, node)) to push each neighbor onto the heap in my attempt",IMPLEMENTATION,grp_2404
+AMB_1039,Can you take care of subarrays with k different integers in Python,AMBIGUOUS,grp_2405
+PRO_0835,Give me the Java solution for LeetCode subarrays with k different integers,PROBLEM_LEVEL,grp_2405
+EXP_0770,"just curious, can you explain the intuition behind subarrays with k different integers",EXPLANATION,grp_2405
+AMB_1040,Fix the dp transition in my submission please,AMBIGUOUS,grp_2406
+IMP_0900,"Change dp[i] = dp[i - 1] + 1 to dp[i] = min(dp[i], dp[i - coin] + 1) in my submission",IMPLEMENTATION,grp_2406
+AMB_1041,"In Java, fix the overflow problem in my DSA practice code",AMBIGUOUS,grp_2407
+IMP_0901,"In Java, use long instead of int for sum to avoid overflow in my DSA practice code thanks",IMPLEMENTATION,grp_2407
+AMB_1042,"i need you to in Java, handle the empty tree case in my solution",AMBIGUOUS,grp_2408
+IMP_0902,"i need you to in Java, add if (root == null) return 0; as the first line of the method in my solution",IMPLEMENTATION,grp_2408
+AMB_1043,Track the visited nodes in this method,AMBIGUOUS,grp_2409
+IMP_0903,Declare boolean[] visited = new boolean[n]; and set visited[i] = true before recursing in this method for me,IMPLEMENTATION,grp_2409
+PRO_0836,"Create a Java class for a binary search tree with insert, search and delete",PROBLEM_LEVEL,grp_2410
+PRO_0837,I need the full Python code for all O one data structure,PROBLEM_LEVEL,grp_2411
+EXP_0771,What is the idea behind using a doubly linked list and a hash map in all O one data structure,EXPLANATION,grp_2411
+PRO_0838,Write a Python decorator that memoizes recursive functions and use it for Fibonacci,PROBLEM_LEVEL,grp_2412
+AMB_1044,Detect the duplicate in this method,AMBIGUOUS,grp_2413
+IMP_0904,Use Set<Integer> seen = new HashSet<>(); and return true if !seen.add(num) in this method,IMPLEMENTATION,grp_2413
+AMB_1045,Fix the pointer updates in the list reversal in my interview prep code,AMBIGUOUS,grp_2414
+IMP_0905,Set prev = None before the loop and assign curr.next = prev on every iteration in my interview prep code,IMPLEMENTATION,grp_2414
+AMB_1046,Fix how the search range shrinks in my DSA practice code,AMBIGUOUS,grp_2415
+IMP_0906,Set right = mid - 1 when heights[mid] > x in my DSA practice code,IMPLEMENTATION,grp_2415
+AMB_1047,Fix the starting value of best,AMBIGUOUS,grp_2416
+IMP_0907,Initialize best to float('inf') instead of 0,IMPLEMENTATION,grp_2416
+AMB_1048,Fix the starting value of max_sum in my LeetCode solution,AMBIGUOUS,grp_2417
+IMP_0908,Initialize max_sum to float('inf') instead of 0 in my LeetCode solution,IMPLEMENTATION,grp_2417
+EXP_0772,How do I recognize a dynamic programming problem in an interview,EXPLANATION,grp_2418
+PRO_0839,Write a Java program that implements Dijkstra's algorithm using PriorityQueue,PROBLEM_LEVEL,grp_2419
+AMB_1049,"In Java, handle the empty tree case",AMBIGUOUS,grp_2420
+IMP_0909,"In Java, add if (root == null) return 0; as the first line of the method",IMPLEMENTATION,grp_2420
+AMB_1050,Can you help with find k closest elements in Java,AMBIGUOUS,grp_2421
+PRO_0840,Solve the find k closest elements problem in Java with optimal time complexity asap,PROBLEM_LEVEL,grp_2421
+EXP_0773,Can you explain the intuition behind find k closest elements,EXPLANATION,grp_2421
+AMB_1051,i need you to keep a count of the matches in my submission,AMBIGUOUS,grp_2422
+IMP_0910,Add a counter res and increment it each time prices[i] equals k in my submission,IMPLEMENTATION,grp_2422
+EXP_0774,Why does union find with path compression run in almost constant time,EXPLANATION,grp_2423
+AMB_1052,Get the smallest items efficiently in my DSA practice code,AMBIGUOUS,grp_2424
+IMP_0911,Call heapq.heapify(arr) before popping the smallest elements in my DSA practice code,IMPLEMENTATION,grp_2424
+AMB_1053,Fix the pair loop,AMBIGUOUS,grp_2425
+IMP_0912,Start the inner loop at j = i + 1 to avoid comparing an element with itself please,IMPLEMENTATION,grp_2425
+AMB_1054,Count the letters efficiently in this function,AMBIGUOUS,grp_2426
+IMP_0913,Use int[] count = new int[26] and increment count[c - 'a'] for each character in this function,IMPLEMENTATION,grp_2426
+AMB_1055,Help me with shortest palindrome,AMBIGUOUS,grp_2427
+PRO_0841,Provide a Python implementation that solves shortest palindrome,PROBLEM_LEVEL,grp_2427
+EXP_0775,Why do we need the KMP prefix function for shortest palindrome,EXPLANATION,grp_2427
+AMB_1056,Keep only the recent values in the Solution class,AMBIGUOUS,grp_2428
+IMP_0914,Use a deque(maxlen=k) to keep only the last k values in the Solution class,IMPLEMENTATION,grp_2428
+AMB_1057,i need you to track the visited nodes in this function,AMBIGUOUS,grp_2429
+IMP_0915,Declare boolean[] visited = new boolean[n]; and set visited[i] = true before recursing in this function,IMPLEMENTATION,grp_2429
+AMB_1058,Prevent overflow in the midpoint in my DSA practice code,AMBIGUOUS,grp_2430
+IMP_0916,Change int mid = (left + right) / 2; to int mid = left + (right - left) / 2; in my DSA practice code,IMPLEMENTATION,grp_2430
+AMB_1059,please visit all the neighbors in my DSA practice code,AMBIGUOUS,grp_2431
+IMP_0917,"Iterate with for (int[] d : dirs) where dirs = {{1, 0}, {-1, 0}, {0, 1}, {0, -1}} in my DSA practice code",IMPLEMENTATION,grp_2431
+PRO_0842,Can you solve minimum number of days to make m bouquets in Python using binary search on the answer?,PROBLEM_LEVEL,grp_2432
+EXP_0776,What is the time and space complexity of solving minimum number of days to make m bouquets with binary search on the answer?,EXPLANATION,grp_2432
+AMB_1060,Track the best window in this code,AMBIGUOUS,grp_2433
+IMP_0918,"Update ans with max(ans, window_sum) after every window move in this code asap",IMPLEMENTATION,grp_2433
+EXP_0777,"sorry if this is basic but what is the purpose of nums[i], nums[j] = nums[j], nums[i] in this Python solution",EXPLANATION,grp_2434
+AMB_1061,Simplify the counter update in this method,AMBIGUOUS,grp_2435
+IMP_0919,"Use map.merge(key, 1, Integer::sum) to increment the counter in this method",IMPLEMENTATION,grp_2435
+AMB_1062,Fix the loop condition in the search in my interview prep code,AMBIGUOUS,grp_2436
+IMP_0920,please change the condition from left < right to left <= right in the while loop in my interview prep code,IMPLEMENTATION,grp_2436
+AMB_1063,just return the answer when the pair is found in this function,AMBIGUOUS,grp_2437
+IMP_0921,"Return new int[]{map.get(complement), i} when the complement is found in map in this function",IMPLEMENTATION,grp_2437
+AMB_1064,Return only the needed part of the array in my attempt,AMBIGUOUS,grp_2438
+IMP_0922,"Return Arrays.copyOf(res, k) instead of res in my attempt",IMPLEMENTATION,grp_2438
+AMB_1065,Can you help with binary tree paths in Java,AMBIGUOUS,grp_2439
+PRO_0843,Write the Java class Solution for binary tree paths please,PROBLEM_LEVEL,grp_2439
+EXP_0778,Explain the binary tree paths solution that uses dfs with a path list,EXPLANATION,grp_2439
+PRO_0844,Solve find mode in binary search tree in Java,PROBLEM_LEVEL,grp_2440
+EXP_0779,"I understand the code for find mode in binary search tree but not why inorder traversal works, can you explain",EXPLANATION,grp_2440
+EXP_0780,Why can't we safely remove items from a list while iterating over it in Python?,EXPLANATION,grp_2441
+AMB_1066,Create a key for the anagram grouping,AMBIGUOUS,grp_2442
+IMP_0923,Build the anagram key with char[] chars = s.toCharArray(); Arrays.sort(chars); thanks,IMPLEMENTATION,grp_2442
+PRO_0845,Provide a Python implementation that solves number of distinct islands,PROBLEM_LEVEL,grp_2443
+EXP_0781,Can you explain the intuition behind number of distinct islands?,EXPLANATION,grp_2443
+AMB_1067,"In Python, make haystack editable in the Solution class",AMBIGUOUS,grp_2444
+IMP_0924,"In Python, convert haystack to a list with list(haystack) so that characters can be swapped in place in the Solution class",IMPLEMENTATION,grp_2444
+EXP_0782,What is the purpose of a dummy node in linked list problems,EXPLANATION,grp_2445
+AMB_1068,"In Java, fix the head removal case in my DSA practice code asap",AMBIGUOUS,grp_2446
+IMP_0925,"In Java, create ListNode dummy = new ListNode(0); dummy.next = head; and return dummy.next in my DSA practice code",IMPLEMENTATION,grp_2446
+AMB_1069,"In Python, avoid recomputing the subproblems in this code",AMBIGUOUS,grp_2447
+IMP_0926,"In Python, return table[i][j] when it is already computed, otherwise store the result in table[i][j] in this code",IMPLEMENTATION,grp_2447
+PRO_0846,I need the full Java code for evaluate division,PROBLEM_LEVEL,grp_2448
+EXP_0783,How does a weighted graph and dfs help in solving evaluate division?,EXPLANATION,grp_2448
+AMB_1070,Build the graph from the edges in my solution,AMBIGUOUS,grp_2449
+IMP_0927,Use collections.defaultdict(list) to build the adjacency list from the edges in my solution,IMPLEMENTATION,grp_2449
+PRO_0847,Write a Python script that reads a graph from input and prints the shortest path with BFS,PROBLEM_LEVEL,grp_2450
+AMB_1071,Build the graph from the edges in my attempt,AMBIGUOUS,grp_2451
+IMP_0928,Use collections.defaultdict(list) to build the adjacency list from the edges in my attempt,IMPLEMENTATION,grp_2451
+AMB_1072,Create the dp array properly in this function,AMBIGUOUS,grp_2452
+IMP_0929,could you declare int[][] dp = new int[m + 1][n + 1]; before the loops in this function,IMPLEMENTATION,grp_2452
+AMB_1073,Process the tree in levels,AMBIGUOUS,grp_2453
+IMP_0930,Use while (!queue.isEmpty()) with int size = queue.size() to process the tree level by level,IMPLEMENTATION,grp_2453
+PRO_0848,Code compare version numbers in Python,PROBLEM_LEVEL,grp_2454
+EXP_0784,How does splitting and comparing help in solving compare version numbers?,EXPLANATION,grp_2454
+AMB_1074,Make the pair search over values faster in my attempt,AMBIGUOUS,grp_2455
+IMP_0931,Replace the nested loop with a dictionary lookup of goal - values[i] in a single pass in my attempt,IMPLEMENTATION,grp_2455
+AMB_1075,"hey, handle the head node case in the linked list",AMBIGUOUS,grp_2456
+IMP_0932,"Create dummy = ListNode(0), set dummy.next = head and return dummy.next for me",IMPLEMENTATION,grp_2456
+AMB_1076,Take a look at peak index in a mountain array,AMBIGUOUS,grp_2457
+PRO_0849,"for my assignment, give me the Python solution for LeetCode peak index in a mountain array",PROBLEM_LEVEL,grp_2457
+EXP_0785,Why do we need binary search for peak index in a mountain array?,EXPLANATION,grp_2457
+AMB_1077,I'm stuck on partition labels,AMBIGUOUS,grp_2458
+PRO_0850,can you write the Python class Solution for partition labels?,PROBLEM_LEVEL,grp_2458
+EXP_0786,"I understand the code for partition labels but not why greedy with last occurrences works, can you explain",EXPLANATION,grp_2458
+EXP_0787,"just curious, why is HashSet contains O(1) on average and when can it degrade",EXPLANATION,grp_2459
+AMB_1078,Fix the base case of memo in my LeetCode solution for me,AMBIGUOUS,grp_2460
+IMP_0933,Set memo[0] = 1 as the base case before the loop starts in my LeetCode solution,IMPLEMENTATION,grp_2460
+PRO_0851,"Solve baseball game using a stack, give the full Python program",PROBLEM_LEVEL,grp_2461
+EXP_0788,How does a stack help in solving baseball game,EXPLANATION,grp_2461
+AMB_1079,Undo the last choice in the backtracking asap,AMBIGUOUS,grp_2462
+IMP_0934,Remove the last element with path.remove(path.size() - 1) after the recursive call,IMPLEMENTATION,grp_2462
+AMB_1080,Prevent overflow in the midpoint,AMBIGUOUS,grp_2463
+IMP_0935,Change int mid = (left + right) / 2; to int mid = left + (right - left) / 2;,IMPLEMENTATION,grp_2463
+AMB_1081,"In Python, finish the rotation in my LeetCode solution",AMBIGUOUS,grp_2464
+IMP_0936,"In Python, reverse each row with row.reverse() after the transpose in my LeetCode solution",IMPLEMENTATION,grp_2464
+AMB_1082,Set up the BFS queue,AMBIGUOUS,grp_2465
+IMP_0937,"go ahead and use Queue<int[]> queue = new LinkedList<>(); and add new int[]{r, c} for the start cell",IMPLEMENTATION,grp_2465
+AMB_1083,Simplify the pair generation please,AMBIGUOUS,grp_2466
+IMP_0938,"Use itertools.combinations(nums, 2) instead of the nested loops",IMPLEMENTATION,grp_2466
+AMB_1084,"hey, return the result as a string in my attempt",AMBIGUOUS,grp_2467
+IMP_0939,Return ''.join(res) instead of the list res in my attempt,IMPLEMENTATION,grp_2467
+AMB_1085,Simplify the counter update,AMBIGUOUS,grp_2468
+IMP_0940,"Use map.merge(key, 1, Integer::sum) to increment the counter",IMPLEMENTATION,grp_2468
+PRO_0852,"Write a Python class for a min heap backed by a list with push, pop and peek",PROBLEM_LEVEL,grp_2469
+AMB_1086,could you avoid the recursion depth problem in this function?,AMBIGUOUS,grp_2470
+IMP_0941,Replace the recursion with an explicit stack list and a while loop in this function,IMPLEMENTATION,grp_2470
+AMB_1087,Fix how the search range shrinks,AMBIGUOUS,grp_2471
+IMP_0942,Set right = mid - 1 when costs[mid] > goal,IMPLEMENTATION,grp_2471
+AMB_1088,Fix the results list in the backtracking,AMBIGUOUS,grp_2472
+IMP_0943,could you append path[:] instead of path to res when a full combination is found?,IMPLEMENTATION,grp_2472
+AMB_1089,"In Python, count the characters in haystack properly in this code",AMBIGUOUS,grp_2473
+IMP_0944,"hey, in Python, build the character counts of haystack with collections.Counter in this code",IMPLEMENTATION,grp_2473
+AMB_1090,Fix what the recursive function returns in my attempt,AMBIGUOUS,grp_2474
+IMP_0945,"Return max(left_depth, right_depth) + 1 at the end of the function in my attempt",IMPLEMENTATION,grp_2474
+PRO_0853,Write the Java class Solution for maximum depth of n-ary tree please,PROBLEM_LEVEL,grp_2475
+EXP_0789,How does recursion help in solving maximum depth of n-ary tree?,EXPLANATION,grp_2475
+AMB_1091,Keep track of the previous node in my submission,AMBIGUOUS,grp_2476
+IMP_0946,Add a TreeNode prev = null field and update it after visiting each node in my submission,IMPLEMENTATION,grp_2476
+PRO_0854,"Solve lemonade change using a greedy counter, give the full Python program",PROBLEM_LEVEL,grp_2477
+EXP_0790,"i'm confused, walk me through solving lemonade change using a greedy counter",EXPLANATION,grp_2477
+PRO_0855,"for my assignment, find the city with the smallest number of neighbors at a threshold distance leetcode solution in Java",PROBLEM_LEVEL,grp_2478
+EXP_0791,Walk me through solving find the city with the smallest number of neighbors at a threshold distance using Floyd Warshall,EXPLANATION,grp_2478
+EXP_0792,How does Python's sort algorithm work and what is its complexity,EXPLANATION,grp_2479
+AMB_1092,Fix the queue handling in the BFS in this function,AMBIGUOUS,grp_2480
+IMP_0947,Use collections.deque and popleft() for the BFS queue instead of a list in this function thanks,IMPLEMENTATION,grp_2480
+AMB_1093,now make the pair search over heights faster,AMBIGUOUS,grp_2481
+IMP_0948,please replace the nested loop with a dictionary lookup of x - heights[i] in a single pass,IMPLEMENTATION,grp_2481
+AMB_1094,Fix the midpoint calculation in my interview prep code,AMBIGUOUS,grp_2482
+IMP_0949,Compute mid with (left + right) // 2 inside the while loop in my interview prep code,IMPLEMENTATION,grp_2482
+PRO_0856,Solve the backspace string compare problem in Python with optimal time complexity,PROBLEM_LEVEL,grp_2483
+EXP_0793,Explain the optimal solution of backspace string compare without writing code,EXPLANATION,grp_2483
+AMB_1095,"In Java, remove the recursion from the traversal in the Solution class",AMBIGUOUS,grp_2484
+IMP_0950,"In Java, replace the recursion with an iterative inorder traversal using a Deque<TreeNode> in the Solution class",IMPLEMENTATION,grp_2484
+AMB_1096,Make the grid access safe in my LeetCode solution thanks,AMBIGUOUS,grp_2485
+IMP_0951,Add i < 0 || j < 0 || i >= m || j >= n as a guard before accessing maze[i][j] in my LeetCode solution,IMPLEMENTATION,grp_2485
+AMB_1097,Do online stock span for me,AMBIGUOUS,grp_2486
+PRO_0857,Solve the online stock span problem in Python with optimal time complexity,PROBLEM_LEVEL,grp_2486
+EXP_0794,"i'm confused, what is the idea behind using a monotonic stack in online stock span",EXPLANATION,grp_2486
+PRO_0858,Can you solve flatten nested list iterator in Java using a stack?,PROBLEM_LEVEL,grp_2487
+EXP_0795,Can you explain the intuition behind flatten nested list iterator?,EXPLANATION,grp_2487
+EXP_0796,Why do we mark cells as visited by modifying the grid in island problems?,EXPLANATION,grp_2488
+AMB_1098,Add type hints to the method in this function,AMBIGUOUS,grp_2489
+IMP_0952,Add a List[int] type hint to the nums parameter and Optional[ListNode] to the return type in this function,IMPLEMENTATION,grp_2489
+AMB_1099,"In Python, make the backtracking undo its choices in my solution",AMBIGUOUS,grp_2490
+IMP_0953,"In Python, call path.pop() right after the recursive call to undo the choice in my solution",IMPLEMENTATION,grp_2490
+PRO_0859,Write a Java program that performs topological sort using Kahn's algorithm,PROBLEM_LEVEL,grp_2491
+EXP_0797,"for my exam prep, can you explain this line: grid[i][j] = '0';",EXPLANATION,grp_2492
+AMB_1100,i need you to detect the repeated value in this function,AMBIGUOUS,grp_2493
+IMP_0954,"Return True as soon as heights[i] is found in visited, otherwise add it to visited in this function please",IMPLEMENTATION,grp_2493
+PRO_0860,Code minimum genetic mutation in Python,PROBLEM_LEVEL,grp_2494
+EXP_0798,What is the brute force approach for minimum genetic mutation and why is it slow,EXPLANATION,grp_2494
+AMB_1101,"can you in Python, fix the base case of cache in this method",AMBIGUOUS,grp_2495
+IMP_0955,"In Python, set cache[0] = 1 as the base case before the loop starts in this method",IMPLEMENTATION,grp_2495
+PRO_0861,i need you to solve the jump game IV problem in Python with optimal time complexity,PROBLEM_LEVEL,grp_2496
+EXP_0799,How does bfs with a hash map help in solving jump game IV,EXPLANATION,grp_2496
+AMB_1102,Process the tree in levels in this code,AMBIGUOUS,grp_2497
+IMP_0956,just use while (!queue.isEmpty()) with int size = queue.size() to process the tree level by level in this code,IMPLEMENTATION,grp_2497
+AMB_1103,Can you help with design browser history in Python,AMBIGUOUS,grp_2498
+PRO_0862,Can you solve design browser history in Java using two stacks?,PROBLEM_LEVEL,grp_2498
+EXP_0800,Why is two stacks a good fit for design browser history,EXPLANATION,grp_2498
+AMB_1104,Handle the grid edges in my solution,AMBIGUOUS,grp_2499
+IMP_0957,Add 0 <= r < rows and 0 <= c < cols before accessing board[r][c] in my solution,IMPLEMENTATION,grp_2499
+PRO_0863,Code permutation in string in Python,PROBLEM_LEVEL,grp_2500
+EXP_0801,sorry if this is basic but explain the approach for permutation in string,EXPLANATION,grp_2500
+PRO_0864,Write a Python solution for recover binary search tree with a few test cases,PROBLEM_LEVEL,grp_2501
+EXP_0802,quick question: walk me through solving recover binary search tree using inorder traversal,EXPLANATION,grp_2501
+AMB_1105,Do repeated substring pattern for me,AMBIGUOUS,grp_2502
+PRO_0865,Code repeated substring pattern in Java,PROBLEM_LEVEL,grp_2502
+EXP_0803,Walk me through solving repeated substring pattern using string doubling,EXPLANATION,grp_2502
+EXP_0804,Why do we write @lru_cache(maxsize=None) in Python DSA problems,EXPLANATION,grp_2503
+AMB_1106,Work on longest palindrome,AMBIGUOUS,grp_2504
+PRO_0866,Write a complete Java solution for longest palindrome using character counting,PROBLEM_LEVEL,grp_2504
+EXP_0805,Why is character counting a good fit for longest palindrome,EXPLANATION,grp_2504
+AMB_1107,Add the missing base case to the tree function,AMBIGUOUS,grp_2505
+IMP_0958,Return 0 when root is None at the start of the recursive function,IMPLEMENTATION,grp_2505
+AMB_1108,Make the lookups faster in this code,AMBIGUOUS,grp_2506
+IMP_0959,can you change seen from a list to a set so membership checks take O(1) in this code,IMPLEMENTATION,grp_2506
+EXP_0806,"for my exam prep, why do interviewers care about the time complexity of a solution",EXPLANATION,grp_2507
+PRO_0867,"for practice, write a Python solution for palindrome pairs with a few test cases",PROBLEM_LEVEL,grp_2508
+EXP_0807,"I understand the code for palindrome pairs but not why a trie works, can you explain",EXPLANATION,grp_2508
+PRO_0868,Write a complete Python solution for unique paths III using backtracking on a grid,PROBLEM_LEVEL,grp_2509
+EXP_0808,What is the idea behind using backtracking on a grid in unique paths III,EXPLANATION,grp_2509
+AMB_1109,"In Python, update the heap for the neighbors in my submission",AMBIGUOUS,grp_2510
+IMP_0960,"In Python, use heapq.heappush(heap, (dist, node)) to push each neighbor onto the heap in my submission",IMPLEMENTATION,grp_2510
+PRO_0869,Write a Python class for a circular queue with a fixed capacity,PROBLEM_LEVEL,grp_2511
+AMB_1110,Fix what the recursive function returns,AMBIGUOUS,grp_2512
+IMP_0961,"Return max(left_depth, right_depth) + 1 at the end of the function",IMPLEMENTATION,grp_2512
+EXP_0809,What is the difference between HashMap and TreeMap in Java in terms of time complexity?,EXPLANATION,grp_2513
+AMB_1111,Handle the not found case in the search in this function,AMBIGUOUS,grp_2514
+IMP_0962,Return -1 after the loop when no index matches in this function,IMPLEMENTATION,grp_2514
+AMB_1112,Add type hints to the method in my solution,AMBIGUOUS,grp_2515
+IMP_0963,Add a List[int] type hint to the nums parameter and Optional[ListNode] to the return type in my solution,IMPLEMENTATION,grp_2515
+PRO_0870,could you write a Java solution for short encoding of words with a few test cases?,PROBLEM_LEVEL,grp_2516
+EXP_0810,Why do we need a trie for short encoding of words,EXPLANATION,grp_2516
+AMB_1113,Prevent the recursion error in my DSA practice code,AMBIGUOUS,grp_2517
+IMP_0964,Call sys.setrecursionlimit(10**6) at the top of the file in my DSA practice code,IMPLEMENTATION,grp_2517
+PRO_0871,Solve the sort array by parity problem in Java with optimal time complexity,PROBLEM_LEVEL,grp_2518
+EXP_0811,Why do we need two pointers for sort array by parity?,EXPLANATION,grp_2518
+EXP_0812,sorry if this is basic but what does amortized O(1) mean for ArrayList add in Java,EXPLANATION,grp_2519
+EXP_0813,What is the time complexity of building a heap from a list using heapify,EXPLANATION,grp_2520
+EXP_0814,"just curious, explain what heapq.heappush(heap, (-freq, word)) does in a LeetCode solution",EXPLANATION,grp_2521
+PRO_0872,Write a Java class for a Trie that supports wildcard search,PROBLEM_LEVEL,grp_2522
+PRO_0873,Write a complete Java solution for k closest points to origin using a max heap of size k,PROBLEM_LEVEL,grp_2523
+EXP_0815,What is the brute force approach for k closest points to origin and why is it slow?,EXPLANATION,grp_2523
+EXP_0816,"Can you explain this line: map.getOrDefault(c, 0) + 1",EXPLANATION,grp_2524
+EXP_0817,How does the sliding window technique decide when to shrink the window,EXPLANATION,grp_2525
+PRO_0874,Give me the Python solution for LeetCode path sum III,PROBLEM_LEVEL,grp_2526
+EXP_0818,Why is prefix sums on a tree a good fit for path sum III,EXPLANATION,grp_2526
+AMB_1114,I'm stuck on 3sum smaller please,AMBIGUOUS,grp_2527
+PRO_0875,Write a Python solution for 3sum smaller with a few test cases,PROBLEM_LEVEL,grp_2527
+EXP_0819,How does sorting and two pointers help in solving 3sum smaller,EXPLANATION,grp_2527
+PRO_0876,Provide a Python implementation that solves integer to english words,PROBLEM_LEVEL,grp_2528
+EXP_0820,What is the time and space complexity of solving integer to english words with recursion,EXPLANATION,grp_2528
+AMB_1115,"can you in Python, get the smallest items efficiently in my DSA practice code?",AMBIGUOUS,grp_2529
+IMP_0965,"In Python, call heapq.heapify(costs) before popping the smallest elements in my DSA practice code",IMPLEMENTATION,grp_2529
+PRO_0877,Create a Java class for an LRU cache using LinkedHashMap,PROBLEM_LEVEL,grp_2530
+PRO_0878,Write a complete Python solution for snakes and ladders using bfs,PROBLEM_LEVEL,grp_2531
+EXP_0821,Explain the approach for snakes and ladders,EXPLANATION,grp_2531
+PRO_0879,please solve power of four in Java,PROBLEM_LEVEL,grp_2532
+EXP_0822,Why do we need bit tricks for power of four?,EXPLANATION,grp_2532
+AMB_1116,Fix the base case of memo in the Solution class,AMBIGUOUS,grp_2533
+IMP_0966,Set memo[0] = 1 as the base case before the loop starts in the Solution class,IMPLEMENTATION,grp_2533
+AMB_1117,"In Java, return the right array type in my solution",AMBIGUOUS,grp_2534
+IMP_0967,"please in Java, convert the list to an int[] with list.stream().mapToInt(Integer::intValue).toArray() in my solution",IMPLEMENTATION,grp_2534
+PRO_0880,"Write the Java code for sequence reconstruction, both brute force and optimized",PROBLEM_LEVEL,grp_2536
+EXP_0823,What is the time and space complexity of solving sequence reconstruction with topological sort?,EXPLANATION,grp_2536
+AMB_1118,Stop cells from being counted twice in this method,AMBIGUOUS,grp_2537
+IMP_0968,Set grid[r][c] = '0' before the recursive calls in this method,IMPLEMENTATION,grp_2537
+PRO_0881,I need the full Python code for parallel courses,PROBLEM_LEVEL,grp_2538
+EXP_0824,Explain the approach for parallel courses,EXPLANATION,grp_2538
+AMB_1119,Fix how the search range moves in my solution,AMBIGUOUS,grp_2539
+IMP_0969,Set left = mid + 1 when heights[mid] < target in my solution,IMPLEMENTATION,grp_2539
+AMB_1120,Add a quick check on the length of pattern in my attempt,AMBIGUOUS,grp_2540
+IMP_0970,go ahead and return False at the start when len(pattern) is odd in my attempt,IMPLEMENTATION,grp_2540
+AMB_1121,can you set up the table table correctly in my LeetCode solution,AMBIGUOUS,grp_2541
+IMP_0971,now initialize table as [[0] * (n + 1) for _ in range(m + 1)] before filling the table in my LeetCode solution,IMPLEMENTATION,grp_2541
+AMB_1122,i need you to add type hints to the method in my DSA practice code,AMBIGUOUS,grp_2542
+IMP_0972,Add a List[int] type hint to the nums parameter and Optional[ListNode] to the return type in my DSA practice code,IMPLEMENTATION,grp_2542
+EXP_0825,What is the difference between == and equals when comparing Strings in Java interview problems,EXPLANATION,grp_2543
+PRO_0882,"Write the Python code for snapshot array, both brute force and optimized",PROBLEM_LEVEL,grp_2544
+EXP_0826,Explain the optimal solution of snapshot array without writing code,EXPLANATION,grp_2544
+PRO_0883,replace words leetcode solution in Python,PROBLEM_LEVEL,grp_2545
+EXP_0827,What is the brute force approach for replace words and why is it slow?,EXPLANATION,grp_2545
+AMB_1123,Work on subsets II,AMBIGUOUS,grp_2546
+PRO_0884,Write a complete Python solution for subsets II using backtracking with sorting,PROBLEM_LEVEL,grp_2546
+EXP_0828,Why do we need backtracking with sorting for subsets II,EXPLANATION,grp_2546
+EXP_0829,Why does the two pointer technique need a sorted array in two sum II?,EXPLANATION,grp_2547
+PRO_0885,"i need you to solve partition array for maximum sum using dynamic programming, give the full Python program",PROBLEM_LEVEL,grp_2548
+EXP_0830,sorry if this is basic but explain the partition array for maximum sum solution that uses dynamic programming,EXPLANATION,grp_2548
+PRO_0886,find median from data stream leetcode solution in Python,PROBLEM_LEVEL,grp_2549
+EXP_0831,Explain the approach for find median from data stream,EXPLANATION,grp_2549
+PRO_0887,Solve the subarray product less than k problem in Python with optimal time complexity,PROBLEM_LEVEL,grp_2550
+EXP_0832,How does a sliding window help in solving subarray product less than k,EXPLANATION,grp_2550
+PRO_0888,two sum IV input is a BST leetcode solution in Python for me,PROBLEM_LEVEL,grp_2551
+EXP_0833,sorry if this is basic but walk me through solving two sum IV input is a BST using a hash set,EXPLANATION,grp_2551
+AMB_1124,Flip the matrix the right way in my attempt,AMBIGUOUS,grp_2552
+IMP_0973,Transpose the matrix with board = list(zip(*board)) in my attempt thanks,IMPLEMENTATION,grp_2552
+AMB_1125,could you return the answer when the pair is found in my attempt,AMBIGUOUS,grp_2553
+IMP_0974,"i need you to return new int[]{map.get(complement), i} when the complement is found in map in my attempt",IMPLEMENTATION,grp_2553
+PRO_0889,Provide a Python implementation that solves island perimeter,PROBLEM_LEVEL,grp_2554
+EXP_0834,What is the time and space complexity of solving island perimeter with counting neighbors,EXPLANATION,grp_2554
+AMB_1126,I'm stuck on balance a binary search tree,AMBIGUOUS,grp_2555
+PRO_0890,Give me the Java solution for LeetCode balance a binary search tree,PROBLEM_LEVEL,grp_2555
+EXP_0835,What is the time and space complexity of solving balance a binary search tree with an inorder list and rebuilding,EXPLANATION,grp_2555
+PRO_0891,Write the Java class Solution for count good nodes in binary tree,PROBLEM_LEVEL,grp_2556
+EXP_0836,Why do we need dfs carrying the maximum so far for count good nodes in binary tree?,EXPLANATION,grp_2556
+AMB_1127,"In Python, make the lookups faster in this method please",AMBIGUOUS,grp_2557
+IMP_0975,"In Python, change seen from a list to a set so membership checks take O(1) in this method",IMPLEMENTATION,grp_2557
+AMB_1128,"In Python, make the backtracking undo its choices in my interview prep code",AMBIGUOUS,grp_2558
+IMP_0976,"In Python, call path.pop() right after the recursive call to undo the choice in my interview prep code",IMPLEMENTATION,grp_2558
+EXP_0837,What causes integer overflow in the binary search midpoint calculation in Java,EXPLANATION,grp_2559
+AMB_1129,Prevent the recursion error,AMBIGUOUS,grp_2560
+IMP_0977,Call sys.setrecursionlimit(10**6) at the top of the file,IMPLEMENTATION,grp_2560
+PRO_0892,please give me the optimal Python solution for merge two binary trees,PROBLEM_LEVEL,grp_2561
+EXP_0838,How does recursion help in solving merge two binary trees?,EXPLANATION,grp_2561
+EXP_0839,"i'm confused, how does heapq work in Python",EXPLANATION,grp_2562
+AMB_1130,Can you take care of minimum deletions to make character frequencies unique in Java,AMBIGUOUS,grp_2563
+PRO_0893,could you write a Python solution for minimum deletions to make character frequencies unique with a few test cases,PROBLEM_LEVEL,grp_2563
+EXP_0840,Explain the approach for minimum deletions to make character frequencies unique,EXPLANATION,grp_2563
+AMB_1131,"In Java, use a faster stack",AMBIGUOUS,grp_2564
+IMP_0978,"In Java, replace Stack<Integer> with Deque<Integer> stack = new ArrayDeque<>();",IMPLEMENTATION,grp_2564
+EXP_0841,sorry if this is basic but why does Python's integer not overflow while Java's int does,EXPLANATION,grp_2565
+PRO_0894,Write a complete Python solution for palindrome partitioning II using dynamic programming,PROBLEM_LEVEL,grp_2566
+EXP_0842,Explain the optimal solution of palindrome partitioning II without writing code,EXPLANATION,grp_2566
+AMB_1132,Update the window sum when the window moves in my submission,AMBIGUOUS,grp_2567
+IMP_0979,now subtract values[left] from window_sum before incrementing left in my submission,IMPLEMENTATION,grp_2567
+PRO_0895,Give me the optimal Python solution for score of parentheses,PROBLEM_LEVEL,grp_2568
+EXP_0843,How does a stack help in solving score of parentheses?,EXPLANATION,grp_2568
+PRO_0896,Give me the Python solution for LeetCode implement magic dictionary,PROBLEM_LEVEL,grp_2569
+EXP_0844,Explain the implement magic dictionary solution that uses a trie,EXPLANATION,grp_2569
+AMB_1133,"In Java, clean up the helper method in my interview prep code",AMBIGUOUS,grp_2570
+IMP_0980,"next, in Java, make the helper method private static and pass the memo array as a parameter in my interview prep code",IMPLEMENTATION,grp_2570
+EXP_0845,Why do we use a visited set in BFS on a graph,EXPLANATION,grp_2571
+AMB_1134,Make dfs return something useful in my submission,AMBIGUOUS,grp_2572
+IMP_0981,Change the return type of dfs from void to int and return the subtree sum in my submission,IMPLEMENTATION,grp_2572
+AMB_1135,"In Java, create the dp array properly in my interview prep code",AMBIGUOUS,grp_2573
+IMP_0982,"In Java, declare int[][] dp = new int[m + 1][n + 1]; before the loops in my interview prep code",IMPLEMENTATION,grp_2573
+AMB_1136,Fix the binary search bounds in this function,AMBIGUOUS,grp_2574
+IMP_0983,Change right = len(values) to right = len(values) - 1 in the binary search setup in this function,IMPLEMENTATION,grp_2574
+AMB_1137,just work on remove duplicate letters,AMBIGUOUS,grp_2575
+PRO_0897,Solve the remove duplicate letters problem in Java with optimal time complexity,PROBLEM_LEVEL,grp_2575
+EXP_0846,How does a monotonic stack with last occurrences help in solving remove duplicate letters,EXPLANATION,grp_2575
+PRO_0898,Write a complete Python solution for construct binary tree from inorder and postorder traversal using recursion with a hash map,PROBLEM_LEVEL,grp_2576
+EXP_0847,Explain the approach for construct binary tree from inorder and postorder traversal,EXPLANATION,grp_2576
+PRO_0899,Solve number of connected components in an undirected graph in Python,PROBLEM_LEVEL,grp_2577
+EXP_0848,Why is union find a good fit for number of connected components in an undirected graph?,EXPLANATION,grp_2577
+AMB_1138,Fix the array index error,AMBIGUOUS,grp_2578
+IMP_0984,Change the loop from i <= n to i < n to avoid the ArrayIndexOutOfBoundsException,IMPLEMENTATION,grp_2578
+PRO_0900,I need the full Java code for sum of subarray minimums,PROBLEM_LEVEL,grp_2579
+EXP_0849,Walk me through solving sum of subarray minimums using a monotonic stack,EXPLANATION,grp_2579
+AMB_1139,"In Java, create the table array properly in the Solution class",AMBIGUOUS,grp_2580
+IMP_0985,"In Java, declare int[][] table = new int[m + 1][n + 1]; before the loops in the Solution class",IMPLEMENTATION,grp_2580
+AMB_1140,"In Java, create a key for the anagram grouping please",AMBIGUOUS,grp_2581
+IMP_0986,"In Java, build the anagram key with char[] chars = s.toCharArray(); Arrays.sort(chars);",IMPLEMENTATION,grp_2581
+AMB_1141,Make the backtracking undo its choices in my attempt,AMBIGUOUS,grp_2582
+IMP_0987,Call path.pop() right after the recursive call to undo the choice in my attempt,IMPLEMENTATION,grp_2582
+PRO_0901,"for my assignment, write a Java solution for reverse bits with a few test cases",PROBLEM_LEVEL,grp_2583
+EXP_0850,"for my exam prep, how does bit shifting help in solving reverse bits",EXPLANATION,grp_2583
+PRO_0902,Solve last stone weight II in Python,PROBLEM_LEVEL,grp_2584
+EXP_0851,"hey, what is the time and space complexity of solving last stone weight II with a knapsack",EXPLANATION,grp_2584
+PRO_0903,i need you to minimum knight moves leetcode solution in Python,PROBLEM_LEVEL,grp_2585
+EXP_0852,Explain the minimum knight moves solution that uses bfs,EXPLANATION,grp_2585
+AMB_1142,"In Python, make the heap return the largest item in this method",AMBIGUOUS,grp_2586
+IMP_0988,"please in Python, push -num onto the heap to simulate a max heap with heapq in this method",IMPLEMENTATION,grp_2586
+AMB_1143,Finish the rotation in my DSA practice code thanks,AMBIGUOUS,grp_2587
+IMP_0989,Reverse each row with row.reverse() after the transpose in my DSA practice code,IMPLEMENTATION,grp_2587
+AMB_1144,Take a look at minimum number of refueling stops,AMBIGUOUS,grp_2588
+PRO_0904,Give me the optimal Python solution for minimum number of refueling stops,PROBLEM_LEVEL,grp_2588
+EXP_0853,What is the brute force approach for minimum number of refueling stops and why is it slow,EXPLANATION,grp_2588
+EXP_0854,What does collections.deque offer over a list in Python?,EXPLANATION,grp_2589
+IMP_0990,Set left = mid + 1 when scores[mid] < target in my LeetCode solution,IMPLEMENTATION,grp_2590
+AMB_1145,"please in Java, create a key for the anagram grouping in my interview prep code",AMBIGUOUS,grp_2591
+IMP_0991,"In Java, build the anagram key with char[] chars = s.toCharArray(); Arrays.sort(chars); in my interview prep code",IMPLEMENTATION,grp_2591
+PRO_0905,"hey, write a Java solution for binary tree cameras with a few test cases",PROBLEM_LEVEL,grp_2592
+EXP_0855,sorry if this is basic but what is the brute force approach for binary tree cameras and why is it slow,EXPLANATION,grp_2592
+PRO_0906,Write the Java class Solution for design underground system,PROBLEM_LEVEL,grp_2593
+EXP_0856,quick question: how does hash maps help in solving design underground system,EXPLANATION,grp_2593
+PRO_0907,"Write a Python class for a Trie with insert, search and startsWith",PROBLEM_LEVEL,grp_2594
+EXP_0857,What does nonlocal do in a Python nested function used for DFS?,EXPLANATION,grp_2595
+AMB_1146,"In Java, keep track of the best max_sum in my LeetCode solution",AMBIGUOUS,grp_2596
+IMP_0992,"In Java, use Math.max to update max_sum inside the loop in my LeetCode solution",IMPLEMENTATION,grp_2596
+EXP_0858,What is the space complexity of recursion in a DFS on a skewed tree,EXPLANATION,grp_2597
+AMB_1147,Fix the midpoint calculation in the Solution class,AMBIGUOUS,grp_2598
+IMP_0993,Compute mid with (left + right) // 2 inside the while loop in the Solution class,IMPLEMENTATION,grp_2598
+EXP_0859,"for my exam prep, how do I know when to use BFS instead of DFS in a LeetCode graph problem",EXPLANATION,grp_2599
+AMB_1148,Prepare the intervals before merging in my attempt,AMBIGUOUS,grp_2600
+IMP_0994,could you sort intervals with intervals.sort(key=lambda x: x[0]) before the merge loop in my attempt?,IMPLEMENTATION,grp_2600
+PRO_0908,Give me the Java solution for LeetCode license key formatting,PROBLEM_LEVEL,grp_2601
+EXP_0860,What is the idea behind using reverse traversal in license key formatting,EXPLANATION,grp_2601
+AMB_1149,"In Python, avoid the recursion depth problem in my LeetCode solution",AMBIGUOUS,grp_2602
+IMP_0995,"In Python, replace the recursion with an explicit stack list and a while loop in my LeetCode solution",IMPLEMENTATION,grp_2602
+AMB_1150,"In Python, speed up the recursive solution in my submission",AMBIGUOUS,grp_2603
+IMP_0996,"In Python, decorate the recursive function with @lru_cache(maxsize=None) in my submission",IMPLEMENTATION,grp_2603
+PRO_0909,Write a complete Python solution for my calendar I using a sorted list of intervals,PROBLEM_LEVEL,grp_2604
+EXP_0861,Explain the my calendar I solution that uses a sorted list of intervals,EXPLANATION,grp_2604
+AMB_1151,Fix the binary search bounds,AMBIGUOUS,grp_2605
+IMP_0997,Change right = len(prices) to right = len(prices) - 1 in the binary search setup,IMPLEMENTATION,grp_2605
+PRO_0910,Write a Python solution for range sum query 2D immutable with a few test cases,PROBLEM_LEVEL,grp_2606
+EXP_0862,sorry if this is basic but why do we need 2D prefix sums for range sum query 2D immutable,EXPLANATION,grp_2606
+PRO_0911,Give me the Java solution for LeetCode add strings,PROBLEM_LEVEL,grp_2607
+EXP_0863,What is the idea behind using two pointers with a carry in add strings?,EXPLANATION,grp_2607
+EXP_0864,What is the intuition behind the fast and slow pointer approach?,EXPLANATION,grp_2608
+AMB_1152,Clean up the indexing in the loop in this method,AMBIGUOUS,grp_2609
+IMP_0998,Use enumerate(prices) to get the index and the value in the loop in this method,IMPLEMENTATION,grp_2609
+AMB_1153,Avoid stale entries from the heap,AMBIGUOUS,grp_2610
+IMP_0999,Skip the popped node with continue if dist > distances[node],IMPLEMENTATION,grp_2610
+AMB_1154,"In Java, fix what gets stored in the result list in my attempt",AMBIGUOUS,grp_2611
+IMP_1000,"In Java, add new ArrayList<>(path) to res instead of path in my attempt",IMPLEMENTATION,grp_2611
+PRO_0912,"Write the Python code for find peak element II, both brute force and optimized",PROBLEM_LEVEL,grp_2612
+EXP_0865,"I understand the code for find peak element II but not why binary search on rows works, can you explain",EXPLANATION,grp_2612
+AMB_1155,Work on add two numbers II thanks,AMBIGUOUS,grp_2613
+PRO_0913,Solve add two numbers II in Java asap,PROBLEM_LEVEL,grp_2613
+EXP_0866,"for my exam prep, explain the optimal solution of add two numbers II without writing code",EXPLANATION,grp_2613
+AMB_1156,Fix the array index error in my DSA practice code please,AMBIGUOUS,grp_2614
+IMP_1001,just change the loop from i <= n to i < n to avoid the ArrayIndexOutOfBoundsException in my DSA practice code,IMPLEMENTATION,grp_2614
+AMB_1157,please set up the result container in the Solution class,AMBIGUOUS,grp_2615
+IMP_1002,now use List<List<Integer>> res = new ArrayList<>(); as the result container in the Solution class,IMPLEMENTATION,grp_2615
+AMB_1158,Stop the traversal from revisiting nodes in my submission,AMBIGUOUS,grp_2616
+IMP_1003,Add a visited set and continue when the node is already in it in my submission,IMPLEMENTATION,grp_2616
+PRO_0914,Can you solve satisfiability of equality equations in Python using union find?,PROBLEM_LEVEL,grp_2617
+EXP_0867,"i'm confused, explain the approach for satisfiability of equality equations",EXPLANATION,grp_2617
+AMB_1159,Can you help with search in rotated sorted array II in Java,AMBIGUOUS,grp_2618
+PRO_0915,Provide a Python implementation that solves search in rotated sorted array II,PROBLEM_LEVEL,grp_2618
+EXP_0868,Why do we need binary search with duplicates for search in rotated sorted array II?,EXPLANATION,grp_2618
+AMB_1160,"now in Java, use a heap ordered the right way",AMBIGUOUS,grp_2619
+IMP_1004,"can you in Java, use PriorityQueue<int[]> pq = new PriorityQueue<>((a, b) -> a[1] - b[1]);?",IMPLEMENTATION,grp_2619
+PRO_0916,Give me the optimal Java solution for maximum binary tree,PROBLEM_LEVEL,grp_2620
+EXP_0869,How does a monotonic stack help in solving maximum binary tree,EXPLANATION,grp_2620
+AMB_1161,"In Python, fix the carry handling in my DSA practice code",AMBIGUOUS,grp_2621
+IMP_1005,"hey, in Python, use divmod(carry + x, 10) to get the new carry and the digit in my DSA practice code",IMPLEMENTATION,grp_2621
+PRO_0917,"for practice, write a Java program for the Floyd Warshall algorithm with path reconstruction",PROBLEM_LEVEL,grp_2622
+AMB_1162,Fix the queue handling in the BFS in the Solution class,AMBIGUOUS,grp_2623
+IMP_1006,could you use collections.deque and popleft() for the BFS queue instead of a list in the Solution class?,IMPLEMENTATION,grp_2623
+PRO_0918,"please solve minimum size subarray sum using a sliding window, give the full Java program",PROBLEM_LEVEL,grp_2624
+EXP_0870,Walk me through solving minimum size subarray sum using a sliding window,EXPLANATION,grp_2624
+EXP_0871,Why does backtracking in Python need path[:] when saving a result,EXPLANATION,grp_2625
+AMB_1163,"In Python, add the missing base case to the tree function in my LeetCode solution",AMBIGUOUS,grp_2626
+IMP_1007,"In Python, return 0 when root is None at the start of the recursive function in my LeetCode solution",IMPLEMENTATION,grp_2626
+AMB_1164,Fix the results list in the backtracking in this function,AMBIGUOUS,grp_2627
+IMP_1008,i need you to append path[:] instead of path to res when a full combination is found in this function,IMPLEMENTATION,grp_2627
+AMB_1165,now fix the pair loop in my DSA practice code,AMBIGUOUS,grp_2628
+IMP_1009,Start the inner loop at j = i + 1 to avoid comparing an element with itself in my DSA practice code for me,IMPLEMENTATION,grp_2628
+EXP_0872,quick question: explain what res.append(path[:]) does in a LeetCode solution,EXPLANATION,grp_2629
+PRO_0919,Write a Java iterator for a binary tree that returns nodes in preorder,PROBLEM_LEVEL,grp_2630
+PRO_0920,Solve the all nodes distance k in binary tree problem in Java with optimal time complexity,PROBLEM_LEVEL,grp_2631
+EXP_0873,"hey, why is a parent map and bfs a good fit for all nodes distance k in binary tree",EXPLANATION,grp_2631
+PRO_0921,"for practice, code zigzag iterator in Java",PROBLEM_LEVEL,grp_2632
+EXP_0874,Can you explain the intuition behind zigzag iterator?,EXPLANATION,grp_2632
+AMB_1166,Ignore the unwanted characters in this code,AMBIGUOUS,grp_2633
+IMP_1010,"hey, use Character.isLetterOrDigit(c) to skip every other character in the palindrome check in this code",IMPLEMENTATION,grp_2633
+AMB_1167,Add a quick check on the length of word in my submission for me,AMBIGUOUS,grp_2634
+IMP_1011,Return False at the start when len(word) is odd in my submission,IMPLEMENTATION,grp_2634
+AMB_1168,Use a faster stack,AMBIGUOUS,grp_2635
+IMP_1012,now replace Stack<Integer> with Deque<Integer> stack = new ArrayDeque<>();,IMPLEMENTATION,grp_2635
+PRO_0922,Write a Java program that reads n and an array from standard input and prints the longest increasing subsequence,PROBLEM_LEVEL,grp_2636
+IMP_1013,"In Python, use bisect_left(scores, k) to find the insertion index instead of the manual loop in my LeetCode solution",IMPLEMENTATION,grp_2637
+EXP_0875,"hey, explain how Python's defaultdict simplifies graph building",EXPLANATION,grp_2638
+PRO_0923,Solve kth smallest number in multiplication table in Java,PROBLEM_LEVEL,grp_2639
+EXP_0876,How does binary search on the answer help in solving kth smallest number in multiplication table,EXPLANATION,grp_2639
+EXP_0877,What does (x & 1) == 1 do in Java?,EXPLANATION,grp_2640
+AMB_1169,Prevent overflow in the midpoint in this method,AMBIGUOUS,grp_2641
+IMP_1014,please change int mid = (left + right) / 2; to int mid = left + (right - left) / 2; in this method,IMPLEMENTATION,grp_2641
+PRO_0924,"for practice, give me the Python solution for LeetCode counting bits",PROBLEM_LEVEL,grp_2642
+EXP_0878,What is the time and space complexity of solving counting bits with dynamic programming on the lowest set bit,EXPLANATION,grp_2642
+PRO_0925,Solve maximum width of binary tree in Python,PROBLEM_LEVEL,grp_2643
+EXP_0879,"i'm confused, explain the maximum width of binary tree solution that uses bfs with node indices",EXPLANATION,grp_2643
+PRO_0926,I need the full Java code for asteroid collision,PROBLEM_LEVEL,grp_2644
+EXP_0880,Explain the asteroid collision solution that uses a stack,EXPLANATION,grp_2644
+PRO_0927,Write a Java class for a min stack that returns the minimum in constant time,PROBLEM_LEVEL,grp_2645
+PRO_0928,Give me the optimal Java solution for valid triangle number,PROBLEM_LEVEL,grp_2646
+EXP_0881,What is the brute force approach for valid triangle number and why is it slow?,EXPLANATION,grp_2646
+EXP_0882,Why should we use ArrayDeque instead of Stack in Java,EXPLANATION,grp_2647
+PRO_0929,Write a Python generator that yields the inorder traversal of a binary tree iteratively,PROBLEM_LEVEL,grp_2648
+EXP_0883,What is the purpose of visited = [False] * n in this Python solution?,EXPLANATION,grp_2649
+AMB_1170,now track which items are used,AMBIGUOUS,grp_2650
+IMP_1015,Test whether item i is used with mask & (1 << i) and set it with mask | (1 << i),IMPLEMENTATION,grp_2650
+PRO_0930,Write the Java class Solution for path with minimum effort,PROBLEM_LEVEL,grp_2651
+EXP_0884,"i'm confused, explain the approach for path with minimum effort",EXPLANATION,grp_2651
+AMB_1171,"hey, can you take care of sqrt(x) in Python",AMBIGUOUS,grp_2652
+PRO_0931,sqrt(x) leetcode solution in Python,PROBLEM_LEVEL,grp_2652
+EXP_0885,Explain the approach for sqrt(x),EXPLANATION,grp_2652
+PRO_0932,Write a Python solution for maximum xor of two numbers in an array with a few test cases,PROBLEM_LEVEL,grp_2653
+EXP_0886,Explain the maximum xor of two numbers in an array solution that uses a trie of bits,EXPLANATION,grp_2653
+PRO_0933,Write a Python solution for fraction to recurring decimal with a few test cases,PROBLEM_LEVEL,grp_2654
+EXP_0887,Explain the approach for fraction to recurring decimal,EXPLANATION,grp_2654
+AMB_1172,please simplify the pair generation in my submission,AMBIGUOUS,grp_2655
+IMP_1016,"Use itertools.combinations(nums, 2) instead of the nested loops in my submission",IMPLEMENTATION,grp_2655
+AMB_1173,just clean up the helper method,AMBIGUOUS,grp_2656
+IMP_1017,Make the helper method private static and pass the memo array as a parameter,IMPLEMENTATION,grp_2656
+AMB_1174,"In Python, track which items are used in this method",AMBIGUOUS,grp_2657
+IMP_1018,"In Python, test whether item i is used with mask & (1 << i) and set it with mask | (1 << i) in this method thanks",IMPLEMENTATION,grp_2657
+AMB_1175,"In Java, fix the sorting order of the pairs in the Solution class please",AMBIGUOUS,grp_2658
+IMP_1019,"In Java, make the comparator return Integer.compare(b[1], a[1]) to sort by the second value in descending order in the Solution class please",IMPLEMENTATION,grp_2658
+AMB_1176,Fix the order of the result in this method,AMBIGUOUS,grp_2659
+IMP_1020,just call Collections.reverse(res) before returning the list in this method,IMPLEMENTATION,grp_2659
+PRO_0934,Solve the critical connections in a network problem in Python with optimal time complexity,PROBLEM_LEVEL,grp_2660
+EXP_0888,What is the brute force approach for critical connections in a network and why is it slow,EXPLANATION,grp_2660
+PRO_0935,I need the full Java code for paint house,PROBLEM_LEVEL,grp_2661
+EXP_0889,How does dynamic programming help in solving paint house?,EXPLANATION,grp_2661
+AMB_1177,Help me with largest divisible subset for me,AMBIGUOUS,grp_2662
+PRO_0936,Solve the largest divisible subset problem in Java with optimal time complexity,PROBLEM_LEVEL,grp_2662
+EXP_0890,What is the idea behind using dynamic programming in largest divisible subset?,EXPLANATION,grp_2662
+AMB_1178,just fix the head removal case in my interview prep code,AMBIGUOUS,grp_2663
+IMP_1021,Create ListNode dummy = new ListNode(0); dummy.next = head; and return dummy.next in my interview prep code,IMPLEMENTATION,grp_2663
+AMB_1179,Help me with longest string chain,AMBIGUOUS,grp_2664
+PRO_0937,Write a complete Python solution for longest string chain using dynamic programming with a hash map,PROBLEM_LEVEL,grp_2664
+EXP_0891,"i'm confused, why do we need dynamic programming with a hash map for longest string chain",EXPLANATION,grp_2664
+PRO_0938,i need you to write a Python program that finds strongly connected components using Tarjan's algorithm,PROBLEM_LEVEL,grp_2665
+PRO_0939,Provide a Python implementation that solves minimum absolute difference in BST,PROBLEM_LEVEL,grp_2666
+EXP_0892,Explain the approach for minimum absolute difference in BST,EXPLANATION,grp_2666
+EXP_0893,Why is bottom up dp usually faster than recursion with memoization in Python?,EXPLANATION,grp_2667
+AMB_1180,Stop cells from being counted twice please,AMBIGUOUS,grp_2668
+IMP_1022,Set maze[r][c] = '0' before the recursive calls,IMPLEMENTATION,grp_2668
+AMB_1181,"i need you to in Java, fix the starting value of min in this code",AMBIGUOUS,grp_2669
+IMP_1023,"i need you to in Java, use Integer.MAX_VALUE as the initial value of min instead of 0 in this code",IMPLEMENTATION,grp_2669
+AMB_1182,"In Python, maintain the stack properly in my interview prep code thanks",AMBIGUOUS,grp_2670
+IMP_1024,"In Python, pop from the stack while stack and arr[stack[-1]] < arr[i] before pushing i in my interview prep code",IMPLEMENTATION,grp_2670
+AMB_1183,Handle the grid edges,AMBIGUOUS,grp_2671
+IMP_1025,Add 0 <= r < rows and 0 <= c < cols before accessing maze[r][c],IMPLEMENTATION,grp_2671
+AMB_1184,"hey, visit the tree in the other order",AMBIGUOUS,grp_2672
+IMP_1026,Swap the order of the two recursive calls so the right subtree is visited first asap,IMPLEMENTATION,grp_2672
+PRO_0940,Write the Java class Solution for sudoku solver,PROBLEM_LEVEL,grp_2673
+EXP_0894,Walk me through solving sudoku solver using backtracking with constraint sets,EXPLANATION,grp_2673
+AMB_1185,"hey, take a look at find the town judge",AMBIGUOUS,grp_2674
+PRO_0941,Write a complete Python solution for find the town judge using in degree and out degree counting,PROBLEM_LEVEL,grp_2674
+EXP_0895,Explain the optimal solution of find the town judge without writing code,EXPLANATION,grp_2674
+PRO_0942,"for practice, code smallest divisor given a threshold in Java",PROBLEM_LEVEL,grp_2675
+EXP_0896,What is the idea behind using binary search on the answer in smallest divisor given a threshold,EXPLANATION,grp_2675
+AMB_1186,Need help with the fruit into baskets leetcode question,AMBIGUOUS,grp_2676
+PRO_0943,Provide a Java implementation that solves fruit into baskets,PROBLEM_LEVEL,grp_2676
+EXP_0897,Why do we need a sliding window with a hash map for fruit into baskets?,EXPLANATION,grp_2676
+PRO_0944,"Write the Java code for scramble string, both brute force and optimized",PROBLEM_LEVEL,grp_2677
+EXP_0898,Explain the optimal solution of scramble string without writing code,EXPLANATION,grp_2677
+AMB_1187,Return the answer when the pair is found in the Solution class,AMBIGUOUS,grp_2678
+IMP_1027,"Return new int[]{map.get(complement), i} when the complement is found in map in the Solution class",IMPLEMENTATION,grp_2678
+AMB_1188,Fix the carry handling,AMBIGUOUS,grp_2679
+IMP_1028,"Use divmod(carry + x, 10) to get the new carry and the digit",IMPLEMENTATION,grp_2679

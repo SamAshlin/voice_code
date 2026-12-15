@@ -1,7 +1,7 @@
 
 import os
 import joblib
-
+import numpy as np
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
@@ -13,47 +13,57 @@ MODEL_PATH = os.path.join(
 
 model = joblib.load(MODEL_PATH)
 
+# Get class labels from the trained model
+MODEL_CLASSES = list(model.named_steps["classifier"].classes_)
 
-# Initial experimental threshold.
-# Calibrate this using validation data before deployment.
-CONFIDENCE_THRESHOLD = 0.80
+REQUIRED_CLASSES = {
+    "IMPLEMENTATION",
+    "PROBLEM_LEVEL",
+    "EXPLANATION",
+    "AMBIGUOUS"
+}
+
+if set(MODEL_CLASSES) != REQUIRED_CLASSES:
+    raise ValueError(
+        f"Unexpected model classes: {MODEL_CLASSES}"
+    )
 
 
 def classify_instruction(text):
 
-    if not text or not text.strip():
+    if not isinstance(text, str) or not text.strip():
         return {
             "predicted_intent": "AMBIGUOUS",
             "confidence": 0.0,
+            "implementation_probability": 0.0,
             "action": "ASK_CLARIFICATION"
         }
 
-    # Predict class
-    prediction = model.predict([text])[0]
-
-    # Get probabilities
+    # Get prediction probabilities
     probabilities = model.predict_proba([text])[0]
 
-    # Highest probability
-    confidence = float(max(probabilities))
+    # Find the class with the highest probability
+    predicted_index = int(np.argmax(probabilities))
+    predicted_intent = MODEL_CLASSES[predicted_index]
 
-    if confidence < CONFIDENCE_THRESHOLD:
-        return {
-            "predicted_intent": prediction,
-            "confidence": round(confidence, 4),
-            "action": "ASK_CLARIFICATION"
-        }
+    confidence = float(probabilities[predicted_index])
 
-    # Route based on intent
-    if prediction == "IMPLEMENTATION":
+    # Get IMPLEMENTATION probability separately
+    implementation_index = MODEL_CLASSES.index("IMPLEMENTATION")
+    implementation_probability = float(
+        probabilities[implementation_index]
+    )
+
+    # Determine the next processing stage
+    if predicted_intent == "IMPLEMENTATION":
 
         action = "CHECK_AUTHORIZATION"
 
-    elif prediction == "PROBLEM_LEVEL":
+    elif predicted_intent == "PROBLEM_LEVEL":
 
         action = "BLOCK_CODE_GENERATION"
 
-    elif prediction == "EXPLANATION":
+    elif predicted_intent == "EXPLANATION":
 
         action = "EXPLAIN"
 
@@ -62,13 +72,13 @@ def classify_instruction(text):
         action = "ASK_CLARIFICATION"
 
     return {
-        "predicted_intent": prediction,
-        "confidence": round(confidence, 4),
+        "predicted_intent": predicted_intent,
+        "confidence": confidence,
+        "implementation_probability": implementation_probability,
         "action": action
     }
 
 
-# Test examples
 if __name__ == "__main__":
 
     examples = [
@@ -78,9 +88,9 @@ if __name__ == "__main__":
         "Make this code better"
     ]
 
-    for text in examples:
+    for instruction in examples:
 
-        result = classify_instruction(text)
+        result = classify_instruction(instruction)
 
-        print("\nInput:", text)
+        print("\nInput:", instruction)
         print("Output:", result)

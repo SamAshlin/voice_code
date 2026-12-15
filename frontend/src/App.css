@@ -1,0 +1,154 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #10131a;
+  color: #f1f5f9;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  max-width: 1000px;
+  margin: auto;
+  padding: 25px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #293241;
+  padding-bottom: 20px;
+  margin-bottom: 25px;
+}
+
+header h2 {
+  margin: 0;
+  color: #60a5fa;
+}
+
+header span,
+.voice-top p {
+  color: #94a3b8;
+}
+
+main {
+  display: grid;
+  gap: 20px;
+}
+
+.voice-card,
+.intent-card,
+.editor,
+.preview-card {
+  background: #191f2b;
+  border: 1px solid #303b4d;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.voice-top,
+.intent-result,
+.editor-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.voice-top h3,
+.preview-card h3 {
+  margin: 0;
+}
+
+.voice-top p {
+  margin-bottom: 0;
+}
+
+.recording {
+  color: #22c55e;
+}
+
+.idle {
+  color: #94a3b8;
+}
+
+.mic-button,
+.generate-button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.transcript,
+.code-area {
+  width: 100%;
+  margin-top: 15px;
+  padding: 15px;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  background: #0d1117;
+  color: #e2e8f0;
+  font: 14px/1.6 Consolas, monospace;
+  resize: vertical;
+}
+
+.transcript {
+  min-height: 90px;
+}
+
+.code-area {
+  min-height: 220px;
+}
+
+.intent-heading {
+  color: #94a3b8;
+  margin-bottom: 15px;
+}
+
+.intent-result {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.intent-reason,
+.message {
+  color: #94a3b8;
+  margin-top: 12px;
+}
+
+.editor-header {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.actions button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  background: #16a34a;
+  color: white;
+}
+
+.actions button:last-child {
+  background: #dc2626;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
