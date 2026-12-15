@@ -1,7 +1,8 @@
 
 import { useState } from "react";
 
-import VoicePanel from "./components/VoicePanel";
+import VoicePanel from "./components/VoicePanelWebSpeech";
+//import VoicePanel from "./components/VoicePanel";
 import IntentStatus from "./components/IntentStatus";
 import CodeEditor from "./components/CodeEditor";
 import { processInstruction } from "./services/api";
