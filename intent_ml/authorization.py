@@ -3,7 +3,7 @@ import math
 from numbers import Real
 
 
-IMPLEMENTATION_THRESHOLD = 0.90
+IMPLEMENTATION_THRESHOLD = 0.65
 
 VALID_LABELS = {
     "IMPLEMENTATION",
