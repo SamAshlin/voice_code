@@ -1,0 +1,801 @@
+text,actual_label,predicted_label,implementation_probability,authorized
+ok now add an else if branch that checks width > 12,IMPLEMENTATION,IMPLEMENTATION,0.9954587668878373,True
+Keep looping until the condition is met,AMBIGUOUS,AMBIGUOUS,0.012010827892068851,False
+Write a do while loop that executes at least once and stops when limit equals 100 in the marks part asap,IMPLEMENTATION,IMPLEMENTATION,0.9920120397010562,True
+Add whatever is needed to store the addresses thanks,AMBIGUOUS,AMBIGUOUS,0.000744513870183196,False
+Initialize an empty list called data,IMPLEMENTATION,IMPLEMENTATION,0.9974306999402073,True
+Write a complete Python program to store the marks of 7 students in a list and print their average,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00012458700670692557,False
+How to create a list in Python?,EXPLANATION,EXPLANATION,1.830692184499422e-05,False
+"the string handling is wrong, clean up it",AMBIGUOUS,AMBIGUOUS,0.00024210964305650725,False
+"i think the string handling is the issue in my n queens code, handle that",AMBIGUOUS,AMBIGUOUS,0.0005978283076277859,False
+Clean up the comparison so the anagram program works,AMBIGUOUS,AMBIGUOUS,2.8134299234182255e-05,False
+Add whatever is needed to store the readings,AMBIGUOUS,AMBIGUOUS,0.0004959394847592344,False
+next define a boolean variable named is_empty and assign True in Python,IMPLEMENTATION,IMPLEMENTATION,0.9960892134884065,True
+I need a Python program to check whether a number is positive and store the answer in a flag,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00027989001565912166,False
+What is the correct way to declare a boolean variable in Python?,EXPLANATION,EXPLANATION,0.00019061342977936936,False
+Help me with this backtracking question,AMBIGUOUS,AMBIGUOUS,0.00022603660643387828,False
+Can you write the full Python solution to determine whether there is a path between two nodes in a graph?,PROBLEM_LEVEL,PROBLEM_LEVEL,2.7155620306570483e-05,False
+What is the logic to determine whether there is a path between two nodes in a graph?,EXPLANATION,EXPLANATION,5.8733177300012564e-05,False
+Write a complete Java solution for delete nodes and return forest using dfs with a hash set,PROBLEM_LEVEL,PROBLEM_LEVEL,0.07184474033200827,False
+bro can you explain the intuition for delete nodes and return forest,EXPLANATION,EXPLANATION,0.0016897088718215785,False
+Define an empty set of int with the name seen,IMPLEMENTATION,IMPLEMENTATION,0.9992183778252924,True
+Give me the full C++ code to print the distinct elements of an array in sorted order,PROBLEM_LEVEL,PROBLEM_LEVEL,0.002762058033725494,False
+How do you create a set in C++?,EXPLANATION,EXPLANATION,0.00014102608116184473,False
+Declare a variable called temp and set it to zero,IMPLEMENTATION,IMPLEMENTATION,0.9960349540657267,True
+Write a complete Java program to read two integers and print the larger one,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00013007541225607393,False
+What is the syntax to declare an int variable in Java?,EXPLANATION,EXPLANATION,0.0015886083123524434,False
+Give me the Java solution for LeetCode maximum xor of two numbers in an array,PROBLEM_LEVEL,PROBLEM_LEVEL,7.277595192803686e-06,False
+"hey, explain the approach for maximum xor of two numbers in an array",EXPLANATION,EXPLANATION,0.0001129060353287143,False
+can you prepare the variables for the numbers,AMBIGUOUS,AMBIGUOUS,2.0108461624778172e-05,False
+"In Java, create an empty ArrayList of String named numbers",IMPLEMENTATION,IMPLEMENTATION,0.9930509354773029,True
+"my heap code has a problem with the initialization, handle it",AMBIGUOUS,AMBIGUOUS,0.0024729778679609964,False
+pls solve interleaving string in Python using 2D dynamic programming,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0029328056593500105,False
+What is the idea behind interleaving string?,EXPLANATION,EXPLANATION,0.00011320652251991078,False
+"i think the memory usage is the issue in my sliding window code, clean up that",AMBIGUOUS,AMBIGUOUS,0.00027234076297934527,False
+"i think the recursion is the issue in my factorial code, handle that thanks",AMBIGUOUS,AMBIGUOUS,0.0003804051696125519,False
+Write a complete Java solution for predict the winner using minimax dynamic programming,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00017978196338361098,False
+"hey, can you explain the intuition for predict the winner",EXPLANATION,EXPLANATION,0.00028894884695080135,False
+can you look at my word count assignment,AMBIGUOUS,AMBIGUOUS,0.0017147298604819532,False
+Can you write the full Java solution to find the maximum sum rectangle in a 2D matrix?,PROBLEM_LEVEL,PROBLEM_LEVEL,4.198444682373194e-05,False
+What data structure should I use to find the maximum sum rectangle in a 2D matrix?,EXPLANATION,EXPLANATION,0.0003342234103736216,False
+"In Java, add a boolean variable called isEmpty",IMPLEMENTATION,IMPLEMENTATION,0.9967865030811499,True
+I'm stuck on the graph traversal problem,AMBIGUOUS,AMBIGUOUS,0.0001618346483773165,False
+need a full working Python solution to reverse a singly linked list,PROBLEM_LEVEL,PROBLEM_LEVEL,3.9571237382519414e-05,False
+could you loop inside a loop for the orders?,AMBIGUOUS,AMBIGUOUS,0.35161150099462274,False
+Write a nested for loop with i in range(7) and j in range(3) that prints i * j in this function,IMPLEMENTATION,IMPLEMENTATION,0.9969903951295458,True
+Add whatever is needed to store the prices,AMBIGUOUS,AMBIGUOUS,0.001795225161479468,False
+"In C, define a float variable named percentage",IMPLEMENTATION,IMPLEMENTATION,0.9944647751423551,True
+"In Java, return mid when cities[mid] == target and return -1 after the loop",IMPLEMENTATION,IMPLEMENTATION,0.9958315379211347,True
+Look in the map for the key,AMBIGUOUS,AMBIGUOUS,0.03804963398698749,False
+Increase the count for the word alice in the unordered_map config using the [] operator for the tickets,IMPLEMENTATION,IMPLEMENTATION,0.9753586980424253,True
+just make a subclass,AMBIGUOUS,AMBIGUOUS,0.0038040028662608923,False
+Create a class StackChild that inherits from Stack and calls super().__init__() in my program,IMPLEMENTATION,IMPLEMENTATION,0.8927288412597476,False
+Clean up the sorting part so the greedy program works,AMBIGUOUS,AMBIGUOUS,6.2876427550566885e-06,False
+Improve the return value in my graph traversal code,AMBIGUOUS,AMBIGUOUS,0.0014671301539222429,False
+Remove the element at index 0 from emails with the remove method,IMPLEMENTATION,IMPLEMENTATION,0.9919071348229638,True
+How do I remove an element from an ArrayList in Java?,EXPLANATION,EXPLANATION,0.003265024829452283,False
+now rework the queue logic here,AMBIGUOUS,AMBIGUOUS,0.0001507350671662833,False
+"plz my sorting code has a problem with the stack logic, handle it",AMBIGUOUS,AMBIGUOUS,0.0004952860385519937,False
+Initialize a queue of int named q,IMPLEMENTATION,IMPLEMENTATION,0.9974811352263858,True
+Write a program to simulate a ticket counter using a queue,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0036880849995713258,False
+How do I create a queue in C++?,EXPLANATION,EXPLANATION,0.00015151254958670253,False
+Compare the two strings,AMBIGUOUS,AMBIGUOUS,0.007221441233234385,False
+Write an if condition that compares the Strings username and item1 with the equals method,IMPLEMENTATION,IMPLEMENTATION,0.99766605386638,True
+Add the value 100 to the end of items with items.append(100),IMPLEMENTATION,IMPLEMENTATION,0.9505237417880928,True
+How do I add an element to a list in Python?,EXPLANATION,EXPLANATION,0.0020648348683445536,False
+"pls pls count the number of ways to climb to the top with k allowed step sizes, need the full code",PROBLEM_LEVEL,PROBLEM_LEVEL,0.00878274902786153,False
+Explain the approach to count the number of ways to climb to the top with k allowed step sizes without giving the code,EXPLANATION,EXPLANATION,0.011531885576613929,False
+"the base case is wrong, clean up it",AMBIGUOUS,AMBIGUOUS,0.00045298110918484815,False
+Fix the stack logic in celsius_to_fahrenheit,AMBIGUOUS,AMBIGUOUS,0.008261890984865069,False
+hey print the first 3 characters of title using title[:3],IMPLEMENTATION,IMPLEMENTATION,0.9454003659945598,True
+I need a way to keep the students,AMBIGUOUS,AMBIGUOUS,0.0010897406995213825,False
+Add an empty ArrayList of Integer with the name students,IMPLEMENTATION,IMPLEMENTATION,0.9984709741781561,True
+"i think the helper function is the issue in my factorial code, fix that",AMBIGUOUS,AMBIGUOUS,0.0005865349872475083,False
+please can you adjust the dp table part of the bubble sort sloution,AMBIGUOUS,AMBIGUOUS,0.000593566394974862,False
+set up something to hold the roll numbers,AMBIGUOUS,AMBIGUOUS,0.00012146356084617495,False
+"create a string variable called word with the value ""hello""",IMPLEMENTATION,IMPLEMENTATION,0.9979725167639059,True
+Give me the full Python code to read a name and print a greeting,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00338844102947378,False
+need a full working C++ solution to scrape the titles of articles from a news website,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0004217523610131494,False
+Explain the approach to scrape the titles of articles from a news website without giving the code,EXPLANATION,EXPLANATION,0.0004948944223586153,False
+Loop over cart.items() and print each key and value at the top,IMPLEMENTATION,IMPLEMENTATION,0.9916861330597286,True
+"for my exam, how do I iterate through a dictionary in Python",EXPLANATION,EXPLANATION,0.0016574728657349632,False
+Take an item out of the list,AMBIGUOUS,AMBIGUOUS,0.004035576650748078,False
+Delete the first occurrence of 500 from nums using the remove method,IMPLEMENTATION,IMPLEMENTATION,0.9787321654633846,True
+"What is the difference between remove, pop and del in Python",EXPLANATION,EXPLANATION,0.0004103964393543406,False
+Help me with this list question,AMBIGUOUS,AMBIGUOUS,0.0018122858976937523,False
+Create a program that can find the largest file in a directory tree,PROBLEM_LEVEL,PROBLEM_LEVEL,7.499925875023473e-06,False
+what is the best way to think about how to find the largest file in a directory tree?,EXPLANATION,EXPLANATION,2.2189162724629795e-06,False
+Prepare the variables for the subjects thx,AMBIGUOUS,AMBIGUOUS,0.00046089213591602655,False
+"In C++, add a bool variable named done and assign true",IMPLEMENTATION,IMPLEMENTATION,0.9985381314321765,True
+"for my exam, how do I declare a bool variable in C++",EXPLANATION,EXPLANATION,0.0002363934309155075,False
+Clean up the initialization so the word count program works,AMBIGUOUS,AMBIGUOUS,2.199537051306216e-05,False
+Hold the countries in memory,AMBIGUOUS,AMBIGUOUS,0.0003784479417072869,False
+Initialize an empty char array called data,IMPLEMENTATION,IMPLEMENTATION,0.997412346239979,True
+please clean up the exit condition in my fibonacci code,AMBIGUOUS,AMBIGUOUS,0.0007082350678100342,False
+can you can you correct the string handling part of the word count solution?,AMBIGUOUS,AMBIGUOUS,0.0001725918680832869,False
+Sort the intervals first in the cities part,AMBIGUOUS,AMBIGUOUS,0.02382636908727133,False
+"i think the helper function is the issue in my n queens code, handle that",AMBIGUOUS,AMBIGUOUS,0.0003359324046265217,False
+Create a structure for the phone numbers,AMBIGUOUS,AMBIGUOUS,0.0005990927457985054,False
+"can you in Java, define a variable called totalPrice and set it to 1.5",IMPLEMENTATION,IMPLEMENTATION,0.9770270841137809,True
+How to declare a double variable in Java?,EXPLANATION,EXPLANATION,0.00111100256137036,False
+Take the number from the user,AMBIGUOUS,AMBIGUOUS,0.002607646890353184,False
+Read an integer from the user with int(input()) and store it in temp for the orders,IMPLEMENTATION,IMPLEMENTATION,0.9900905522780649,True
+plz can you look at my anagram assignment,AMBIGUOUS,AMBIGUOUS,0.0005202029112341945,False
+pls can you write the full Java solution to implement an iterator for a binary search tree,PROBLEM_LEVEL,PROBLEM_LEVEL,1.0122546137434691e-05,False
+What is the best way to think about how to implement an iterator for a binary search tree,EXPLANATION,EXPLANATION,4.009234676934178e-06,False
+hey print the array,AMBIGUOUS,AMBIGUOUS,0.0335814168292263,False
+Write a for loop that goes from i = 0 to i < 128 and prints a[i] with printf,IMPLEMENTATION,IMPLEMENTATION,0.988960448156183,True
+Change the base case in fib,AMBIGUOUS,AMBIGUOUS,0.04007804057619969,False
+Can you solve the greedy problem pls?,PROBLEM_LEVEL,PROBLEM_LEVEL,6.854860644022689e-06,False
+Can you solve 01 matrix in Python with optimal time complexity,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00015279800074583256,False
+"hey, explain the approach for 01 matrix",EXPLANATION,EXPLANATION,0.00029866988710479093,False
+code to find the largest sum of non-adjacent elements in an array in Python,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0013669220783224514,False
+What is the time complexity of the best way to find the largest sum of non-adjacent elements in an array,EXPLANATION,EXPLANATION,0.0002214391109751788,False
+hey pls solve minimum falling path sum in Java using in place dynamic programming,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0010266155178525903,False
+Can you explain the intuition for minimum falling path sum?,EXPLANATION,EXPLANATION,0.0001986586745402945,False
+could you take input from the user as discussed,AMBIGUOUS,AMBIGUOUS,0.002242899040579533,False
+Create a Scanner object named sc on System.in and read an int into result with nextInt,IMPLEMENTATION,IMPLEMENTATION,0.9930983277312846,True
+"i have to implement a min stack that returns the minimum in constant time for my lab, give me the full code",PROBLEM_LEVEL,PROBLEM_LEVEL,0.0008094352604800333,False
+How do I approach this: implement a min stack that returns the minimum in contsant time?,EXPLANATION,EXPLANATION,0.0005122681343478433,False
+write a C++ program to create a simple chat server and client using sockets,PROBLEM_LEVEL,PROBLEM_LEVEL,0.01350766988822275,False
+What data structure should I use to create a simple chat server and client using sockets?,EXPLANATION,EXPLANATION,0.0438383459826256,False
+"In Java, create a Scanner object named sc on System.in and read an int into rate with nextInt",IMPLEMENTATION,IMPLEMENTATION,0.9891070898513931,True
+can you fix the stack logic part of the recursion solution,AMBIGUOUS,AMBIGUOUS,2.985263220491416e-05,False
+"the edge case is wrong, change it",AMBIGUOUS,AMBIGUOUS,0.00011054805233547361,False
+Create an integer variable named count,IMPLEMENTATION,IMPLEMENTATION,0.9970436492566015,True
+Stop the loop when fast is None or fast.next is None in this code,IMPLEMENTATION,IMPLEMENTATION,0.910513344857038,True
+Do a second pass from the right for the test cases,AMBIGUOUS,AMBIGUOUS,6.29547626994763e-05,False
+Multiply result[i] by the running product from the right in the second loop thanks,IMPLEMENTATION,AMBIGUOUS,0.0511136127752628,False
+"can you use ages.insert(2, 6) to place 6 at position 2?",IMPLEMENTATION,IMPLEMENTATION,0.8320849525177634,False
+Return more than one thing,AMBIGUOUS,AMBIGUOUS,0.03073368691275845,False
+Make the function area return both num2 and level as a tuple,IMPLEMENTATION,IMPLEMENTATION,0.6466746154920348,False
+write a Python program to build an expense tracker that saves to a file,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00029075328398528254,False
+Remove the repeated values in this code,AMBIGUOUS,AMBIGUOUS,0.0025282021419868444,False
+Convert the list marks to a set to remove duplicates and store it in orders,IMPLEMENTATION,IMPLEMENTATION,0.9942943407272226,True
+can you look at my stack assignment,AMBIGUOUS,AMBIGUOUS,0.0010768275038333447,False
+write a Python program to read a JSON file and print all keys at every nesting level,PROBLEM_LEVEL,PROBLEM_LEVEL,0.003646901636185605,False
+Make it run until the condition is satisfied in my code,AMBIGUOUS,AMBIGUOUS,0.007270906342941023,False
+Save the marks so I can use them later,AMBIGUOUS,AMBIGUOUS,0.0008160091005053623,False
+"In Python, create an empty 2D list named matrix",IMPLEMENTATION,IMPLEMENTATION,0.9972648980373263,True
+How do you craete a 2D list in Python,EXPLANATION,EXPLANATION,6.416807627616511e-06,False
+Hold the dates in memory thx,AMBIGUOUS,AMBIGUOUS,0.0005999561033361516,False
+"In JavaScript, define an empty Set with the name vowels asap",IMPLEMENTATION,IMPLEMENTATION,0.9971341695471501,True
+Save the cities so I can use them later,AMBIGUOUS,AMBIGUOUS,0.001086257016593093,False
+Make a variable called ch and set it to 'a',IMPLEMENTATION,IMPLEMENTATION,0.9991955749112514,True
+Write a program to check whether a character is an alphabet,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00044918938768384137,False
+Can you solve the sudoku problem,PROBLEM_LEVEL,PROBLEM_LEVEL,3.03511449546587e-06,False
+"In Java, make a String array named data of size 15 pls",IMPLEMENTATION,IMPLEMENTATION,0.9906759672129288,True
+Write a complete Java program to store 6 names in an array and print them in reverse order,PROBLEM_LEVEL,PROBLEM_LEVEL,9.440978764179282e-05,False
+"could you read the value of ""name"" from inventory with the get method and a default of 50",IMPLEMENTATION,IMPLEMENTATION,0.9968799759895849,True
+"hey pls create a Python command line tool using argparse that converts temperature units, need the full code",PROBLEM_LEVEL,PROBLEM_LEVEL,0.049788419151272474,False
+What data structure should I use to create a Python command line tool using argparse that converts temperature units?,EXPLANATION,EXPLANATION,0.13816610703147952,False
+Order the values from big to small in my program,AMBIGUOUS,AMBIGUOUS,0.0015241600154194306,False
+"In C++, sort the vector ages using sort with a.begin() and a.end()",IMPLEMENTATION,IMPLEMENTATION,0.9828479920400186,True
+Solve the coin change problem,PROBLEM_LEVEL,PROBLEM_LEVEL,9.87264495472453e-06,False
+"pls check whether an array is a palindrome, need the full code pls",PROBLEM_LEVEL,PROBLEM_LEVEL,4.556255717599881e-05,False
+What is the best way to think about how to check whether an array is a palindrome?,EXPLANATION,EXPLANATION,2.8300900266643914e-05,False
+make a variable called c and set it to 'x',IMPLEMENTATION,IMPLEMENTATION,0.9990977793214993,True
+Can you solve fruit into baskets in Python with optimal time complexity thx,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0004659923661036694,False
+How does a sliding window with a hash map help in solving fruit into baskets?,EXPLANATION,EXPLANATION,0.003758915584778517,False
+"now in Python, assign the value 8 to the variable length",IMPLEMENTATION,IMPLEMENTATION,0.9946807901189848,True
+write a program that stores your age in a variable and prints how old you will be in 100 years,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0017846156213735312,False
+"pls print Floyd's triangle, need the full code",PROBLEM_LEVEL,PROBLEM_LEVEL,9.161291337891863e-05,False
+Explain the algorithm to print Floyd's triangle,EXPLANATION,EXPLANATION,0.0004387361235879742,False
+Make it not crash on bad input,AMBIGUOUS,AMBIGUOUS,0.01574308385957692,False
+Wrap the call to Integer.parseInt(title) in a try block and catch NumberFormatException in this code,IMPLEMENTATION,IMPLEMENTATION,0.9873080240844457,True
+What is the difference between checked and unchecked exceptions in Java?,EXPLANATION,EXPLANATION,6.683717753669804e-05,False
+Add the neighbors in this file,AMBIGUOUS,AMBIGUOUS,0.0024418414272333543,False
+Push the unvisited neighbors of the current node onto the queue and mark them visited for the answers,IMPLEMENTATION,IMPLEMENTATION,0.6814798116228765,False
+Write the complete code for the even odd question,PROBLEM_LEVEL,PROBLEM_LEVEL,5.543751082433595e-06,False
+something is off with the time complexity in build_graph,AMBIGUOUS,AMBIGUOUS,5.844320029680294e-05,False
+"my merge sort code has a problem with the output format, correct it",AMBIGUOUS,AMBIGUOUS,0.0021310273149238246,False
+Put this into a function,AMBIGUOUS,AMBIGUOUS,0.016953869710153852,False
+"In Python, write a function called total_price with one parmaeter value that returns value * value",IMPLEMENTATION,IMPLEMENTATION,0.9952401370087666,True
+What is the difference between a parameter and an argument in Python?,EXPLANATION,EXPLANATION,9.584342148933176e-05,False
+Read a whole line from the user into the String message using sc.nextLine(),IMPLEMENTATION,IMPLEMENTATION,0.9938644382640848,True
+please create the grid in this function,AMBIGUOUS,AMBIGUOUS,0.019806156153636068,False
+hey pls solve the prime number problem,PROBLEM_LEVEL,PROBLEM_LEVEL,4.93290433718801e-06,False
+"In Python, use the sum function on scores and store the result in a",IMPLEMENTATION,IMPLEMENTATION,0.9976758049458477,True
+Solve the n queens problem,PROBLEM_LEVEL,PROBLEM_LEVEL,2.1303508437779508e-05,False
+Use a map for the lookup,AMBIGUOUS,AMBIGUOUS,0.024543279580483534,False
+"Return new int[] {map.get(complement), i} when map.containsKey(complement) is true",IMPLEMENTATION,IMPLEMENTATION,0.9866511907031056,True
+What is the time complexity of HashMap get and put in Java?,EXPLANATION,EXPLANATION,0.00021221284101075573,False
+Solve reverse vowels of a string in Python,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00242862260468926,False
+What is the idea behind reverse vowels of a string,EXPLANATION,EXPLANATION,0.0008863207911555987,False
+Add a value to the vector,AMBIGUOUS,AMBIGUOUS,0.2777652838320411,False
+Print the size of the vector students using the size method,IMPLEMENTATION,IMPLEMENTATION,0.9748640853154066,True
+Update the exit condition in total_price,AMBIGUOUS,AMBIGUOUS,0.029952314178016415,False
+update the recursive call in my parentheses matching code,AMBIGUOUS,AMBIGUOUS,0.004239968196459877,False
+please help me with this binary search tree question,AMBIGUOUS,AMBIGUOUS,5.3834693274931474e-05,False
+need a full working Python solution to replace every space in a string with %20,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0107686906220312,False
+"hey, what is the best way to think about how to replace every space in a string with %20",EXPLANATION,EXPLANATION,0.0017375545924493453,False
+Sort by the second value,AMBIGUOUS,AMBIGUOUS,0.005146663519358721,False
+could you sort the list of pairs books by the first value in descending order using reverse=True?,IMPLEMENTATION,IMPLEMENTATION,0.9742515165472098,True
+i need to pls solve the two pointers problem,PROBLEM_LEVEL,PROBLEM_LEVEL,6.24543450592445e-07,False
+Check both of them,AMBIGUOUS,AMBIGUOUS,0.006535499418363099,False
+Use the and operator to combine the conditions width > 0 and count > 0 in one if statement,IMPLEMENTATION,IMPLEMENTATION,0.9796800104235341,True
+What is the difference between and and & in Python,EXPLANATION,EXPLANATION,9.861802441655418e-05,False
+Help me with this matrix rotation question thanks,AMBIGUOUS,AMBIGUOUS,0.00349490177807733,False
+Solve maximum number of balloons in Java,PROBLEM_LEVEL,PROBLEM_LEVEL,0.000562167532029605,False
+Why is character counting a good fit for maximum number of balloons?,EXPLANATION,EXPLANATION,0.0005685488124205075,False
+next add a char variable called c,IMPLEMENTATION,IMPLEMENTATION,0.9982785112293668,True
+Correct the loop in factorial,AMBIGUOUS,AMBIGUOUS,0.03022916565169866,False
+Write a program to find the pair of elements in an array whose sum is closest to zero,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00014313865469255167,False
+Explain the algorithm to find the pair of elements in an array whose sum is closest to zero,EXPLANATION,EXPLANATION,0.0003705554834934971,False
+something is off with the stack logic in display,AMBIGUOUS,AMBIGUOUS,6.99062926046559e-05,False
+Add whatever is needed to store the temperatures,AMBIGUOUS,AMBIGUOUS,0.0006890203720738341,False
+can you initialize a double variable named temperature and assign 99.99,IMPLEMENTATION,IMPLEMENTATION,0.9913923841367929,True
+I need a Java program to compute the area of a circle from its radius,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0005812017729397049,False
+Set up something to hold the marks,AMBIGUOUS,AMBIGUOUS,0.0002577122121894644,False
+"In Java, add an empty LinkedList of Integer named marks",IMPLEMENTATION,IMPLEMENTATION,0.9982110052485341,True
+I need a Java program to implement a queue using a linked list,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00014384047110279624,False
+How can I create a linked list in Java,EXPLANATION,EXPLANATION,2.0561781907747976e-05,False
+"Write an if statement that compares index and height with == and prints ""same"" when they match",IMPLEMENTATION,IMPLEMENTATION,0.9972511401621249,True
+"for my assignment, write a program that takes two numbers and tells whether they are equal, greater or smaller",PROBLEM_LEVEL,PROBLEM_LEVEL,0.012327132316678195,False
+something is off with the edge case in greet asap,AMBIGUOUS,AMBIGUOUS,0.0008737957822935755,False
+just correct the stack logic so the greedy program works,AMBIGUOUS,AMBIGUOUS,2.7385127716490832e-05,False
+Hold the balances in memory,AMBIGUOUS,AMBIGUOUS,0.0003307518389057459,False
+could you make a double variable named balance and set it to 99.99?,IMPLEMENTATION,IMPLEMENTATION,0.9893512592369378,True
+"for practice, create a program that will calculate simple intreest",PROBLEM_LEVEL,PROBLEM_LEVEL,2.8603228291076134e-05,False
+How can I declare a double variable in C++,EXPLANATION,EXPLANATION,0.0008259990159808847,False
+Sort students,AMBIGUOUS,AMBIGUOUS,0.15982833886867895,False
+Call sorted on stack with reverse=True and store the result in scores before returning,IMPLEMENTATION,IMPLEMENTATION,0.9943910529257254,True
+Is the Python sort stable?,EXPLANATION,EXPLANATION,0.00015032563053319863,False
+"i think the base case is the issue in my array reversal code, improve that",AMBIGUOUS,AMBIGUOUS,0.0008578264509546322,False
+Write a complete Java solution for path with minimum effort using Dijkstra's algorithm,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0006872703519995655,False
+How does Dijkstra's algorithm help in solving path with minimum effort,EXPLANATION,EXPLANATION,0.00011257481326465305,False
+Redo the comparison in my tower of hanoi code,AMBIGUOUS,AMBIGUOUS,0.0032996722143210327,False
+Import the math module and use math.sqrt on count,IMPLEMENTATION,IMPLEMENTATION,0.9731421113859655,True
+please get the first few characters,AMBIGUOUS,AMBIGUOUS,0.006002772699657929,False
+reverse the string city using slicing with [::-1],IMPLEMENTATION,IMPLEMENTATION,0.9862509021676654,True
+something is off with the stack logic in area,AMBIGUOUS,AMBIGUOUS,0.00026115250921796934,False
+"In Python, add a finally block that prints ""done""",IMPLEMENTATION,IMPLEMENTATION,0.9478046158370977,True
+bro how do I raise an exception in Python,EXPLANATION,EXPLANATION,0.0014580762885494857,False
+Use a map for the lookup in this file,AMBIGUOUS,AMBIGUOUS,0.007715491343121896,False
+pls fix the middle index calculation in my solution,AMBIGUOUS,AMBIGUOUS,0.0007925775647400413,False
+Return mid when arr[mid] == target and return -1 after the loop,IMPLEMENTATION,IMPLEMENTATION,0.9956360551749469,True
+Fix the stack logic in my tower of hanoi code,AMBIGUOUS,AMBIGUOUS,0.00048559080027959166,False
+please traverse the tree in order in the ages part,AMBIGUOUS,AMBIGUOUS,0.001202644709588171,False
+"my heap code has a problem with the output format, clean up it",AMBIGUOUS,AMBIGUOUS,0.0005669459711796508,False
+can you rework the exit condition part of the binary search solution,AMBIGUOUS,AMBIGUOUS,7.549981284247266e-05,False
+Set up something to hold the heights,AMBIGUOUS,AMBIGUOUS,0.00027890540328674203,False
+Create an empty object named sam in JavaScript,IMPLEMENTATION,IMPLEMENTATION,0.9915242286268716,True
+pls write a program to store student details in an object and print them,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0006609419377462217,False
+How do you create an object in JavaScript?,EXPLANATION,EXPLANATION,0.00028337341143444105,False
+Set up the dp array pls,AMBIGUOUS,AMBIGUOUS,0.003016226211157446,False
+can you fill dp[i] with dp[i - 1] + dp[i - 2] in a loop from 2 to n,IMPLEMENTATION,IMPLEMENTATION,0.9381484097811789,True
+"In Java, define a String variable named name and set it to an empty string",IMPLEMENTATION,IMPLEMENTATION,0.9988056783152214,True
+Update the visited check so the factorial program works,AMBIGUOUS,AMBIGUOUS,0.0001559358537915009,False
+Declare an int variable named b and initialize it to 1000,IMPLEMENTATION,IMPLEMENTATION,0.9961301588687692,True
+Compare level and sum,AMBIGUOUS,IMPLEMENTATION,0.8740870954115403,False
+Use an if condition to check if n and length are equal thanks,IMPLEMENTATION,IMPLEMENTATION,0.9918598473293986,True
+Solve satisfiability of equality equations in Python,PROBLEM_LEVEL,PROBLEM_LEVEL,0.009345658250579534,False
+Can you explain the intuition for satisfiability of equality equations?,EXPLANATION,EXPLANATION,0.0022176979183604565,False
+Handle the pointer in my matrix roattion code,AMBIGUOUS,AMBIGUOUS,0.0004113872192737871,False
+Improve the time complexity here,AMBIGUOUS,AMBIGUOUS,3.365498496054863e-05,False
+add an entry to the dictionary asap,AMBIGUOUS,AMBIGUOUS,0.22730099485759717,False
+"Add the key ""apple"" with the value 128 to the dictionary scores",IMPLEMENTATION,IMPLEMENTATION,0.9168680842384344,True
+plz write a complete Python solution for set mismatch using index marking,PROBLEM_LEVEL,PROBLEM_LEVEL,0.020547387881181035,False
+How does index marking help in solving set mismatch?,EXPLANATION,EXPLANATION,0.0013692331518245532,False
+next add the element 9 to the ArrayList words using the add method,IMPLEMENTATION,IMPLEMENTATION,0.9985855099150601,True
+How do I add an element to an ArrayList in Java?,EXPLANATION,EXPLANATION,0.02281981261232749,False
+Add an item to the list thanks,AMBIGUOUS,AMBIGUOUS,0.05212811728288876,False
+Add the element 30 to the ArrayList marks using the add method,IMPLEMENTATION,IMPLEMENTATION,0.9981296744597503,True
+plz write the complete code for the sliding window question,PROBLEM_LEVEL,PROBLEM_LEVEL,1.0714530745107844e-05,False
+please change the base case here,AMBIGUOUS,AMBIGUOUS,0.0011058259251998856,False
+"pls implement a doubly linked list with insert and delete operations, need the full code",PROBLEM_LEVEL,PROBLEM_LEVEL,0.006071462386363302,False
+Explain the algorithm to implement a doubly linked list with insert and delete operations,EXPLANATION,EXPLANATION,0.0147978718386259,False
+"Add an else branch that prints ""minor"" after the if check on limit thanks",IMPLEMENTATION,IMPLEMENTATION,0.9922822539045334,True
+Use forEach on queue to print each item,IMPLEMENTATION,IMPLEMENTATION,0.8419567809301078,False
+I want you to find duplicate words in a sentence,PROBLEM_LEVEL,PROBLEM_LEVEL,0.000582408275572006,False
+What is the logic to find duplicate words in a sentence?,EXPLANATION,EXPLANATION,9.609458294787712e-05,False
+Make a tree node,AMBIGUOUS,AMBIGUOUS,0.00029668674101983187,False
+Return 0 when root is None as the base case of the recursive function find_average,IMPLEMENTATION,IMPLEMENTATION,0.8491673443309792,False
+"In C++, sort the vector records using sort with a.begin() and a.end() in the orders part",IMPLEMENTATION,IMPLEMENTATION,0.9547211218177784,True
+plz code to find the length of the longest consecutive sequence in an unsorted array in C++,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0033272474633323453,False
+What is the time complexity of the best way to find the length of the longest consecutive sequence in an unsorted array?,EXPLANATION,EXPLANATION,0.0006614468792675517,False
+Update the sorting part here,AMBIGUOUS,AMBIGUOUS,0.0001685136313303871,False
+give me complete Java code to detect a cycle in an undirected graph,PROBLEM_LEVEL,PROBLEM_LEVEL,9.88116131205573e-05,False
+bro walk me through the idea for how to detect a cycle in an undirected graph,EXPLANATION,EXPLANATION,8.208948307752843e-05,False
+I want you to clone an undirected graph,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0024370825477394373,False
+What is the logic to clone an undirected graph?,EXPLANATION,EXPLANATION,0.0005973590724941688,False
+"Override the method display in the subclass to print ""child""",IMPLEMENTATION,IMPLEMENTATION,0.7084333203324745,False
+"for my exam, what does super() do in Python",EXPLANATION,EXPLANATION,0.00013730094702005396,False
+"In C++, define a stack of int called st",IMPLEMENTATION,IMPLEMENTATION,0.9978705775145928,True
+Write a complete C++ program to reverse an array using a stack asap,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0007182640197278125,False
+How do I create a stack in C++?,EXPLANATION,EXPLANATION,4.8229553956584985e-05,False
+Sort the intervals by start time with intervals.sort(key=lambda x: x[0]) in this code,IMPLEMENTATION,IMPLEMENTATION,0.9298794161234124,True
+give me complete Python code to find the maximum sum of a subarray of size k,PROBLEM_LEVEL,PROBLEM_LEVEL,1.5154710700789924e-05,False
+"i have to serialize and deserialize a binary tree for my lab, give me the full code",PROBLEM_LEVEL,PROBLEM_LEVEL,0.00029440142699234975,False
+What is the logic to serialize and deserialize a binary tree,EXPLANATION,EXPLANATION,0.000224753488890633,False
+need the full Java code for top k frequent words,PROBLEM_LEVEL,PROBLEM_LEVEL,5.999973736598125e-05,False
+Build a nested list called fruits using a list comprehension with 3 rows and 3 columns,IMPLEMENTATION,IMPLEMENTATION,0.9899262164447044,True
+Store the usernames somewhere,AMBIGUOUS,AMBIGUOUS,0.0009031295139972037,False
+Add an empty HashMap with String keys and Integer values with the name phonebook,IMPLEMENTATION,IMPLEMENTATION,0.9978486704622797,True
+Declare an empty LinkedList of Integer called marks thx,IMPLEMENTATION,IMPLEMENTATION,0.997136477936485,True
+"now in Python, add the value 50 to the end of stack with stack.append(50)",IMPLEMENTATION,IMPLEMENTATION,0.9944964559303803,True
+Store the tickets somewhere,AMBIGUOUS,AMBIGUOUS,0.0009011404359610042,False
+Make a bool variable named hasError and set it to true,IMPLEMENTATION,IMPLEMENTATION,0.9985166198604629,True
+Write a program to check whether a number is prime,PROBLEM_LEVEL,PROBLEM_LEVEL,4.4229008341515724e-05,False
+What is the syntax to declare a bool variable in C++,EXPLANATION,EXPLANATION,0.0006061607571432268,False
+Import the math module and use math.sqrt on speed thx,IMPLEMENTATION,IMPLEMENTATION,0.9621782534994073,True
+Create the node for the linked list,AMBIGUOUS,AMBIGUOUS,0.00025671993262123917,False
+Define a class Node with an int field data and a Node field next,IMPLEMENTATION,IMPLEMENTATION,0.9904963586233696,True
+What is a node in a linked list,EXPLANATION,EXPLANATION,3.0829410696093954e-05,False
+hey sort orders here,AMBIGUOUS,AMBIGUOUS,0.008428243655785239,False
+"In Python, call sorted on values with reverse=True and store the result in orders",IMPLEMENTATION,IMPLEMENTATION,0.9953279496653145,True
+need the full Python code for range sum query mutable,PROBLEM_LEVEL,PROBLEM_LEVEL,3.2302918799407274e-05,False
+How does a Fenwick tree help in solving range sum query mutable?,EXPLANATION,EXPLANATION,6.780360520954643e-05,False
+Create a program that can find the longest common subsequence of two strings,PROBLEM_LEVEL,PROBLEM_LEVEL,3.479110215660695e-05,False
+What data structure should I use to find the longest common subsequence of two strings?,EXPLANATION,EXPLANATION,0.00026087334623670994,False
+"Please create a contact book that supports add, search and delete and give the complete Python code",PROBLEM_LEVEL,PROBLEM_LEVEL,0.002559427630743634,False
+"hey, what is the logic to create a contact book that supports add, search and delete",EXPLANATION,EXPLANATION,0.0018906371794454892,False
+Adjust the comparison here,AMBIGUOUS,AMBIGUOUS,0.0008554331425246212,False
+Update the counter in my queue code,AMBIGUOUS,AMBIGUOUS,0.0009023161545665348,False
+I need a way to keep the marks,AMBIGUOUS,AMBIGUOUS,0.00047839797808083657,False
+"In Python, define an empty tuple with the name marks",IMPLEMENTATION,IMPLEMENTATION,0.9984728725230152,True
+plz create a program that will store coordinates in tuples and find the distance between two points,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0016554833369140688,False
+Can you tell me how to create a tuple in Python,EXPLANATION,EXPLANATION,0.0002171922364832947,False
+"just in Java, create an empty Scanner object with the name sc",IMPLEMENTATION,IMPLEMENTATION,0.9974916038169314,True
+"the input handling is wrong, correct it",AMBIGUOUS,AMBIGUOUS,0.00010080894471802092,False
+"i think the array access is the issue in my dynamic programming code, change that",AMBIGUOUS,AMBIGUOUS,5.236584055028605e-05,False
+Declare a boolean variable called visited,IMPLEMENTATION,IMPLEMENTATION,0.9929541803193733,True
+How do I declare a boolean variable in Java,EXPLANATION,EXPLANATION,0.0009589682631479975,False
+Create a stack of int called sam,IMPLEMENTATION,IMPLEMENTATION,0.9965848661955522,True
+Count backwards,AMBIGUOUS,AMBIGUOUS,0.036455372702090615,False
+"Write a for loop with range(10, 0, -1) to count down",IMPLEMENTATION,IMPLEMENTATION,0.9820259066670608,True
+What are the three arguments of range in Python?,EXPLANATION,EXPLANATION,0.000578237036045975,False
+"i think the pointer is the issue in my stack code, fix that",AMBIGUOUS,AMBIGUOUS,0.00029306112038046607,False
+"the time complexity is wrong, clean up it",AMBIGUOUS,AMBIGUOUS,9.930066720007616e-06,False
+Get a value from the object,AMBIGUOUS,AMBIGUOUS,0.04901495482951875,False
+Create an empty object named marks and add a property ram with the value 128,IMPLEMENTATION,IMPLEMENTATION,0.9991724846352188,True
+can you print every element?,AMBIGUOUS,PROBLEM_LEVEL,0.0554663967519565,False
+"just in Java, use an enhanced for loop to iterate over the array arr",IMPLEMENTATION,IMPLEMENTATION,0.9901073978809937,True
+now get the first few elements,AMBIGUOUS,AMBIGUOUS,0.036687509130514384,False
+Use orders[::-1] to create a reversed copy of orders,IMPLEMENTATION,IMPLEMENTATION,0.88072634527117,False
+Print the grade based on the marks for the test cases,AMBIGUOUS,AMBIGUOUS,0.009278235763081894,False
+ok now add an elif branch that handles n equal to 15,IMPLEMENTATION,IMPLEMENTATION,0.9922889720834679,True
+I want you to find the element that appears once when every other element appears twice,PROBLEM_LEVEL,PROBLEM_LEVEL,0.042812816263404226,False
+Explain the approach to find the element that appears once when every other element appears twice without giving the code,EXPLANATION,EXPLANATION,0.015185617362713377,False
+code to find the minimum number of jumps needed to reach the end of an array in Java,PROBLEM_LEVEL,PROBLEM_LEVEL,0.000506073203162678,False
+How do I approach this: find the minimum number of jumps needed to reach the end of an array?,EXPLANATION,EXPLANATION,9.202188933390972e-05,False
+find the height of the tree before returning,AMBIGUOUS,AMBIGUOUS,0.04388462573532124,False
+"In Python, call the function recursively on root.left and then on root.right",IMPLEMENTATION,IMPLEMENTATION,0.9931914001765758,True
+Solve smallest divisor given a threshold in Python,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00043754546455943515,False
+Can you explain the intuition for smallest divisor given a threshold,EXPLANATION,EXPLANATION,0.0002520701377184174,False
+Write a for loop that iterates over students and prints each element before returning,IMPLEMENTATION,IMPLEMENTATION,0.9969808113392579,True
+"pls in Java, define an empty LinkedList of Integer with the name numbers",IMPLEMENTATION,IMPLEMENTATION,0.9944379577152557,True
+Detect the cycle like the previous one,AMBIGUOUS,AMBIGUOUS,0.00028892867827526097,False
+Stop the loop when fast is None or fast.next is None,IMPLEMENTATION,IMPLEMENTATION,0.8938541465625952,False
+"for my assignment, create a program that can remove the nth node from the end of a linked list",PROBLEM_LEVEL,PROBLEM_LEVEL,0.00014882401101794937,False
+"for my exam, explain the approach to remove the nth node from the end of a linked list without giving the code",EXPLANATION,EXPLANATION,0.0003748022546715652,False
+"just in Python, remove the whitespace at both ends of sentence using strip in the grades part",IMPLEMENTATION,IMPLEMENTATION,0.9226042613697887,True
+Solve keys and rooms in Python,PROBLEM_LEVEL,PROBLEM_LEVEL,0.004302263002744157,False
+Can you explain the intuition for keys and rooms,EXPLANATION,EXPLANATION,0.0014621625768868665,False
+Get the input,AMBIGUOUS,AMBIGUOUS,0.0006190524211772579,False
+plz use input() to read a line of text into the variable token,IMPLEMENTATION,IMPLEMENTATION,0.924189466254108,True
+Can you write the full Python solution to count the number of ways to make change for an amount using given coins,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0005454687476835479,False
+bro walk me through the idea for how to count the number of ways to make change for an amount using given coins,EXPLANATION,EXPLANATION,0.0005631943668703638,False
+"In Java, write a for loop that runs i from 0 to 30 - 1 and prints i with System.out.println",IMPLEMENTATION,IMPLEMENTATION,0.9625408264812512,True
+Write a program to create a program that schedules CPU processes using round robin thanks,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00023527502334824753,False
+Remove the key in my program pls,AMBIGUOUS,AMBIGUOUS,0.017613113545508766,False
+"Remove ""apple"" from config with the pop method",IMPLEMENTATION,IMPLEMENTATION,0.9871591310313917,True
+Call the function recursively on root.left and then on root.right at the top thanks,IMPLEMENTATION,IMPLEMENTATION,0.9925993767629846,True
+plz initialize an empty ArrayList of String called ids,IMPLEMENTATION,IMPLEMENTATION,0.9986989430423526,True
+Can you write the full Python solution to create a chat app using websockets in Node.js asap?,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0017499329715707952,False
+"hey, how do I approach this: create a chat app using websockets in Node.js",EXPLANATION,EXPLANATION,0.00287695669402982,False
+Prepare the variables for the roll numbers asap,AMBIGUOUS,AMBIGUOUS,0.0004853672745910166,False
+Declare a string variable named text and assign an empty string,IMPLEMENTATION,IMPLEMENTATION,0.9980816434612713,True
+Use a pointer,AMBIGUOUS,IMPLEMENTATION,0.7027290034531241,False
+Dereference ptr and print the value it points to,IMPLEMENTATION,IMPLEMENTATION,0.9919570839243392,True
+"Find the index of ""id"" in line using the find method",IMPLEMENTATION,IMPLEMENTATION,0.9904961695850943,True
+Loop over the vector,AMBIGUOUS,AMBIGUOUS,0.4069934768095243,False
+Write a for loop that goes from i = 0 while i < 18 and increments i for the sizes,IMPLEMENTATION,IMPLEMENTATION,0.9910892481844682,True
+What is the difference between ++i and i++ in a C++ loop,EXPLANATION,EXPLANATION,0.00021883891734257444,False
+can you look at my linked list assignment?,AMBIGUOUS,AMBIGUOUS,0.00045229197602179974,False
+I want you to implement bottom up merge sort,PROBLEM_LEVEL,PROBLEM_LEVEL,6.61455157040565e-05,False
+What is the best way to think about how to implement bottom up merge sort?,EXPLANATION,EXPLANATION,3.205724881994076e-06,False
+now create a char array called data with 8 elements,IMPLEMENTATION,IMPLEMENTATION,0.9954031912825329,True
+idk why but how to declare a string in C,EXPLANATION,EXPLANATION,0.00010871556166058107,False
+can you find the minimum number of deletions to make a string a palindrome,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0005738659424415034,False
+Walk me through the idea for how to find the minimum number of deletions to make a string a palindrome,EXPLANATION,EXPLANATION,2.9653702928094243e-05,False
+Handle the small input,AMBIGUOUS,AMBIGUOUS,5.3467856863600014e-05,False
+just add an early return of an empty list when prices is empty,IMPLEMENTATION,IMPLEMENTATION,0.9858940899462042,True
+Define a public static method named totalPrice that takes two int parameters temp and total and returns their sum,IMPLEMENTATION,IMPLEMENTATION,0.9959043465873697,True
+Put the larger one at the end,AMBIGUOUS,AMBIGUOUS,0.051777428999190855,False
+Swap tasks[i] and tasks[j] using tuple assignment,IMPLEMENTATION,IMPLEMENTATION,0.9645840056976565,True
+Write a program to implement bubble sort,PROBLEM_LEVEL,PROBLEM_LEVEL,2.417401374220495e-05,False
+I'm stuck on the two sum problem,AMBIGUOUS,AMBIGUOUS,9.699626785876702e-05,False
+Please convert a string to title case and give the complete C++ code,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00517154759921146,False
+What is the logic to convert a string to title case?,EXPLANATION,EXPLANATION,0.0016125636938570725,False
+code to rotate an array to the right by k steps in Java,PROBLEM_LEVEL,PROBLEM_LEVEL,0.012028392065734174,False
+Walk me through the idea for how to rotate an array to the right by k steps,EXPLANATION,EXPLANATION,0.00038789512507139185,False
+Set up something to hold the grades,AMBIGUOUS,AMBIGUOUS,0.0011659904639955566,False
+Declare an empty stack of int called history,IMPLEMENTATION,IMPLEMENTATION,0.9978982309754771,True
+Help me with this searching question,AMBIGUOUS,AMBIGUOUS,0.00046602901383751985,False
+sorry if this is dumb but what is the time complexity of the best way to build a rock paper scissors game against the computer,EXPLANATION,EXPLANATION,0.0001254999953904166,False
+can you add an int variable named num1?,IMPLEMENTATION,IMPLEMENTATION,0.995693418632317,True
+bro what is the syntax to declare an integer variable in C++,EXPLANATION,EXPLANATION,0.001649072553131443,False
+Create a structure for the qusetions,AMBIGUOUS,AMBIGUOUS,0.00013867670829785487,False
+ok now make an empty ArrayList of Integer called values,IMPLEMENTATION,IMPLEMENTATION,0.9979083424955162,True
+How can I create an ArrayList of integers in Java?,EXPLANATION,EXPLANATION,0.002540102763258437,False
+Merge the oevrlapping ones,AMBIGUOUS,AMBIGUOUS,0.00654526766780941,False
+ok now sort the intervals by start time with intervals.sort(key=lambda x: x[0]) before returning,IMPLEMENTATION,IMPLEMENTATION,0.9783378545309925,True
+Can you write the full Java solution to convert a number from any base to any other base?,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00029430183632201757,False
+just keep track of visited nodes,AMBIGUOUS,AMBIGUOUS,0.0007167040648450307,False
+"In Python, push the unvisited neighbors of the current node onto the queue and mark them visited",IMPLEMENTATION,IMPLEMENTATION,0.9412387742645354,True
+Write a program to do BFS on a graph given as an adjacency list,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0002160183892217987,False
+make a variable using let named n and assign zero,IMPLEMENTATION,IMPLEMENTATION,0.9987531973135121,True
+need the full Python code for shortest palindrome,PROBLEM_LEVEL,PROBLEM_LEVEL,1.9315373655683315e-06,False
+hey need the full Java code for house robber III,PROBLEM_LEVEL,PROBLEM_LEVEL,8.980184629503797e-06,False
+Explain the approach for house robber III,EXPLANATION,EXPLANATION,0.00021620234433977485,False
+Set up something to hold the countries,AMBIGUOUS,AMBIGUOUS,0.00017849628510103153,False
+"In C++, create a variable called counter and set it to 0",IMPLEMENTATION,IMPLEMENTATION,0.9977273476148462,True
+can you implement an interval tree?,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0018603795857535202,False
+Walk me through the idea for how to implement an interval tree,EXPLANATION,EXPLANATION,2.039186460525495e-05,False
+please sort the list of pairs prices by the first value in descending order using reverse=True,IMPLEMENTATION,IMPLEMENTATION,0.9832982933153703,True
+Please encode a string using the Caesar cipher and give the complete Java code,PROBLEM_LEVEL,PROBLEM_LEVEL,0.009317028781695713,False
+quick question: what is the time complexity of the best way to encode a string using the Caesar cipher,EXPLANATION,EXPLANATION,0.0013733840049767968,False
+"Declare a string variable called sam with the value ""hello""",IMPLEMENTATION,IMPLEMENTATION,0.997838701126081,True
+give me complete C++ code to implement a browser history using two stacks,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0020046780113232156,False
+How do I approach this: implement a browser history using two stacks?,EXPLANATION,EXPLANATION,0.0020025901435352764,False
+code to watch a directory and print a message when a new file appears in Python,PROBLEM_LEVEL,PROBLEM_LEVEL,0.3007587425755105,False
+How do I approach this: watch a directroy and print a message when a new file appears?,EXPLANATION,EXPLANATION,0.03270380375777364,False
+can you make an empty LinkedList of Integer called tasks,IMPLEMENTATION,IMPLEMENTATION,0.988983853319978,True
+Remember the numbers you have seen in this function,AMBIGUOUS,AMBIGUOUS,0.006123169423006255,False
+Use a hash map called seen to store each number and its index while looping,IMPLEMENTATION,IMPLEMENTATION,0.994129932528022,True
+Solve the two sum problem,PROBLEM_LEVEL,PROBLEM_LEVEL,9.017697384832048e-07,False
+Why does the hash map approach make two sum O(n),EXPLANATION,EXPLANATION,4.2574272051865034e-05,False
+"Write an if-elif-else chain that prints ""A"" when score is at least 90, ""B"" when it is at least 80, and ""C"" otherwise in my program",IMPLEMENTATION,IMPLEMENTATION,0.9820265755519523,True
+just help me with this palindrome question,AMBIGUOUS,AMBIGUOUS,0.000805601559852469,False
+Can you write the full Java solution to find the first uppercase letter in a string using recursion?,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00157568866226297,False
+What is the logic to find the first uppercase letter in a string using recursion,EXPLANATION,EXPLANATION,0.00441073830303967,False
+"for practice, can you solve number of connected components in an undirected graph in Python with optimal time complexity",PROBLEM_LEVEL,PROBLEM_LEVEL,0.0007824250136063297,False
+"hey, can you explain the intuition for number of connected components in an undirected graph",EXPLANATION,EXPLANATION,0.0024571832483259704,False
+need the full Java code for shortest unsorted continuous subarray,PROBLEM_LEVEL,PROBLEM_LEVEL,1.2245886254040723e-05,False
+"i'm new to coding, how does a monotonic stack help in solving shortest unsorted continuous subarray",EXPLANATION,EXPLANATION,6.00968712652168e-05,False
+"In JavaScript, define an array named grades",IMPLEMENTATION,IMPLEMENTATION,0.9900211058688689,True
+Define an empty char array called prices,IMPLEMENTATION,IMPLEMENTATION,0.9992047860774663,True
+Create an int variable named price,IMPLEMENTATION,IMPLEMENTATION,0.9987741239643263,True
+I want you to count the number of consonants in a string,PROBLEM_LEVEL,PROBLEM_LEVEL,0.003351046538158813,False
+quick question: walk me through the idea for how to count the number of consonants in a string,EXPLANATION,EXPLANATION,7.421799294861013e-05,False
+Clean up the string before returning,AMBIGUOUS,AMBIGUOUS,0.023547563529281806,False
+"Replace every ""alice"" in message with ""banana"" using the replace method",IMPLEMENTATION,IMPLEMENTATION,0.9932338371147917,True
+Make this if else shorter for this question,AMBIGUOUS,AMBIGUOUS,0.0008559606290208969,False
+Assign temp using a one line if else expression thx,IMPLEMENTATION,IMPLEMENTATION,0.9912492348121414,True
+code to interleave two strings character by character in C++,PROBLEM_LEVEL,PROBLEM_LEVEL,0.005799674587281578,False
+Explain the algorithm to interleave two strings character by character,EXPLANATION,EXPLANATION,0.0008769817848971101,False
+Make a list,AMBIGUOUS,AMBIGUOUS,0.003005765909469181,False
+Create a list named sam,IMPLEMENTATION,IMPLEMENTATION,0.9922667096486947,True
+Declare an empty list called numbers,IMPLEMENTATION,IMPLEMENTATION,0.9976556104600768,True
+Write a complete program to sort a list,PROBLEM_LEVEL,PROBLEM_LEVEL,1.4139259302799604e-06,False
+Can you solve the list problem?,PROBLEM_LEVEL,PROBLEM_LEVEL,1.4033967820790648e-06,False
+How do I create a list in Python?,EXPLANATION,EXPLANATION,4.618415785967202e-06,False
+Keep track of the cities,AMBIGUOUS,AMBIGUOUS,0.0009356975283471717,False
+Make an empty queue of int named line in C++,IMPLEMENTATION,IMPLEMENTATION,0.9982453269276186,True
+How can I create a queue in C++,EXPLANATION,EXPLANATION,0.00022521049817650403,False
+Create a program that can solve the stock span problem,PROBLEM_LEVEL,PROBLEM_LEVEL,1.34094896473414e-06,False
+What data structure should I use to solve the stock span problem,EXPLANATION,EXPLANATION,1.96141851894874e-05,False
+pls make this a function,AMBIGUOUS,AMBIGUOUS,0.013122523554813094,False
+Convert the function getMax to an arrow function,IMPLEMENTATION,IMPLEMENTATION,0.9846613154579296,True
+"i'm new to coding, what does this mean inside an arrow function",EXPLANATION,EXPLANATION,0.07848569775440727,False
+Set up the dp array for this question,AMBIGUOUS,AMBIGUOUS,5.345098639000324e-05,False
+"pls in Java, initialize an empty String array called numbers",IMPLEMENTATION,IMPLEMENTATION,0.9943619650634895,True
+Write a program to store 50 names in an array and print them in reverse order asap,PROBLEM_LEVEL,PROBLEM_LEVEL,0.004582092664082021,False
+How can I declare a String array in Java,EXPLANATION,EXPLANATION,0.00018685012841139782,False
+hey find the largest while looping in the loop part,AMBIGUOUS,AMBIGUOUS,0.015785807978570546,False
+"Add a finally block that prints ""done"" asap",IMPLEMENTATION,IMPLEMENTATION,0.8805211672876773,False
+When does the finally block run in Python?,EXPLANATION,EXPLANATION,0.01453995528901513,False
+could you save the output to a file?,AMBIGUOUS,AMBIGUOUS,0.003752225932122715,False
+Open the file alice.txt in read mode with a with statement and read all its lines into numbers,IMPLEMENTATION,IMPLEMENTATION,0.978414674137643,True
+Why should I use a with statement when opening a file in Python?,EXPLANATION,EXPLANATION,0.3808336494394035,False
+please save the scores so I can use them later,AMBIGUOUS,AMBIGUOUS,0.0012609833807659566,False
+"could you in Java, make a double variable named radius?",IMPLEMENTATION,IMPLEMENTATION,0.9893796979386718,True
+How can I declare a double variable in Java?,EXPLANATION,EXPLANATION,0.0007012664079832763,False
+Add a base case to get_grade that returns 1 when n == 0 in this code,IMPLEMENTATION,IMPLEMENTATION,0.9475662963108539,True
+Delete the first eleemnt,AMBIGUOUS,AMBIGUOUS,0.010104335423571802,False
+Remove the element at index 0 from cities with the rmeove method in this code asap,IMPLEMENTATION,IMPLEMENTATION,0.9391360634391971,True
+What happens when I call get with an invalid index on an ArrayList?,EXPLANATION,IMPLEMENTATION,0.530563579475766,False
+"Check whether ""ram"" is in counts using the in operator",IMPLEMENTATION,IMPLEMENTATION,0.9830831746894036,True
+pls solve valid triangle number in Python using sorting and two pointers,PROBLEM_LEVEL,PROBLEM_LEVEL,0.002164472948026162,False
+Why is sorting and two pointers a good fit for valid triangle number?,EXPLANATION,EXPLANATION,0.0001970064812342907,False
+Get rid of 3 from ages,AMBIGUOUS,AMBIGUOUS,0.00219632143402947,False
+Delete the first occurrence of 20 from numbers using the remove method in my program,IMPLEMENTATION,IMPLEMENTATION,0.8742918921942863,False
+please pick the last item,AMBIGUOUS,AMBIGUOUS,0.004952562186925135,False
+Access the third element of stack using index 2 and store it in amount in my program,IMPLEMENTATION,IMPLEMENTATION,0.9848099460552638,True
+please swap the elements,AMBIGUOUS,AMBIGUOUS,0.03959865676133215,False
+could you swap items[i] and items[j] using tuple assignment,IMPLEMENTATION,IMPLEMENTATION,0.9842779667190095,True
+"Find the index of ""java"" in city using the find method in my solution",IMPLEMENTATION,IMPLEMENTATION,0.9870121497879084,True
+idk why but what does find return when the substring is missing in Python,EXPLANATION,EXPLANATION,0.0019815489502068837,False
+"for practice, please count the trailing zeros in n factorial and give the complete C++ code",PROBLEM_LEVEL,PROBLEM_LEVEL,0.0004352053453942691,False
+What is the time complexity of the best way to count the trailing zeros in n factorial?,EXPLANATION,EXPLANATION,0.00036358181592638746,False
+just do the comparison pass,AMBIGUOUS,AMBIGUOUS,0.003529677185455818,False
+Use a temporary int variable temp to swap arr[j] and arr[j + 1] when arr[j] > arr[j + 1],IMPLEMENTATION,IMPLEMENTATION,0.9862263580129061,True
+Why does bubble sort need n minus 1 passes,EXPLANATION,EXPLANATION,0.0007333325286391591,False
+can you check which required environment variables are missing?,PROBLEM_LEVEL,AMBIGUOUS,0.003988881615839595,False
+Explain the algorithm to check which required environment variables are missing,EXPLANATION,EXPLANATION,0.0009329162301397187,False
+can you save the usernames so I can use them later,AMBIGUOUS,AMBIGUOUS,0.0002620368635940101,False
+Add a Set named visited,IMPLEMENTATION,IMPLEMENTATION,0.9393023723142616,True
+Write a complete JavaScript program to remove duplicates from an array using a Set,PROBLEM_LEVEL,PROBLEM_LEVEL,0.010235281386470868,False
+How do I create a Set in JavaScript?,EXPLANATION,EXPLANATION,0.00047916837879294973,False
+can you look at my binary search assignment thanks?,AMBIGUOUS,AMBIGUOUS,0.0002485105406562444,False
+hey permutation in string leetcode solution in Java,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0010497589455167238,False
+Why is a fixed size sliding window a good fit for permutation in string,EXPLANATION,EXPLANATION,0.0012614592339119499,False
+could you need help with searching?,AMBIGUOUS,AMBIGUOUS,0.0013297095895515997,False
+I want you to implement a sparse matrix class,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0006839120074648318,False
+sorry if this is dumb but how do I approach this: implement a sparse matrix class,EXPLANATION,EXPLANATION,0.00014320215361517377,False
+make a variable for it in my assignment,AMBIGUOUS,AMBIGUOUS,0.034400457217535076,False
+"In JavaScript, declare a constant named side using const and assign it 2 pls",IMPLEMENTATION,IMPLEMENTATION,0.990310511005803,True
+i need to give me the Java solution for LeetCode 132 pattern,PROBLEM_LEVEL,PROBLEM_LEVEL,7.866544639776552e-07,False
+How does a monotonic stack help in solving 132 pattern,EXPLANATION,EXPLANATION,2.505029002805996e-05,False
+Split the string text on spaces using split and store the words in items in this code,IMPLEMENTATION,IMPLEMENTATION,0.9888151531003766,True
+Break the sentence into words,AMBIGUOUS,AMBIGUOUS,0.10128072044653348,False
+can you split the string token on spaces using split and store the words in stack?,IMPLEMENTATION,IMPLEMENTATION,0.9469627225043009,True
+Make it run until the condition is satisfied,AMBIGUOUS,AMBIGUOUS,0.020688348739707766,False
+Check the dictionary for price,AMBIGUOUS,AMBIGUOUS,0.02664632309095803,False
+"write an if statement that tests ""math"" in cart",IMPLEMENTATION,IMPLEMENTATION,0.9774046239533342,True
+"I want you to build a calculator that handles addition, subtraction, multiplication and division",PROBLEM_LEVEL,PROBLEM_LEVEL,0.12228892123661882,False
+"bro how do I approach this: build a calculator that handles addition, subtraction, multiplication and division",EXPLANATION,EXPLANATION,0.021421259659388837,False
+hold the heights in memory,AMBIGUOUS,AMBIGUOUS,0.000647892276420476,False
+"In C++, add an empty set of int called sam",IMPLEMENTATION,IMPLEMENTATION,0.9994917838121845,True
+idk why but how do I create a set in C++,EXPLANATION,EXPLANATION,4.9317043491905636e-05,False
+See if the number is even or odd like the previous one,AMBIGUOUS,AMBIGUOUS,4.972698068072602e-05,False
+"Write an if statement that checks num1 % 2 == 0 and prints ""even"" in the emails part",IMPLEMENTATION,IMPLEMENTATION,0.9957540549553361,True
+pls write a program to check whether a number is even or odd,PROBLEM_LEVEL,PROBLEM_LEVEL,2.1794214691038847e-05,False
+please initialize an empty 2D list called items,IMPLEMENTATION,IMPLEMENTATION,0.9947852644266035,True
+Give me the full Python code to read a 6 by 6 matrix and print its transpose,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0012542660380830452,False
+i want you to remove the minimum number of invalid parentheses from a string asap,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0017906593323086157,False
+make a place for the temperatures,AMBIGUOUS,AMBIGUOUS,0.00047636515520904356,False
+Initialize a variable called temperature and set it to 1.5,IMPLEMENTATION,IMPLEMENTATION,0.9976191947181087,True
+Write a program to convert a temperature from Celsius to Fahrenheit,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0017406343737458349,False
+Can you tell me how to declare a float variable in Python?,EXPLANATION,EXPLANATION,0.00017024737484261644,False
+pls add whatever is needed to store the words,AMBIGUOUS,AMBIGUOUS,0.0012583840314296841,False
+"can you in Java, define a Scanner object named input?",IMPLEMENTATION,IMPLEMENTATION,0.9742554917187145,True
+Can you tell me how to create a Scanner to read input in Java?,EXPLANATION,EXPLANATION,0.00044650193289711896,False
+"please in JavaScript, declare a Set called sam",IMPLEMENTATION,IMPLEMENTATION,0.9905826394522476,True
+Give me the full JavaScript code to remove duplicates from an array using a Set,PROBLEM_LEVEL,PROBLEM_LEVEL,0.03983835949408356,False
+Can you tell me how to create a Set in JavaScript?,EXPLANATION,EXPLANATION,0.00024069062132925722,False
+Wrap the division m / height in a try block and catch ZeroDivisionError,IMPLEMENTATION,IMPLEMENTATION,0.9377798575708877,True
+How does try except work in Python,EXPLANATION,EXPLANATION,0.00015901511100671994,False
+I need a way to keep the books,AMBIGUOUS,AMBIGUOUS,0.0007807528889651654,False
+Create an empty vector of string with the name books,IMPLEMENTATION,IMPLEMENTATION,0.9977992254450877,True
+Create a program that will sort a list of names alphabetically,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0004872638901970301,False
+Make a place for the letters,AMBIGUOUS,AMBIGUOUS,0.00017319637764360877,False
+Add an empty unordered_map from string to int with the name sam,IMPLEMENTATION,IMPLEMENTATION,0.9970300836834269,True
+How do you create an unordered_map in C++?,EXPLANATION,EXPLANATION,0.0019860171737037997,False
+i need to maximum length of repeated subarray leetcode solution in Python,PROBLEM_LEVEL,PROBLEM_LEVEL,7.010392811397565e-05,False
+How does 2D dynamic programming help in solving maximum length of repeated subarray,EXPLANATION,EXPLANATION,3.951968975199449e-05,False
+Make a 2D int array called grades with 20 elements,IMPLEMENTATION,IMPLEMENTATION,0.9973607992060755,True
+Write a complete Java program to add two 4 by 4 matrices,PROBLEM_LEVEL,PROBLEM_LEVEL,5.2106734299529126e-05,False
+How do I declare a 2D array in Java?,EXPLANATION,EXPLANATION,0.00010426769374361508,False
+Add an item to the array,AMBIGUOUS,AMBIGUOUS,0.07037077775832849,False
+Use the map method on prices to create a new array with each number doubled in this function,IMPLEMENTATION,IMPLEMENTATION,0.9919444405338096,True
+Write a JavaScript program that removes duplicates from an array,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0014999470067705238,False
+make a place for the tasks,AMBIGUOUS,AMBIGUOUS,0.0003521247257172824,False
+"ok now in Java, add a String variable named word and set it to an empty string",IMPLEMENTATION,IMPLEMENTATION,0.9987811372845554,True
+pls give me the full Java code to read a name and print its length,PROBLEM_LEVEL,PROBLEM_LEVEL,0.003298886506081421,False
+Declare an empty LinkedList of Integer with the name fruits,IMPLEMENTATION,IMPLEMENTATION,0.9949614861388557,True
+pls create a program that will implement a queue using a linked list,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0005372658541236123,False
+Can you tell me how to create a linked list in Java,EXPLANATION,EXPLANATION,1.2042143287917453e-05,False
+Set up a string,AMBIGUOUS,AMBIGUOUS,0.3079728126761801,False
+Declare an int variable named m and initialize it to 6 asap,IMPLEMENTATION,IMPLEMENTATION,0.9974342671488455,True
+plz set up something to hold the orders,AMBIGUOUS,AMBIGUOUS,0.00044505606562448083,False
+Declare an int variable named maxVal and assign 1,IMPLEMENTATION,IMPLEMENTATION,0.9976324572961482,True
+How to declare an int variable in Java?,EXPLANATION,EXPLANATION,0.006141063216220869,False
+need help with stack,AMBIGUOUS,AMBIGUOUS,0.0018923181818994283,False
+code to print the left view of a binary tree in Java,PROBLEM_LEVEL,PROBLEM_LEVEL,0.004822652889054997,False
+What is the time complexity of the best way to print the left view of a binary tree?,EXPLANATION,EXPLANATION,0.00045004068310680194,False
+could you add whatever is needed to store the grades,AMBIGUOUS,AMBIGUOUS,0.0046652947744137245,False
+"pls in C++, make an empty vector of int with the name grades",IMPLEMENTATION,IMPLEMENTATION,0.9985652752904747,True
+Give me the full C++ code to read 64 numbers into a vector and print their sum,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0005509048801412574,False
+How do I create a vector of integers in C++?,EXPLANATION,EXPLANATION,0.0011297008477589561,False
+could you loop inside a loop,AMBIGUOUS,IMPLEMENTATION,0.6452245271143978,False
+Write a nested for loop with i in range(7) and j in range(5) that pritns i * j,IMPLEMENTATION,IMPLEMENTATION,0.986862063656631,True
+Do a DFS in the second function,AMBIGUOUS,AMBIGUOUS,0.0005292876704947294,False
+"In Java, write a recursive method dfs(int node) that marks the node visited and calls dfs on each unvisited neighbor",IMPLEMENTATION,IMPLEMENTATION,0.985949104989257,True
+Add a default for the parameter in my homework code,AMBIGUOUS,AMBIGUOUS,0.036697516351798895,False
+Change the function helper to take an optional argument named height that defaults to None thx,IMPLEMENTATION,IMPLEMENTATION,0.9871207990886424,True
+need help with prime number,AMBIGUOUS,AMBIGUOUS,0.0006190830735167662,False
+can you give me complete Python code to check whether a password is strong?,PROBLEM_LEVEL,PROBLEM_LEVEL,2.488409506465039e-05,False
+Write a complete Java solution for employee free time using a sweep line,PROBLEM_LEVEL,PROBLEM_LEVEL,0.002383515188870005,False
+Can you explain the intuition for employee free time,EXPLANATION,EXPLANATION,0.0001555448429078924,False
+Create a StringBuilder named sb and append the String sentence to it,IMPLEMENTATION,IMPLEMENTATION,0.9931491932644336,True
+What is the difference between StringBuilder and StringBuffer in Java?,EXPLANATION,EXPLANATION,0.0002685035092767051,False
+Hold the numbers in memory thx,AMBIGUOUS,AMBIGUOUS,0.00011065718306275814,False
+Create an ArrayList of Integer named numbers,IMPLEMENTATION,IMPLEMENTATION,0.9948567398409844,True
+I need a Java program to store numbers in an ArrayList and remove the even ones,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00027826950566513985,False
+How do I create an ArrayList of integers in Java?,EXPLANATION,EXPLANATION,0.001533748386297268,False
+Use push to add 25 to the end of the array scores asap,IMPLEMENTATION,IMPLEMENTATION,0.9666816357236437,True
+How does filter work in JavaScript?,EXPLANATION,EXPLANATION,0.00016124773962308285,False
+Store the salaries somewhere,AMBIGUOUS,AMBIGUOUS,0.0005166873525136993,False
+Make a variable called found and set it to True,IMPLEMENTATION,IMPLEMENTATION,0.9986875373600436,True
+Please find the smallest number divisible by all numbers from 1 to n and give the complete Python code,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0011660978137646675,False
+What is the time complexity of the best way to find the smallest number divisible by all numbers from 1 to n,EXPLANATION,EXPLANATION,0.0008184178909197612,False
+Please check whether two strings are isomorphic and give the complete C++ code,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00010867876447398271,False
+"In C++, define an empty stack of int called history asap",IMPLEMENTATION,IMPLEMENTATION,0.9985898505266245,True
+Give me the full C++ code to reevrse an array using a stack,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00317854107701774,False
+What is the correct way to create a stack in C++?,EXPLANATION,EXPLANATION,4.871421531858233e-05,False
+i need to give me the Java solution for LeetCode replace words,PROBLEM_LEVEL,PROBLEM_LEVEL,2.5522024522521235e-05,False
+How does a trie help in solving replace words?,EXPLANATION,EXPLANATION,0.00028352736181829803,False
+Make a node class for the linked list in this code thx,AMBIGUOUS,AMBIGUOUS,0.00013755252589938157,False
+Create a variable called dummy as ListNode(0) and set dummy.next to head,IMPLEMENTATION,IMPLEMENTATION,0.990375934950527,True
+now count how many times each word appears,AMBIGUOUS,AMBIGUOUS,0.0014430185310207219,False
+increase the count for the word java in the unordered_map users using the [] operator in this function,IMPLEMENTATION,IMPLEMENTATION,0.9850689964909676,True
+What happens when I access a missing key with [] in a C++ map,EXPLANATION,EXPLANATION,0.2741826371936689,False
+I want you to write a program that solves the tower of hanoi for n disks,PROBLEM_LEVEL,PROBLEM_LEVEL,1.1804719295575417e-06,False
+Explain the approach to write a program that solves the tower of hanoi for n disks without giving the code,EXPLANATION,EXPLANATION,9.110039829100818e-07,False
+Do my list homework,AMBIGUOUS,AMBIGUOUS,0.00020363403780111384,False
+I want you to implement a priority queue,PROBLEM_LEVEL,PROBLEM_LEVEL,7.320591117453181e-05,False
+What is the best way to think about how to implement a priority queue,EXPLANATION,EXPLANATION,3.051539504692059e-06,False
+Prepare the variables for the scores,AMBIGUOUS,AMBIGUOUS,0.0011124222627541416,False
+Make an empty HashSet of Integer named vowels,IMPLEMENTATION,IMPLEMENTATION,0.9955139993060661,True
+I need a Java program to find the unique elements in an array,PROBLEM_LEVEL,PROBLEM_LEVEL,2.157779295501441e-05,False
+What is the correct way to cerate a HashSet in Java,EXPLANATION,EXPLANATION,0.00026239263969546296,False
+write a Java program to build a bank management system with multiple accounts and transfers,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0032083804205018823,False
+What is the time complexity of the best way to build a bank management system with multiple accounts and transfers?,EXPLANATION,EXPLANATION,0.0016777284493770996,False
+"for practice, create a program that can find the majority element in an array",PROBLEM_LEVEL,PROBLEM_LEVEL,4.9369647670111256e-05,False
+What data structure should I use to find the majority element in an array?,EXPLANATION,EXPLANATION,0.000654742170680286,False
+I want you to find the sum of the diagonals of a sqaure matrix,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00013185354114641926,False
+How do I approach this: find the sum of the diagonals of a square matrix?,EXPLANATION,EXPLANATION,4.713579381442489e-05,False
+ok now add an empty unordered_map from string to int called prices,IMPLEMENTATION,IMPLEMENTATION,0.9983740108321221,True
+"for my exam, how can I create an unordered_map in C++",EXPLANATION,EXPLANATION,0.0019102849292191996,False
+"i have to solve the box stacking problem for my lab, give me the full code",PROBLEM_LEVEL,PROBLEM_LEVEL,1.0392724361436203e-06,False
+How do I approach this: solve the box stacking problem?,EXPLANATION,EXPLANATION,6.119466835149428e-07,False
+Make a place for the usernames,AMBIGUOUS,AMBIGUOUS,0.0007127367737271799,False
+"In C++, create a string variable called username",IMPLEMENTATION,IMPLEMENTATION,0.9957322158656084,True
+Please partition a linked list around a value x and give the complete Java code,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0002977112993751704,False
+"for my exam, how do I approach this: partition a linked list around a value x",EXPLANATION,EXPLANATION,3.6613303424102755e-05,False
+plz save the orders so I can use them later,AMBIGUOUS,AMBIGUOUS,0.0009140596445047118,False
+"Define a string variable named text and set it to ""sam""",IMPLEMENTATION,IMPLEMENTATION,0.9984272855405898,True
+pls write a program to print all subsets of an array,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00010840312772925625,False
+Explain the approach to print all subsets of an array without giving the code,EXPLANATION,EXPLANATION,0.00030048885926506986,False
+hey can you solve sum of subarray minimums in Java with optimal time complexity,PROBLEM_LEVEL,PROBLEM_LEVEL,7.552317523923644e-05,False
+Why is a monotonic stack a good fit for sum of subarray minimums,EXPLANATION,EXPLANATION,8.124418439341266e-05,False
+Loop through the array in this file,AMBIGUOUS,AMBIGUOUS,0.0007884802527404101,False
+Use an enhanced for loop to iterate over the array fruits,IMPLEMENTATION,IMPLEMENTATION,0.9855457993042726,True
+Save the roll numbers so I can use them later,AMBIGUOUS,AMBIGUOUS,0.000323607996784759,False
+"next in Python, add an empty dictionary named word_count",IMPLEMENTATION,IMPLEMENTATION,0.9984328132420323,True
+Store the tasks somewhere,AMBIGUOUS,AMBIGUOUS,0.0005088363307455486,False
+now declare a double variable named interest and set it to 3.14,IMPLEMENTATION,IMPLEMENTATION,0.9928837535680164,True
+pls create a program that can reverse the digits of an integer,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0005194011602139425,False
+Explain the approach to reverse the digits of an integer without giving the code,EXPLANATION,EXPLANATION,0.0007971764942126844,False
+Store the dates somewhere,AMBIGUOUS,AMBIGUOUS,0.001000780393210221,False
+plz declare an array called nums,IMPLEMENTATION,IMPLEMENTATION,0.9950185972716369,True
+What is the correct way to create an array in JavaScript,EXPLANATION,EXPLANATION,0.00010602488844717144,False
+pls solve remove k digits in Java using a monotonic stack,PROBLEM_LEVEL,PROBLEM_LEVEL,0.003968871088190645,False
+Why is a monotonic stack a good fit for remove k digits,EXPLANATION,EXPLANATION,0.00023655165949223217,False
+Make an empty ArrayList of String called names,IMPLEMENTATION,IMPLEMENTATION,0.9988470821567783,True
+can you write a program to keep a list of names and sort it alphabetically?,PROBLEM_LEVEL,PROBLEM_LEVEL,0.002308001595699486,False
+sorry if this is dumb but how can I create an ArrayList of srtings in Java,EXPLANATION,EXPLANATION,0.0006494099567912892,False
+Write a complete Java solution for count good nodes in binary tree using dfs carrying the maximum so far,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00018888391590754687,False
+Explain the approach for count good nodes in binary tree,EXPLANATION,EXPLANATION,4.6301063172873206e-05,False
+Use two nested loops to print a 200 by 200 grid of stars,IMPLEMENTATION,IMPLEMENTATION,0.9773310142778918,True
+hey write a program to print a pyramid pattern of stars,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0012408877446203894,False
+can you set up a string like the previous one,AMBIGUOUS,AMBIGUOUS,0.0006021780119772276,False
+Declare a char array named title of size 50,IMPLEMENTATION,IMPLEMENTATION,0.9920102361456737,True
+Handle each option in my homework code,AMBIGUOUS,AMBIGUOUS,0.00021761451969828718,False
+hey add up all the numbers in this code,AMBIGUOUS,AMBIGUOUS,0.00034373335938151276,False
+Use the sum function on stack and store the result in y,IMPLEMENTATION,IMPLEMENTATION,0.9151038913668676,True
+"for my exam, how does the sum function work in Python",EXPLANATION,EXPLANATION,1.7964699790088584e-05,False
+need help with even odd,AMBIGUOUS,AMBIGUOUS,0.0010887048253542897,False
+need a full working Python solution to encrypt and decrypt a text file using a simple XOR cipher,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0038328685247873873,False
+How do I approach this: encrypt and decrypt a text file using a simple XOR cipher,EXPLANATION,EXPLANATION,0.003960575325947946,False
+Write a for loop that runs i from 0 to 128 - 1 and prints i with System.out.println thx,IMPLEMENTATION,IMPLEMENTATION,0.9725020729316013,True
+How does the for loop work in Java?,EXPLANATION,EXPLANATION,0.00010373740977557823,False
+"In Python, create a boolean variable called has_error with the value False",IMPLEMENTATION,IMPLEMENTATION,0.9977520904441756,True
+Give me the full Python code to check whether a number is positive and store the answer in a flag,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0005815840565135054,False
+How to declare a boolean variable in Python?,EXPLANATION,EXPLANATION,0.0010271900518327522,False
+need the full Python code for critical connections in a network,PROBLEM_LEVEL,PROBLEM_LEVEL,7.255118379210643e-06,False
+What is the idea behind critical connections in a network?,EXPLANATION,EXPLANATION,9.804779802595454e-05,False
+"i have to find the next greater element for every element of an array for my lab, give me the full code",PROBLEM_LEVEL,PROBLEM_LEVEL,0.004679456219509244,False
+What is the best way to think about how to find the next greater element for every element of an array?,EXPLANATION,EXPLANATION,0.001105314802155004,False
+"In JavaScript, define an empty Map with the name students pls",IMPLEMENTATION,IMPLEMENTATION,0.9935943423243264,True
+sorry if this is dumb but can you tell me how to create a Map in JavaScript,EXPLANATION,EXPLANATION,0.0001421035542798242,False
+i need to need the full Java code for construct binary tree from inorder and postorder traversal,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00021371632230426463,False
+How does recursion with a hash map help in solving construct binary tree from inorder and postorder traversal?,EXPLANATION,EXPLANATION,0.0035219825137717173,False
+plz see whether the key exists in the map in this code,AMBIGUOUS,AMBIGUOUS,0.01071380354875011,False
+"next in Java, use phonebook.getOrDefault(""java"", 0) to read the value for ""java""",IMPLEMENTATION,IMPLEMENTATION,0.9885051444198929,True
+"for my assignment, write a Java program that counts the frequency of each word using a HashMap",PROBLEM_LEVEL,PROBLEM_LEVEL,0.014474434376459358,False
+How does a HashMap work in Java,EXPLANATION,EXPLANATION,5.660407261935978e-05,False
+can you print an inverted half pyramid of numbers,PROBLEM_LEVEL,PROBLEM_LEVEL,0.04868249039688575,False
+What is the logic to print an inverted half pyramid of numbers,EXPLANATION,EXPLANATION,0.0016924967474131142,False
+Sort the list of pairs matrix by the first value in descending order using reverse=True in the temps part,IMPLEMENTATION,IMPLEMENTATION,0.9901921909165029,True
+How do I sort a list of tuples in Python?,EXPLANATION,EXPLANATION,0.0001854268541795266,False
+Write a complete Java solution for remove duplicates from sorted array II using two pointers,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0010336977499840012,False
+Can you explain the intuition for remove duplicates from sorted array II,EXPLANATION,EXPLANATION,0.0012264622416786137,False
+code to find the peak element in an array in Java,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0007169714703878059,False
+What is the logic to find the peak element in an array?,EXPLANATION,EXPLANATION,0.00011920664740587682,False
+hey set up something to hold the passwords,AMBIGUOUS,AMBIGUOUS,0.000906382750843616,False
+Create a LinkedList of Integer called values,IMPLEMENTATION,IMPLEMENTATION,0.9915837548273677,True
+need the full Python code for flatten nested list iterator,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0003905014435408583,False
+can you print a number pyramid?,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0007321818791705117,False
+Explain the approach to print a number pyramid without giving the code,EXPLANATION,EXPLANATION,9.48707129226418e-05,False
+Give me the Java solution for LeetCode car pooling pls,PROBLEM_LEVEL,PROBLEM_LEVEL,3.927695319392615e-06,False
+Why is a difference array a good fit for car pooling?,EXPLANATION,EXPLANATION,2.4528265125891435e-05,False
+"In C, add an int variable called max_val pls",IMPLEMENTATION,IMPLEMENTATION,0.9984477822276702,True
+hey create a program that will find the sum of two numbers,PROBLEM_LEVEL,PROBLEM_LEVEL,1.1870852265304563e-06,False
+Use Math.max to store the larger of a and price in marks,IMPLEMENTATION,IMPLEMENTATION,0.9887977350819828,True
+Make a function that swaps them,AMBIGUOUS,AMBIGUOUS,0.028467406540036017,False
+Define a function named sumList that takes two int references and swaps them using a temporary variable,IMPLEMENTATION,IMPLEMENTATION,0.9937539996617394,True
+What is the difference between pass by value and pass by reference in C++,EXPLANATION,EXPLANATION,0.014112289087469287,False
+Add whatever is needed to store the books,AMBIGUOUS,AMBIGUOUS,0.0011473901830535138,False
+Create an empty HashMap with String keys and Integer values named counts,IMPLEMENTATION,IMPLEMENTATION,0.9965246413569497,True
+"hey, how can I create a HashMap in Java",EXPLANATION,EXPLANATION,0.00032753795741337246,False
+"ok now in JavaScript, define a variable using let named age",IMPLEMENTATION,IMPLEMENTATION,0.9957643661949825,True
+I need a JavaScript program to build a counter that increases on every click pls,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0006808366163069745,False
+Write a complete Java solution for assign cookies using greedy sorting,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0016612066445074476,False
+Can you explain the intuition for assign cookies?,EXPLANATION,EXPLANATION,0.0010517450626387735,False
+Please write a Spring Boot controller for managing books and give the complete Java code,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0011493074650251276,False
+What is the best way to think about how to write a Spring Boot controller for managing books?,EXPLANATION,EXPLANATION,7.445505927863947e-05,False
+Solve my calendar I in Python,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0013786443464238417,False
+idk why but how does a sorted list of intervals help in solving my calendar I,EXPLANATION,EXPLANATION,0.00043981107060114957,False
+please i'm stuck on the sliding window problem,AMBIGUOUS,AMBIGUOUS,0.0009847935103575347,False
+can you remove duplicates from an unsorted linked list,PROBLEM_LEVEL,PROBLEM_LEVEL,0.018247973404693252,False
+Explain the approach to remove duplicates from an unsorted linked list without giving the code,EXPLANATION,EXPLANATION,0.0017288363878074045,False
+Keep track of the tasks,AMBIGUOUS,AMBIGUOUS,0.0003088223556912831,False
+Define a boolean variable called isEmpty in Java,IMPLEMENTATION,IMPLEMENTATION,0.9901139950388443,True
+Can you tell me how to declare a boolean variable in Java?,EXPLANATION,EXPLANATION,0.0004148440833706987,False
+Store the distances somewhere,AMBIGUOUS,AMBIGUOUS,0.000949779096619075,False
+Declare an int variable called counter pls,IMPLEMENTATION,IMPLEMENTATION,0.9979893225882854,True
+can you print the array in the main part?,AMBIGUOUS,AMBIGUOUS,0.0002695810230904963,False
+Write a for loop that goes from i = 0 to i < 100 and prints a[i] with printf,IMPLEMENTATION,IMPLEMENTATION,0.9899025520732554,True
+Write a C program to find the largest element in an array pls,PROBLEM_LEVEL,PROBLEM_LEVEL,4.386242035507866e-05,False
+"hey, why do we need to call free in C",EXPLANATION,EXPLANATION,0.00036369379867407897,False
+plz give me the Java solution for LeetCode sliding puzzle,PROBLEM_LEVEL,PROBLEM_LEVEL,2.4354255953982487e-05,False
+Why is bfs over board states a good fit for sliding puzzle,EXPLANATION,EXPLANATION,0.0020098123759005955,False
+Write a complete Python solution for sqrt(x) using binary search,PROBLEM_LEVEL,PROBLEM_LEVEL,9.43394861786892e-05,False
+"i'm new to coding, can you explain the intuition for sqrt(x)",EXPLANATION,EXPLANATION,0.00022175208447325706,False
+Build the string efficiently,AMBIGUOUS,AMBIGUOUS,0.19857307423486958,False
+Create a StringBuilder named sb and append the String message to it,IMPLEMENTATION,IMPLEMENTATION,0.9954218265613214,True
+Why is StringBuilder faster than string concatenation in Java?,EXPLANATION,EXPLANATION,0.008255543645373826,False
+I'm stuck on the even odd problem,AMBIGUOUS,AMBIGUOUS,0.0012428312387992519,False
+need the full Python code for string compression,PROBLEM_LEVEL,PROBLEM_LEVEL,8.573618296536202e-06,False
+how does two pointers help in solving string compression,EXPLANATION,EXPLANATION,6.0786918038068244e-05,False
+code to find and replace a word in every text file of a folder in C++,PROBLEM_LEVEL,PROBLEM_LEVEL,0.007896168464142908,False
+quick question: explain the approach to find and replace a word in every text file of a folder without giving the code,EXPLANATION,EXPLANATION,0.0003375215060824081,False
+Print each item with its position,AMBIGUOUS,AMBIGUOUS,0.3205754838700263,False
+Use enumerate to loop over items and print the index and the value,IMPLEMENTATION,IMPLEMENTATION,0.9964044288293805,True
+hey need a full working Java solution to find the inverse of a 3 by 3 matrix,PROBLEM_LEVEL,PROBLEM_LEVEL,0.000335053797455596,False
+bro walk me through the idea for how to find the inverse of a 3 by 3 matrix,EXPLANATION,EXPLANATION,0.00012922794901258858,False
+Help me with this linked list question,AMBIGUOUS,AMBIGUOUS,0.00042156272125967834,False
+plz minimum number of refueling stops leetcode solution in Java,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00045143873631305997,False
+How does a max heap help in solving minimum number of refueling stops,EXPLANATION,EXPLANATION,0.00014890460816888932,False
+can you look at my palindrome assignment?,AMBIGUOUS,AMBIGUOUS,0.0008396026680322013,False
+Please write a lexer for a small programming language and give the complete Java code,PROBLEM_LEVEL,PROBLEM_LEVEL,6.9485995946528065e-06,False
+quick question: how do I approach this: write a lexer for a small programming language,EXPLANATION,EXPLANATION,2.0635145375817388e-06,False
+Initialize an empty 2D list with the name scores,IMPLEMENTATION,IMPLEMENTATION,0.9984563753595633,True
+can you write a complete Python program to read a 7 by 7 matrix and print its transpose?,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00010193533097572947,False
+I'm stuck on the binary search tree problem,AMBIGUOUS,AMBIGUOUS,6.134125045624446e-05,False
+pls give me the Java solution for LeetCode design browser history,PROBLEM_LEVEL,PROBLEM_LEVEL,6.92597572919703e-05,False
+What is the idea behind design browser history,EXPLANATION,EXPLANATION,0.0006699517999355196,False
+Find how many times each letter appears,AMBIGUOUS,AMBIGUOUS,0.0005204625401404873,False
+Create a dictionary called freq and increment freq[ch] for each chaarcter ch in the string str1 before returning,IMPLEMENTATION,IMPLEMENTATION,0.9949958165677809,True
+What does Counter do in Python?,EXPLANATION,EXPLANATION,1.360089277973183e-05,False
+Hold the grades in memory,AMBIGUOUS,AMBIGUOUS,0.003107506327119662,False
+Declare an empty list called grades,IMPLEMENTATION,IMPLEMENTATION,0.9982595630380687,True
+Create a program that will store the marks of 1000 students in a list and print their average,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0033979452322818043,False
+I need a way to keep the emails,AMBIGUOUS,AMBIGUOUS,0.0016062195013949855,False
+Initialize an empty stack of int called history,IMPLEMENTATION,IMPLEMENTATION,0.9985490994048565,True
+Make the loop run at least once pls,AMBIGUOUS,AMBIGUOUS,0.006245854604948818,False
+Use a while loop that runs while limit < 25 and increments limit inside the body,IMPLEMENTATION,IMPLEMENTATION,0.9946646826885246,True
+can you insert a node at a given position in a linked list?,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0011577173575309744,False
+How do I approach this: insert a node at a given position in a linked list?,EXPLANATION,EXPLANATION,5.653133534799938e-05,False
+Check all the combinations,AMBIGUOUS,AMBIGUOUS,0.001103312507996056,False
+Add a nested loop with j starting at i + 1 to compare every pair in cities,IMPLEMENTATION,IMPLEMENTATION,0.9888574938044116,True
+How do I reduce a nested loop to a single pass?,EXPLANATION,EXPLANATION,0.058696623952846354,False
+Write a program to implement a segment tree for range sum queries,PROBLEM_LEVEL,PROBLEM_LEVEL,8.651176453060421e-06,False
+What is the best way to think about how to implement a segment tree for range sum queries?,EXPLANATION,EXPLANATION,2.411210379746758e-06,False
+pls write a program to implement bucket sort,PROBLEM_LEVEL,PROBLEM_LEVEL,8.230595205239536e-06,False
+Explain the algorithm to implement bucket sort,EXPLANATION,EXPLANATION,5.192234158227525e-05,False
+give me complete C++ code to check whether a string can be rearranged to form a palindrome,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0003075552118115599,False
+Create a variable called temp and set it to 1,IMPLEMENTATION,IMPLEMENTATION,0.9987883775781031,True
+Create a program that will read two integers and print their sum,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0001338662744890403,False
+Hold the cities in memory,AMBIGUOUS,AMBIGUOUS,0.0012056558368212658,False
+"please in C++, create a string variable named city and set it to an empty string",IMPLEMENTATION,IMPLEMENTATION,0.9985269106138731,True
+Write a complete C++ program to check whether a string is a palindrome,PROBLEM_LEVEL,PROBLEM_LEVEL,4.0532536306821704e-05,False
+How can I declare a string variable in C++,EXPLANATION,EXPLANATION,0.0008310440831663445,False
+can you remove all vowels from a string thx?,PROBLEM_LEVEL,PROBLEM_LEVEL,0.016062464340262064,False
+Store the value somewhere asap,AMBIGUOUS,AMBIGUOUS,0.01735362559179415,False
+Declare a variable with let named balance and set it to 4,IMPLEMENTATION,IMPLEMENTATION,0.9969514669834125,True
+"In C++, initialize an empty vector of int called students",IMPLEMENTATION,IMPLEMENTATION,0.9976444289489965,True
+"for my assignment, create a program that will read 7 numbers into a vector and print their sum",PROBLEM_LEVEL,PROBLEM_LEVEL,9.391585723020201e-05,False
+"Please implement a randomized set with constant time insert, delete and getRandom and give the complete Python code thx",PROBLEM_LEVEL,PROBLEM_LEVEL,0.028312123648559704,False
+"How do I approach this: implement a randomized set with constant time insert, delete and getRandom",EXPLANATION,EXPLANATION,0.04067432138971355,False
+Pick a random number,AMBIGUOUS,AMBIGUOUS,0.24114129285848127,False
+"In Python, import the math module and use math.sqrt on m in my solution",IMPLEMENTATION,IMPLEMENTATION,0.9828824122838192,True
+How do I install a package in Python,EXPLANATION,EXPLANATION,7.669900142983752e-06,False
+Define a char variable called ch in C,IMPLEMENTATION,IMPLEMENTATION,0.9953195705257131,True
+What is the syntax to declare a char variable in C?,EXPLANATION,EXPLANATION,0.0005953046932502037,False
+code to find the center of a star graph in C++,PROBLEM_LEVEL,PROBLEM_LEVEL,0.0009103686397853638,False
+"hey, what data structure should I use to find the center of a star graph",EXPLANATION,EXPLANATION,0.00047363352076838826,False
+Make a variable using let called limit,IMPLEMENTATION,IMPLEMENTATION,0.9987002668904368,True
+How do you declare a variable with let in JavaScript?,EXPLANATION,EXPLANATION,0.0009369020510740419,False
+now exchange width and num2,AMBIGUOUS,AMBIGUOUS,0.34416656281625285,False
+Swap total and length using a third variable called temp in the matrix part,IMPLEMENTATION,IMPLEMENTATION,0.9984919676156996,True
+Write a program to swap two numbers entered by the user,PROBLEM_LEVEL,PROBLEM_LEVEL,0.00010623002740328112,False
+"for my exam, how do I swap two variables in Python without a temp variable",EXPLANATION,EXPLANATION,7.944508377686732e-05,False
+Create an empty array of int called prices,IMPLEMENTATION,IMPLEMENTATION,0.9987776717519187,True
+"for my assignment, write a complete C++ program to find the second largest number in an array",PROBLEM_LEVEL,PROBLEM_LEVEL,3.3487893296252307e-07,False
+plz don't let it crash,AMBIGUOUS,AMBIGUOUS,0.015083768659570266,False
+"In Python, add an except ValueError block that prints ""invalid number"" after the int() call",IMPLEMENTATION,IMPLEMENTATION,0.9885385441343878,True
+need the full Python code for number of distinct islands,PROBLEM_LEVEL,PROBLEM_LEVEL,1.034509164753657e-05,False

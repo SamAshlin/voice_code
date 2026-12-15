@@ -29,10 +29,10 @@
         "n_splits": 3,
         "random_state": 42
     },
-    "authorization_threshold": 0.9,
+    "authorization_threshold": 0.85,
     "training_dataset": "intent_ml\\data\\development.csv",
-    "training_rows": 3247,
-    "unique_groups": 2119,
+    "training_rows": 3200,
+    "unique_groups": 1549,
     "classes": [
         "AMBIGUOUS",
         "EXPLANATION",

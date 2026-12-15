@@ -1,812 +1,801 @@
 example_id,text,label,group_id
-PRO_0004,Generate a complete program to implement a queue using a circular array,PROBLEM_LEVEL,grp_0010
-EXP_0006,Explain the difference between REST and GraphQL,EXPLANATION,grp_0014
-EXP_0009,What is the difference between a thread and a process pool?,EXPLANATION,grp_0022
-PRO_0010,Give me the full code to print a matrix in spiral order,PROBLEM_LEVEL,grp_0023
-EXP_0010,How does spiral matrix traversal work,EXPLANATION,grp_0023
-PRO_0011,Can you write the full Python solution to compress a string using run length encoding?,PROBLEM_LEVEL,grp_0025
-AMB_0009,please fix the ordering of the orders results,AMBIGUOUS,grp_0033
-IMP_0009,Order the orders query results by salary descending,IMPLEMENTATION,grp_0033
-PRO_0014,super ugly number leetcode solution in Java,PROBLEM_LEVEL,grp_0034
-PRO_0015,Solve LeetCode meeting rooms II,PROBLEM_LEVEL,grp_0035
-AMB_0012,Add a factory to Invoice asap,AMBIGUOUS,grp_0039
-IMP_0012,Add a static method filter_records to Invoice that returns a new instance with current set to 60,IMPLEMENTATION,grp_0039
-AMB_0013,Don't hard code how many times the orders loop runs,AMBIGUOUS,grp_0047
-IMP_0013,Change the loop bound from 2 to len(orders) so it no longer uses a fixed count asap,IMPLEMENTATION,grp_0047
-PRO_0019,Create a program that can solve the word break problem,PROBLEM_LEVEL,grp_0051
-AMB_0020,please order events properly,AMBIGUOUS,grp_0057
-IMP_0020,i need you to sort events in descending order by the score field,IMPLEMENTATION,grp_0057
-PRO_0024,Give me the full code to find the lowest common ancestor of two nodes in a binary search tree,PROBLEM_LEVEL,grp_0066
-PRO_0026,I want you to check whether a given number is a sphenic number for me,PROBLEM_LEVEL,grp_0070
-AMB_0034,put the output in the right place,AMBIGUOUS,grp_0086
-IMP_0032,Move the print statement outside the loop so the total is printed once,IMPLEMENTATION,grp_0086
-PRO_0034,could you write a Python program to find all Mersenne prime numbers between 1 and n,PROBLEM_LEVEL,grp_0087
-AMB_0037,i need you to make sure cleanup happens in check_password,AMBIGUOUS,grp_0092
-IMP_0034,add a finally block that closes the file handle in check_password,IMPLEMENTATION,grp_0092
-AMB_0038,Make the lookups in values faster asap,AMBIGUOUS,grp_0093
-IMP_0035,Convert values from a list to a set before the membership checks,IMPLEMENTATION,grp_0093
-AMB_0040,Can you help with reservoir sampling?,AMBIGUOUS,grp_0098
-PRO_0038,Can you write the full C++ solution to pick k random items from a stream of unknown length,PROBLEM_LEVEL,grp_0098
-EXP_0023,"hey, what is reservoir sampling",EXPLANATION,grp_0098
-AMB_0044,add an exception handler around this file operation,AMBIGUOUS,grp_0105
-EXP_0027,What is the difference between supervised and unsupervised learning,EXPLANATION,grp_0109
-AMB_0050,Improve how the message message is built,AMBIGUOUS,grp_0113
-IMP_0042,Replace the string concatenation with an f-string when building the message message,IMPLEMENTATION,grp_0113
-AMB_0051,please add state for speed to the component,AMBIGUOUS,grp_0114
-IMP_0043,Add a useState hook named speed initialized to 20,IMPLEMENTATION,grp_0114
-PRO_0046,Write the complete C code to create a tiny shell that runs commands and supports cd,PROBLEM_LEVEL,grp_0125
-AMB_0058,Add a factory to Playlist,AMBIGUOUS,grp_0127
-IMP_0046,i need you to add a static method encode_message to Playlist that returns a new instance with offset set to 10,IMPLEMENTATION,grp_0127
-AMB_0070,i need you to limit what score_answers returns,AMBIGUOUS,grp_0148
-IMP_0055,slice names to the first 1000 elements before returning it,IMPLEMENTATION,grp_0148
-PRO_0057,Give me the full code to find all Harshad numbers between 1 and n,PROBLEM_LEVEL,grp_0151
-AMB_0074,just fix the boundary in the distance condition,AMBIGUOUS,grp_0158
-IMP_0059,Change the condition from distance > 500 to distance >= 500,IMPLEMENTATION,grp_0158
-AMB_0077,Fix the type of length,AMBIGUOUS,grp_0168
-IMP_0061,Change the type of length from int to float,IMPLEMENTATION,grp_0168
-EXP_0043,Explain the difference between SQL and NoSQL databases,EXPLANATION,grp_0169
-PRO_0063,Write code to generate all valid combinations of n pairs of parentheses thanks,PROBLEM_LEVEL,grp_0171
-AMB_0085,Break email up into usable pieces,AMBIGUOUS,grp_0190
-IMP_0068,Split email on commas and store the parts in a list called employees asap,IMPLEMENTATION,grp_0190
-EXP_0048,How is == different from ===,EXPLANATION,grp_0192
-AMB_0087,Break title up into usable pieces,AMBIGUOUS,grp_0194
-IMP_0070,could you split title on commas and store the parts in a list called tags?,IMPLEMENTATION,grp_0194
-PRO_0076,I need a JavaScript function to print all the substrings of a string,PROBLEM_LEVEL,grp_0200
-AMB_0089,Order students properly,AMBIGUOUS,grp_0203
-IMP_0071,Sort students in descending order by the created_at field,IMPLEMENTATION,grp_0203
-AMB_0090,Adjust the implementation,AMBIGUOUS,grp_0204
-PRO_0079,Generate the complete code for a linked list implementation,PROBLEM_LEVEL,grp_0207
-EXP_0055,What is the meaning of Deadlock found when trying to get lock in MySQL?,EXPLANATION,grp_0217
-EXP_0057,"Can you explain this line: setTimeout(() => console.log('hi'), 0)",EXPLANATION,grp_0221
-AMB_0097,Change how speed is passed into send_notification,AMBIGUOUS,grp_0230
-IMP_0078,Make speed a keyword-only argument in send_notification,IMPLEMENTATION,grp_0230
-PRO_0092,Please count the number of consonants in a string,PROBLEM_LEVEL,grp_0232
-PRO_0093,Can you write the full Go solution to solve the flood fill problem on a 2D image,PROBLEM_LEVEL,grp_0234
-AMB_0101,Put a default value there,AMBIGUOUS,grp_0246
-IMP_0081,set the optional parameter limit to 100 when the caller does not provide it,IMPLEMENTATION,grp_0246
-AMB_0103,Improve performance,AMBIGUOUS,grp_0251
-AMB_0104,"hey, fix the loop",AMBIGUOUS,grp_0252
-IMP_0083,Change the loop condition to run while index is less than the array length,IMPLEMENTATION,grp_0252
-AMB_0105,Fix the step check in score_answers,AMBIGUOUS,grp_0254
-IMP_0084,replace == with != in the step check inside score_answers,IMPLEMENTATION,grp_0254
-EXP_0068,How do I decide between SQL and MongoDB for a project,EXPLANATION,grp_0255
-AMB_0108,just work on the producer consumer problem,AMBIGUOUS,grp_0262
-PRO_0102,Generate a complete program to solve the producer consumer problem with threads,PROBLEM_LEVEL,grp_0262
-EXP_0070,Give me an overview of the producer consumer problem,EXPLANATION,grp_0262
-AMB_0109,Make sure cleanup happens in normalize_text,AMBIGUOUS,grp_0264
-IMP_0087,please add a finally block that closes the file handle in normalize_text,IMPLEMENTATION,grp_0264
-EXP_0072,How do you derive O(n + k) for counting sort?,EXPLANATION,grp_0265
-PRO_0106,Write a JavaScript program to find the peak element in an array asap,PROBLEM_LEVEL,grp_0274
-PRO_0109,Code a solution to check whether a given number is an Armstrong number,PROBLEM_LEVEL,grp_0281
-AMB_0115,Sort this out,AMBIGUOUS,grp_0284
-AMB_0117,Tidy the age update,AMBIGUOUS,grp_0286
-IMP_0091,Replace age = age + 1 with age += 1,IMPLEMENTATION,grp_0286
-PRO_0114,Write a program to group a list of words into anagram groups,PROBLEM_LEVEL,grp_0300
-PRO_0118,Show me a complete solution to implement an LFU cache,PROBLEM_LEVEL,grp_0307
-EXP_0083,Compare bag of words and word embeddings,EXPLANATION,grp_0308
-AMB_0125,Tweak the algorithm,AMBIGUOUS,grp_0309
-EXP_0084,"I don't understand arr[::-1], what does it mean?",EXPLANATION,grp_0311
-PRO_0119,Can you write the full Java solution to compute the word frequency of a large file without loading it into memory,PROBLEM_LEVEL,grp_0313
-AMB_0127,now fix the error,AMBIGUOUS,grp_0314
-AMB_0131,please order queue properly,AMBIGUOUS,grp_0323
-IMP_0105,Sort queue in descending order by the name field thanks,IMPLEMENTATION,grp_0323
-EXP_0086,When should I use var instead of let and const in JavaScript?,EXPLANATION,grp_0324
-AMB_0136,Fix the method declaration in Playlist,AMBIGUOUS,grp_0337
-IMP_0109,Add the @Override annotation to the filter_records method in Playlist,IMPLEMENTATION,grp_0337
-PRO_0126,Show me a complete solution to remove consecutive duplicate characters from a string,PROBLEM_LEVEL,grp_0341
-PRO_0127,can you write a C program to check whether a given number is an abundant number?,PROBLEM_LEVEL,grp_0342
-AMB_0138,Simplify the nested conditions on step and age,AMBIGUOUS,grp_0348
-IMP_0111,Replace the nested ifs with one if that checks step > 0 and age > 0,IMPLEMENTATION,grp_0348
-PRO_0134,Write a Python program to find duplicate elements in a list,PROBLEM_LEVEL,grp_0359
-PRO_0138,Show me a complete solution to find the minimum number of deletions to make a string a palindrome,PROBLEM_LEVEL,grp_0365
-PRO_0139,Give me the full code to construct a binary tree from its inorder and preorder traversals,PROBLEM_LEVEL,grp_0369
-PRO_0142,I want you to create a Conway's game of life simulation,PROBLEM_LEVEL,grp_0375
-EXP_0107,"for my exam prep, what is the meaning of SettingWithCopyWarning in pandas?",EXPLANATION,grp_0377
-AMB_0152,Protect threshold from changes,AMBIGUOUS,grp_0380
-IMP_0120,Declare threshold as final in send_notification,IMPLEMENTATION,grp_0380
-EXP_0108,Explain what list.stream().filter(n -> n % 2 == 0).count() does in Java,EXPLANATION,grp_0382
-PRO_0146,I need a JavaScript function to rotate a matrix by 90 degrees,PROBLEM_LEVEL,grp_0386
-EXP_0109,Tell me how gradient descent finds the minimum of a loss function,EXPLANATION,grp_0389
-PRO_0148,linked list cycle II leetcode solution in Python,PROBLEM_LEVEL,grp_0391
-PRO_0152,Need a working program to check whether a string can be rearranged to form a palindrome,PROBLEM_LEVEL,grp_0399
-EXP_0111,Explain the difference between static typing and dynamic typing,EXPLANATION,grp_0401
-IMP_0133,Add a comparison between the current value and the target,IMPLEMENTATION,grp_0406
-AMB_0167,can you merge the conditions on salary and index properly,AMBIGUOUS,grp_0417
-IMP_0137,Combine the two checks on salary and index into one if using and,IMPLEMENTATION,grp_0417
-AMB_0169,Fix how the names list renders,AMBIGUOUS,grp_0419
-IMP_0139,Add a key prop equal to item.id to the elements returned by the map call over names,IMPLEMENTATION,grp_0419
-AMB_0171,please make sure cleanup happens in handle_request,AMBIGUOUS,grp_0424
-IMP_0141,Add a finally block that closes the file handle in handle_request,IMPLEMENTATION,grp_0424
-EXP_0120,What is the time complexity of binary search,EXPLANATION,grp_0428
-AMB_0175,Add the error case,AMBIGUOUS,grp_0442
-IMP_0145,Add an except ValueError block that displays an invalid-number message,IMPLEMENTATION,grp_0442
-EXP_0127,"a parameter vs a hyperparameter, what's the difference?",EXPLANATION,grp_0445
-AMB_0179,Make this faster,AMBIGUOUS,grp_0447
-PRO_0167,"for my assignment, show me a complete solution to build an AVL tree with rotations",PROBLEM_LEVEL,grp_0451
-AMB_0181,Guard the division in load_users,AMBIGUOUS,grp_0454
-IMP_0149,Check min_value < 0 before the division and return early if it is true,IMPLEMENTATION,grp_0454
-PRO_0172,Find the intersection of two integer arrays thanks,PROBLEM_LEVEL,grp_0458
-AMB_0185,Something is wrong here,AMBIGUOUS,grp_0461
-PRO_0175,I want you to solve the egg dropping problem,PROBLEM_LEVEL,grp_0470
-AMB_0189,Switch the loop over orders to something better,AMBIGUOUS,grp_0471
-IMP_0156,Replace the for loop over orders with a while loop that advances threshold by one each pass asap,IMPLEMENTATION,grp_0471
-EXP_0135,What is the purpose of a virtual environment in Python?,EXPLANATION,grp_0480
-AMB_0192,Treat the first entry of transactions differently,AMBIGUOUS,grp_0483
-IMP_0159,Skip the first element of transactions by starting the loop at index 1,IMPLEMENTATION,grp_0483
-AMB_0196,Update how salary is calculated,AMBIGUOUS,grp_0489
-IMP_0161,can you multiply discount by 1.5 before adding it to salary,IMPLEMENTATION,grp_0489
-EXP_0140,What is the difference between a while loop and a for loop?,EXPLANATION,grp_0491
-PRO_0185,Write a program to check whether a graph is bipartite,PROBLEM_LEVEL,grp_0492
-EXP_0142,what is the difference between a method and a function?,EXPLANATION,grp_0496
-EXP_0144,What is the point of using interfaces,EXPLANATION,grp_0498
-AMB_0199,could you avoid repeated entries in employees?,AMBIGUOUS,grp_0501
-IMP_0163,Append attempts to employees only when it is not already present,IMPLEMENTATION,grp_0501
-AMB_0200,Fix the output format of render_page,AMBIGUOUS,grp_0503
-IMP_0164,Return high as a float rounded to two decimal places,IMPLEMENTATION,grp_0503
-EXP_0146,Is a string an array of characters in C?,EXPLANATION,grp_0504
-PRO_0189,Generate a complete program to split a large file into chunks of 1000 lines each,PROBLEM_LEVEL,grp_0505
-AMB_0204,Use the proper approach here,AMBIGUOUS,grp_0514
-EXP_0155,Why is the time complexity of the KMP algorithm O(n + m),EXPLANATION,grp_0528
-PRO_0193,Need a working program to implement a circular buffer please,PROBLEM_LEVEL,grp_0529
-EXP_0159,Explain database replication,EXPLANATION,grp_0542
-AMB_0220,Modernize the async code in send_notification,AMBIGUOUS,grp_0549
-IMP_0181,Convert the callback in send_notification to async await,IMPLEMENTATION,grp_0549
-PRO_0206,Give me the full code to parse a log file and count the errors per hour,PROBLEM_LEVEL,grp_0557
-EXP_0164,What is the time complexity of the 0/1 knapsack dynamic programming solution,EXPLANATION,grp_0559
-EXP_0165,"for my exam prep, what is the best way to understand pointers in C?",EXPLANATION,grp_0560
-IMP_0183,Add a HashMap named frequency to this method,IMPLEMENTATION,grp_0563
-EXP_0167,Give me an intuition for a reverse proxy,EXPLANATION,grp_0564
-PRO_0216,Can you write the full C solution to build a URL shortener?,PROBLEM_LEVEL,grp_0581
-AMB_0229,Break fetch_data into smaller pieces,AMBIGUOUS,grp_0585
-IMP_0189,"next, extract the body of the loop in fetch_data into a new function called parse_date",IMPLEMENTATION,grp_0585
-AMB_0234,just update it like we discussed,AMBIGUOUS,grp_0594
-AMB_0235,add a fallback for the other case of max_value,AMBIGUOUS,grp_0595
-IMP_0193,Add an else branch that sets max_value to 8,IMPLEMENTATION,grp_0595
-AMB_0237,Filter records the right way,AMBIGUOUS,grp_0600
-IMP_0195,just use a list comprehension to keep only the entries of records greater than 1000,IMPLEMENTATION,grp_0600
-AMB_0238,Tidy the low update,AMBIGUOUS,grp_0602
-IMP_0196,Replace low = low + 1 with low += 1,IMPLEMENTATION,grp_0602
-AMB_0242,Don't hard code how many times the numbers loop runs,AMBIGUOUS,grp_0608
-IMP_0200,please change the loop bound from 100 to len(numbers) so it no longer uses a fixed count,IMPLEMENTATION,grp_0608
-AMB_0244,could you pick a better list type in count_words,AMBIGUOUS,grp_0611
-IMP_0202,just replace the ArrayList of products with a LinkedList in count_words,IMPLEMENTATION,grp_0611
-AMB_0249,Clean up the repeated values in files,AMBIGUOUS,grp_0617
-IMP_0207,Remove duplicates from files by converting it to a set and back to a list for me,IMPLEMENTATION,grp_0617
-AMB_0250,Switch the loop over users to something better for me,AMBIGUOUS,grp_0620
-IMP_0208,Replace the for loop over users with a while loop that advances max_value by one each pass,IMPLEMENTATION,grp_0620
-PRO_0236,Write a complete Java solution for sorting an array thanks,PROBLEM_LEVEL,grp_0637
-IMP_0214,make this field private,IMPLEMENTATION,grp_0639
-EXP_0183,What is the meaning of ReferenceError: x is not defined in JavaScript,EXPLANATION,grp_0642
-PRO_0240,Code a solution to find the longest increasing subsequence of an array,PROBLEM_LEVEL,grp_0645
-AMB_0259,i need you to improve the readability,AMBIGUOUS,grp_0650
-PRO_0246,Write a program to convert a CSV file to JSON,PROBLEM_LEVEL,grp_0658
-PRO_0247,"for practice, show me a complete solution to check whether a given number is a Kaprekar number",PROBLEM_LEVEL,grp_0662
-AMB_0265,Fix the type of start for me,AMBIGUOUS,grp_0673
-IMP_0222,please change the type of start from int to float,IMPLEMENTATION,grp_0673
-EXP_0192,Why is two's complement important?,EXPLANATION,grp_0680
-PRO_0254,Code a solution to implement interpolation search,PROBLEM_LEVEL,grp_0681
-PRO_0257,I want you to find the sum of all multiples of 3 or 5 below n,PROBLEM_LEVEL,grp_0684
-EXP_0193,Give me a simple explanation of a pointer in C,EXPLANATION,grp_0685
-AMB_0273,"hey, make the loop in compute_average stop at the right time",AMBIGUOUS,grp_0690
-IMP_0229,just add a break inside the loop once total exceeds 5,IMPLEMENTATION,grp_0690
-AMB_0276,Handle the not found case in parse_config,AMBIGUOUS,grp_0694
-IMP_0232,just return -1 when temp is not found in scores,IMPLEMENTATION,grp_0694
-PRO_0260,Give me C code to convert an infix expression to prefix,PROBLEM_LEVEL,grp_0697
-PRO_0262,Create a program to count vowels in a string,PROBLEM_LEVEL,grp_0702
-PRO_0264,Can you print the moves needed to solve the Tower of Hanoi for n disks?,PROBLEM_LEVEL,grp_0710
-EXP_0198,How does the Tower of Hanoi work,EXPLANATION,grp_0710
-EXP_0200,Tell me when a greedy algorithm gives the optimal answer,EXPLANATION,grp_0714
-AMB_0289,Make calculate_tax return a proper result asap,AMBIGUOUS,grp_0716
-IMP_0243,Change calculate_tax to return True when step is at least 60 and False otherwise please,IMPLEMENTATION,grp_0716
-AMB_0293,now make validate_email give back its output,AMBIGUOUS,grp_0726
-IMP_0247,Return mid instead of printing it in validate_email,IMPLEMENTATION,grp_0726
-AMB_0294,please add a fallback for the other case of mid,AMBIGUOUS,grp_0727
-IMP_0248,Add an else branch that sets mid to 60,IMPLEMENTATION,grp_0727
-EXP_0207,"for my exam prep, what is a message queue?",EXPLANATION,grp_0739
-AMB_0305,can you make the loop in split_batches stop at the right time?,AMBIGUOUS,grp_0745
-IMP_0258,Add a break inside the loop once step exceeds 12 please,IMPLEMENTATION,grp_0745
-EXP_0211,sorry if this is basic but compare a mutex and a semaphore,EXPLANATION,grp_0750
-PRO_0280,could you show me a complete solution to create a library fine calculator?,PROBLEM_LEVEL,grp_0771
-AMB_0323,now use clearer variable names in merge_lists,AMBIGUOUS,grp_0790
-IMP_0272,Rename the variable price to end everywhere in merge_lists,IMPLEMENTATION,grp_0790
-PRO_0294,Show me a complete solution to build a snake game,PROBLEM_LEVEL,grp_0816
-PRO_0296,Show me a complete solution to find the sum of the series 1 + 1/2 + 1/3 + ... + 1/n asap,PROBLEM_LEVEL,grp_0821
-PRO_0300,Write a program to build a maze solver,PROBLEM_LEVEL,grp_0829
-AMB_0345,Add the accessors to Course,AMBIGUOUS,grp_0832
-IMP_0289,Add a getter and a setter for count in the Course class,IMPLEMENTATION,grp_0832
-EXP_0241,"I don't understand arr.map(x => x * 2).filter(Boolean), what does it mean",EXPLANATION,grp_0840
-AMB_0349,Avoid repeated entries in names,AMBIGUOUS,grp_0841
-IMP_0293,Append start to names only when it is not already present,IMPLEMENTATION,grp_0841
-AMB_0350,Build the lookup for entries,AMBIGUOUS,grp_0842
-IMP_0294,go ahead and use a dictionary comprehension to map each entry of entries to its length,IMPLEMENTATION,grp_0842
-EXP_0243,Can you explain this line: chmod 755 script.sh?,EXPLANATION,grp_0852
-AMB_0354,Limit size to a sensible value,AMBIGUOUS,grp_0854
-IMP_0299,"just cap size at 3 using min(size, 3)",IMPLEMENTATION,grp_0854
-AMB_0355,Add the usual checks,AMBIGUOUS,grp_0855
-PRO_0310,Write a program to implement gnome sort,PROBLEM_LEVEL,grp_0862
-EXP_0245,"for my exam prep, i'm confused about when a hash set is a better choice than a sorted list, can you explain it",EXPLANATION,grp_0863
-AMB_0362,Normalize username in group_by_key,AMBIGUOUS,grp_0870
-IMP_0307,Convert username to uppercase before the comparison in group_by_key,IMPLEMENTATION,grp_0870
-PRO_0312,"for my assignment, please build a stopwatch and countdown timer",PROBLEM_LEVEL,grp_0875
-PRO_0313,I want you to find the smallest and second smallest elements in an array,PROBLEM_LEVEL,grp_0877
-EXP_0250,Tell me when to use composition instead of inheritance,EXPLANATION,grp_0879
-AMB_0367,Make Ticket sortable,AMBIGUOUS,grp_0885
-IMP_0311,"next, make Ticket implement Comparable and compare instances by count",IMPLEMENTATION,grp_0885
-EXP_0255,Give me a simple explanation of the Java Virtual Machine,EXPLANATION,grp_0889
-AMB_0372,just modernize the variable declarations in compute_average,AMBIGUOUS,grp_0897
-IMP_0315,Replace var with const for capacity in the compute_average function,IMPLEMENTATION,grp_0897
-EXP_0261,I want to understand how the string pool works in Java,EXPLANATION,grp_0907
-EXP_0263,How would you describe a transformer model to someone new to programming?,EXPLANATION,grp_0911
-PRO_0325,Write the full solution to the simplify path LeetCode problem,PROBLEM_LEVEL,grp_0913
-EXP_0264,I want to understand what happens in memory when a new object is created in Java,EXPLANATION,grp_0914
-PRO_0327,Code a solution to check whether a given number is an evil number,PROBLEM_LEVEL,grp_0917
-AMB_0384,Handle missing keys in encode_message,AMBIGUOUS,grp_0925
-IMP_0327,Read 'title' from the counts dictionary with get() and a default of 0,IMPLEMENTATION,grp_0925
-PRO_0331,Write a Java program to find the nearest prime to a given number,PROBLEM_LEVEL,grp_0928
-PRO_0336,Create a program that can check whether a given number is a perfect square asap,PROBLEM_LEVEL,grp_0939
-PRO_0339,"hey, give me the full code to count the ways to partition a set into two subsets with equal sum",PROBLEM_LEVEL,grp_0945
-PRO_0344,Can you write the full C# solution to solve the regular expression matching problem,PROBLEM_LEVEL,grp_0954
-PRO_0348,Generate a complete program to implement bottom up merge sort,PROBLEM_LEVEL,grp_0964
-AMB_0400,Give compute_average a better name,AMBIGUOUS,grp_0975
-IMP_0337,go ahead and rename compute_average to build_index and update the calls to it,IMPLEMENTATION,grp_0975
-EXP_0287,Why do we need CORS?,EXPLANATION,grp_0988
-IMP_0343,Catch NumberFormatException and return an error message,IMPLEMENTATION,grp_0993
-PRO_0359,Code a solution to set the entire row and column to zero if an element is zero,PROBLEM_LEVEL,grp_0996
-PRO_0360,i want you to find the length of a linked list recursively,PROBLEM_LEVEL,grp_1002
-PRO_0361,Show me a complete solution to implement a ternary search tree,PROBLEM_LEVEL,grp_1005
-AMB_0413,Finish this function,AMBIGUOUS,grp_1006
-AMB_0416,Add the missing field to Ticket,AMBIGUOUS,grp_1013
-IMP_0351,Add a private field depth to the Ticket class,IMPLEMENTATION,grp_1013
-AMB_0420,Filter items the right way,AMBIGUOUS,grp_1019
-IMP_0355,Use a list comprehension to keep only the entries of items greater than 5,IMPLEMENTATION,grp_1019
-EXP_0300,"UNION vs UNION ALL, what's the difference?",EXPLANATION,grp_1030
-EXP_0302,Why is merge sort considered stable,EXPLANATION,grp_1033
-EXP_0303,Explain the error ArrayIndexOutOfBoundsException,EXPLANATION,grp_1036
-EXP_0305,What problem does a loss function solve?,EXPLANATION,grp_1038
-AMB_0430,Filter scores the right way,AMBIGUOUS,grp_1043
-IMP_0363,use a list comprehension to keep only the entries of scores greater than 20,IMPLEMENTATION,grp_1043
-AMB_0433,Get rid of the repeated work in fetch_data,AMBIGUOUS,grp_1047
-IMP_0366,remove the second call to find_duplicates() in fetch_data,IMPLEMENTATION,grp_1047
-AMB_0435,Make the messages loop skip some elements,AMBIGUOUS,grp_1049
-IMP_0368,"next, change the loop step to 5 so it visits every fifth element of messages",IMPLEMENTATION,grp_1049
-PRO_0373,Solve LeetCode integer to roman,PROBLEM_LEVEL,grp_1051
-PRO_0379,Need a working program to find the length of the last word in a string,PROBLEM_LEVEL,grp_1064
-EXP_0314,"hey, could you clarify how a neural network learns from errors",EXPLANATION,grp_1065
-PRO_0380,Write the complete C code to implement bucket sort thanks,PROBLEM_LEVEL,grp_1066
-PRO_0381,Generate a complete program to create a program that schedules CPU processes using round robin,PROBLEM_LEVEL,grp_1071
-PRO_0384,Write a program to find the articulation points of an undirected graph thanks,PROBLEM_LEVEL,grp_1080
-EXP_0321,Can you explain big endian versus little endian storage to a beginner,EXPLANATION,grp_1086
-AMB_0448,Add state for limit to the component thanks,AMBIGUOUS,grp_1096
-IMP_0381,Add a useState hook named limit initialized to 60,IMPLEMENTATION,grp_1096
-EXP_0327,"just curious, explain what TF IDF represents",EXPLANATION,grp_1097
-AMB_0450,i need you to switch the loop over lines to something better,AMBIGUOUS,grp_1102
-IMP_0383,Replace the for loop over lines with a while loop that advances total by one each pass,IMPLEMENTATION,grp_1102
-AMB_0451,Apply the same change here,AMBIGUOUS,grp_1103
-PRO_0392,give me the full code to find the character that occurs most often in a string asap,PROBLEM_LEVEL,grp_1107
-PRO_0394,Show me a complete solution to find all Kaprekar numbers between 1 and n,PROBLEM_LEVEL,grp_1113
-EXP_0332,"i'm confused, explain what [x for x in nums if x % 2] does in Python",EXPLANATION,grp_1117
-EXP_0336,What is the idea behind attention in transformers,EXPLANATION,grp_1122
-EXP_0337,Can you explain how a router differs from a switch?,EXPLANATION,grp_1124
-EXP_0339,"just curious, give me a simple explanation of dropout in neural networks",EXPLANATION,grp_1127
-PRO_0398,Write code to find all prime numbers in a given range,PROBLEM_LEVEL,grp_1129
-EXP_0341,quick question: how do you derive O(E log V) for Prim's algorithm with a heap,EXPLANATION,grp_1142
-EXP_0343,quick question: can you explain this line: int &ref = x;,EXPLANATION,grp_1146
-AMB_0466,Merge the conditions on buffer and previous properly please,AMBIGUOUS,grp_1147
-IMP_0395,Combine the two checks on buffer and previous into one if using and,IMPLEMENTATION,grp_1147
-AMB_0467,Change the logic a bit asap,AMBIGUOUS,grp_1148
-EXP_0346,"a Docker image vs a Docker container, what's the difference?",EXPLANATION,grp_1152
-PRO_0413,Solve LeetCode word pattern,PROBLEM_LEVEL,grp_1176
-AMB_0479,i need you to fix where the loop starts in encode_message,AMBIGUOUS,grp_1180
-IMP_0406,"In encode_message, change the for loop to start from index 1 instead of 0",IMPLEMENTATION,grp_1180
-PRO_0417,please write a program to replace every space in a string with %20,PROBLEM_LEVEL,grp_1185
-AMB_0482,Stop the request in render_page from hanging,AMBIGUOUS,grp_1186
-IMP_0407,Add a timeout of 50 seconds to the requests.get call in render_page,IMPLEMENTATION,grp_1186
-PRO_0419,Write a program to find the sum of the diagonals of a square matrix please,PROBLEM_LEVEL,grp_1192
-AMB_0485,Call score_answers at the right time,AMBIGUOUS,grp_1194
-IMP_0411,Move the call to score_answers() to the first line of validate_email,IMPLEMENTATION,grp_1194
-PRO_0423,Code a solution to count the number of times a value appears in a linked list,PROBLEM_LEVEL,grp_1198
-EXP_0365,"hey, why should we use exception handling?",EXPLANATION,grp_1199
-AMB_0488,could you set up mid properly in validate_input?,AMBIGUOUS,grp_1206
-IMP_0414,Initialize mid to 100 before the loop starts,IMPLEMENTATION,grp_1206
-AMB_0494,Make the numbers loop skip some elements,AMBIGUOUS,grp_1213
-IMP_0419,could you change the loop step to 3 so it visits every third element of numbers?,IMPLEMENTATION,grp_1213
-AMB_0496,Make sure cleanup happens in generate_id,AMBIGUOUS,grp_1216
-IMP_0421,Add a finally block that closes the file handle in generate_id,IMPLEMENTATION,grp_1216
-EXP_0371,How is malloc different from calloc in C,EXPLANATION,grp_1221
-EXP_0372,"i'm confused, explain the difference between pass by value and pass by reference",EXPLANATION,grp_1222
-PRO_0430,I need the code for search a 2D matrix,PROBLEM_LEVEL,grp_1224
-EXP_0373,What is the role of the main function in C?,EXPLANATION,grp_1228
-PRO_0433,Generate a complete program to build a React component that fetches and displays a list of users,PROBLEM_LEVEL,grp_1235
-EXP_0377,"hey, explain the difference between Logistic Regression and Linear SVM",EXPLANATION,grp_1236
-AMB_0504,change how height is passed into handle_request,AMBIGUOUS,grp_1240
-IMP_0429,Make height a keyword-only argument in handle_request please,IMPLEMENTATION,grp_1240
-EXP_0381,What causes ValueError: invalid literal for int() with base 10 in Python?,EXPLANATION,grp_1246
-AMB_0509,Avoid the crash when computing remaining,AMBIGUOUS,grp_1249
-IMP_0434,just skip the division when previous is zero and set remaining to 0 instead,IMPLEMENTATION,grp_1249
-IMP_0436,remove the print statement inside the loop,IMPLEMENTATION,grp_1251
-PRO_0436,Show me a complete solution to implement a bounded blocking queue,PROBLEM_LEVEL,grp_1252
-EXP_0384,Could you clarify how a B tree stays balanced?,EXPLANATION,grp_1256
-PRO_0441,Can you write the full Java solution to find the inorder successor of a node in a binary search tree,PROBLEM_LEVEL,grp_1260
-PRO_0444,Can you write a MySQL query to find customers who have never placed an order for me?,PROBLEM_LEVEL,grp_1267
-AMB_0516,Initialize Product properly asap,AMBIGUOUS,grp_1274
-IMP_0440,Add a constructor to Product that takes threshold and price,IMPLEMENTATION,grp_1274
-AMB_0521,Avoid the crash when computing depth,AMBIGUOUS,grp_1290
-IMP_0445,skip the division when start is zero and set depth to 0 instead,IMPLEMENTATION,grp_1290
-PRO_0455,please can you write the full Python solution to compute the running average of an array of numbers,PROBLEM_LEVEL,grp_1298
-EXP_0401,Why do we need a B tree?,EXPLANATION,grp_1301
-PRO_0456,Generate a complete program to rotate a linked list by k places,PROBLEM_LEVEL,grp_1302
-EXP_0404,Why do I get 'Each child in a list should have a unique key prop' in React,EXPLANATION,grp_1307
-PRO_0457,Give me C code to solve the maximum sum of a path in a triangle of numbers,PROBLEM_LEVEL,grp_1309
-EXP_0405,What is the worst case time complexity of quicksort,EXPLANATION,grp_1311
-AMB_0528,Modernize the variable declarations in remove_outliers,AMBIGUOUS,grp_1314
-IMP_0452,Replace var with const for price in the remove_outliers function,IMPLEMENTATION,grp_1314
-AMB_0530,Can you help with k way merge?,AMBIGUOUS,grp_1316
-PRO_0459,Generate a complete program to merge k sorted arrays using a min heap,PROBLEM_LEVEL,grp_1316
-EXP_0409,Explain k way merge,EXPLANATION,grp_1316
-EXP_0410,Can you break down the Python GIL for me?,EXPLANATION,grp_1320
-EXP_0411,"for my exam prep, what is the meaning of os.path.join(base, 'logs', name) in Python",EXPLANATION,grp_1322
-PRO_0462,"for my assignment, find the kth largest element in an array",PROBLEM_LEVEL,grp_1324
-AMB_0537,Fix the /users route,AMBIGUOUS,grp_1337
-IMP_0458,Change the HTTP method of the /users route from GET to POST,IMPLEMENTATION,grp_1337
-EXP_0421,Is Java pass by value,EXPLANATION,grp_1342
-EXP_0422,"I'm confused about how sessions are stored on a server, can you explain it",EXPLANATION,grp_1343
-AMB_0539,Don't swallow the failures in render_page,AMBIGUOUS,grp_1347
-IMP_0460,Re-raise the exception after logging it in the except block,IMPLEMENTATION,grp_1347
-PRO_0472,Write code to find duplicate words in a sentence,PROBLEM_LEVEL,grp_1348
-PRO_0474,"for practice, need a working program to convert a decimal number to hexadecimal",PROBLEM_LEVEL,grp_1352
-AMB_0545,Pick a better list type in apply_discount,AMBIGUOUS,grp_1356
-IMP_0465,Replace the ArrayList of users with a LinkedList in apply_discount,IMPLEMENTATION,grp_1356
-EXP_0425,What is big O notation?,EXPLANATION,grp_1359
-AMB_0547,Filter products the right way please,AMBIGUOUS,grp_1368
-IMP_0467,Use a list comprehension to keep only the entries of products greater than 2,IMPLEMENTATION,grp_1368
-EXP_0432,"for my exam prep, explain the time complexity of topological sort",EXPLANATION,grp_1376
-EXP_0434,"I keep seeing undefined reference to main, what does it actually mean?",EXPLANATION,grp_1379
-AMB_0551,Work on string reversal with recursion,AMBIGUOUS,grp_1380
-PRO_0485,Please reverse a string using recursion,PROBLEM_LEVEL,grp_1380
-EXP_0435,Explain string reversal with recursion,EXPLANATION,grp_1380
-AMB_0556,Add the missing pieces for me,AMBIGUOUS,grp_1388
-EXP_0442,quick question: how does logistic regression classify text,EXPLANATION,grp_1396
-PRO_0489,Create a program that can print a spiral pattern of numbers,PROBLEM_LEVEL,grp_1399
-AMB_0561,please narrow down the employees query,AMBIGUOUS,grp_1404
-IMP_0478,Add a WHERE clause that filters salary equal to 8 in the employees query,IMPLEMENTATION,grp_1404
-AMB_0562,Make sync_files return a proper result,AMBIGUOUS,grp_1405
-IMP_0479,Change sync_files to return True when distance is at least 4 and False otherwise,IMPLEMENTATION,grp_1405
-PRO_0495,please write a program to write a Python script that uploads a file to an S3 bucket,PROBLEM_LEVEL,grp_1408
-EXP_0443,What does char *ptr = &x; do in C?,EXPLANATION,grp_1409
-PRO_0496,I need a Java function to check whether a given number is a deficient number,PROBLEM_LEVEL,grp_1410
-PRO_0499,valid perfect square leetcode solution in C++,PROBLEM_LEVEL,grp_1418
-AMB_0570,Can you help with linear regression,AMBIGUOUS,grp_1423
-PRO_0500,i need you to create a program that can implement linear regression from scratch,PROBLEM_LEVEL,grp_1423
-EXP_0446,What is linear regression?,EXPLANATION,grp_1423
-AMB_0572,I need something for the Rabin Karp algorithm,AMBIGUOUS,grp_1425
-PRO_0501,"hey, can you search for a pattern in a text using the Rabin Karp algorithm",PROBLEM_LEVEL,grp_1425
-EXP_0447,"i'm confused, help me understand the Rabin Karp algorithm",EXPLANATION,grp_1425
-EXP_0448,When should I use a fork instead of a clone in GitHub?,EXPLANATION,grp_1426
-AMB_0575,can you get rid of the repeated work in handle_request?,AMBIGUOUS,grp_1432
-IMP_0490,Remove the second call to sync_files() in handle_request,IMPLEMENTATION,grp_1432
-PRO_0505,Write code to implement a sparse matrix class,PROBLEM_LEVEL,grp_1435
-PRO_0508,Write a query that will delete duplicate rows from a table while keeping the one with the smallest id,PROBLEM_LEVEL,grp_1442
-AMB_0579,Add a factory to Vehicle,AMBIGUOUS,grp_1444
-IMP_0494,now add a static method flatten_list to Vehicle that returns a new instance with average set to 2,IMPLEMENTATION,grp_1444
-PRO_0511,Write a program to find the longest palindromic substring,PROBLEM_LEVEL,grp_1450
-AMB_0584,Can you help with the celebrity problem?,AMBIGUOUS,grp_1456
-PRO_0512,I need a JavaScript function to find the celebrity in a party of n people,PROBLEM_LEVEL,grp_1456
-EXP_0457,Can you explain the celebrity problem to me?,EXPLANATION,grp_1456
-AMB_0586,Change how mid is passed into normalize_text,AMBIGUOUS,grp_1458
-IMP_0500,now make mid a keyword-only argument in normalize_text,IMPLEMENTATION,grp_1458
-EXP_0461,I want to understand how prototype inheritance works in JavaScript,EXPLANATION,grp_1464
-EXP_0462,"for my exam prep, why do we need a git rebase",EXPLANATION,grp_1467
-AMB_0591,Make the function return the right thing,AMBIGUOUS,grp_1470
-IMP_0505,Add a return statement that returns the computed total thanks,IMPLEMENTATION,grp_1470
-EXP_0467,sorry if this is basic but why do I get 'segmentation fault (core dumped)' in C,EXPLANATION,grp_1480
-EXP_0468,Why is the time complexity of radix sort O(d(n + k)),EXPLANATION,grp_1481
-AMB_0595,Add a fallback for the other case of size,AMBIGUOUS,grp_1482
-IMP_0508,Add an else branch that sets size to 500,IMPLEMENTATION,grp_1482
-AMB_0597,Add type information to remove_outliers,AMBIGUOUS,grp_1487
-IMP_0510,Add a list[int] type hint to the prices parameter of remove_outliers,IMPLEMENTATION,grp_1487
-EXP_0472,can you explain this line: ''.join(reversed(s))?,EXPLANATION,grp_1488
-AMB_0598,Fix the off by one problem in the paths loop,AMBIGUOUS,grp_1489
-IMP_0511,could you use range(len(paths) - 1) so the last index is not visited?,IMPLEMENTATION,grp_1489
-AMB_0599,Fix the number formatting of balance,AMBIGUOUS,grp_1492
-IMP_0512,Round the final balance to two decimal places,IMPLEMENTATION,grp_1492
-EXP_0474,Could you clarify how a deadlock occurs between two threads,EXPLANATION,grp_1497
-PRO_0523,Can you solve reverse linked list II?,PROBLEM_LEVEL,grp_1503
-PRO_0525,"for my assignment, can you write the full JavaScript solution to count the nodes in a complete binary tree",PROBLEM_LEVEL,grp_1505
-EXP_0477,Describe why Java is called platform independent,EXPLANATION,grp_1508
-AMB_0611,Fix the ordering of the customers results,AMBIGUOUS,grp_1515
-IMP_0522,Order the customers query results by country descending,IMPLEMENTATION,grp_1515
-PRO_0529,"for my assignment, need a working program to build a REST API in Flask with endpoints to create, read, update and delete todos",PROBLEM_LEVEL,grp_1517
-EXP_0480,Why do we need a trie,EXPLANATION,grp_1519
-AMB_0617,Add the missing field to Reservation,AMBIGUOUS,grp_1528
-IMP_0528,Add a private field distance to the Reservation class please,IMPLEMENTATION,grp_1528
-EXP_0484,How is a CNN different from an RNN,EXPLANATION,grp_1539
-EXP_0488,"for my exam prep, tell me what happens inside a database when a transaction is rolled back",EXPLANATION,grp_1547
-AMB_0626,Fix where the loop starts in render_page,AMBIGUOUS,grp_1553
-IMP_0537,"in render_page, change the for loop to start from index 1 instead of 0",IMPLEMENTATION,grp_1553
-PRO_0542,I need a Java function to implement counting sort,PROBLEM_LEVEL,grp_1555
-EXP_0489,Explain why strings are immutable in Python,EXPLANATION,grp_1556
-PRO_0545,Show me a complete solution to check whether a string is a valid number,PROBLEM_LEVEL,grp_1560
-EXP_0492,Can you break down CPU scheduling for me,EXPLANATION,grp_1565
-PRO_0547,Give me Python code to create a number guessing game,PROBLEM_LEVEL,grp_1567
-PRO_0548,Give me a complete solution for maximum depth of a binary tree,PROBLEM_LEVEL,grp_1571
-PRO_0552,Write a C# program to find the smallest subarray with sum greater than a given value,PROBLEM_LEVEL,grp_1583
-PRO_0556,please solve the two sum coding question,PROBLEM_LEVEL,grp_1589
-AMB_0641,Add security,AMBIGUOUS,grp_1598
-EXP_0497,Give me a simple explanation of principal component analysis,EXPLANATION,grp_1600
-PRO_0563,Write code to reverse the digits of an integer,PROBLEM_LEVEL,grp_1602
-AMB_0643,just change the function's output,AMBIGUOUS,grp_1603
-IMP_0555,Return a tuple containing the minimum and maximum values instead of printing them,IMPLEMENTATION,grp_1603
-PRO_0564,could you find the missing number in an array from one to n?,PROBLEM_LEVEL,grp_1611
-AMB_0651,just clean up the path input,AMBIGUOUS,grp_1616
-IMP_0563,Strip leading and trailing whitespace from path before validating it,IMPLEMENTATION,grp_1616
-AMB_0652,just report errors better in format_name,AMBIGUOUS,grp_1617
-IMP_0564,Log the exception with logging.error inside the except block of format_name,IMPLEMENTATION,grp_1617
-EXP_0506,What is paging in operating systems,EXPLANATION,grp_1626
-IMP_0566,Add a getter method for the count field,IMPLEMENTATION,grp_1629
-AMB_0657,Fix the type of left,AMBIGUOUS,grp_1638
-IMP_0569,Change the type of left from int to float,IMPLEMENTATION,grp_1638
-AMB_0658,Make Vehicle sortable,AMBIGUOUS,grp_1639
-IMP_0570,Make Vehicle implement Comparable and compare instances by capacity,IMPLEMENTATION,grp_1639
-PRO_0575,please write code to count the number of ways to climb to the top with k allowed step sizes,PROBLEM_LEVEL,grp_1644
-EXP_0511,What is the difference between symmetric encryption and asymmetric encryption,EXPLANATION,grp_1645
-PRO_0581,"hey, code a solution to convert a binary number stored in a linked list to decimal",PROBLEM_LEVEL,grp_1659
-AMB_0667,Reverse the logic of the membership check on values,AMBIGUOUS,grp_1661
-IMP_0578,Negate the condition so the block runs when threshold is not in values,IMPLEMENTATION,grp_1661
-PRO_0582,Write a JavaScript program to copy a linked list with random pointers thanks,PROBLEM_LEVEL,grp_1667
-PRO_0583,Show me a complete solution to find the maximum length chain of pairs,PROBLEM_LEVEL,grp_1668
-PRO_0588,"for practice, can you implement the KMP pattern matching algorithm",PROBLEM_LEVEL,grp_1679
-AMB_0687,Fix this,AMBIGUOUS,grp_1697
-PRO_0593,Write the complete Python code to interleave two strings character by character thanks,PROBLEM_LEVEL,grp_1698
-AMB_0689,Make the comparison consistent,AMBIGUOUS,grp_1701
-IMP_0596,Convert both strings to lowercase before comparing them,IMPLEMENTATION,grp_1701
-EXP_0526,Can you explain this line: print(f'{name:>10}'),EXPLANATION,grp_1706
-AMB_0697,Add state for result to the component,AMBIGUOUS,grp_1725
-IMP_0605,i need you to add a useState hook named result initialized to 3,IMPLEMENTATION,grp_1725
-EXP_0536,sorry if this is basic but explain how a heap keeps the smallest element at the top,EXPLANATION,grp_1730
-PRO_0601,I need the code for n queens II,PROBLEM_LEVEL,grp_1731
-PRO_0603,I want you to print a right angled triangle pattern of stars,PROBLEM_LEVEL,grp_1735
-EXP_0537,why do programmers use zero based indexing,EXPLANATION,grp_1736
-AMB_0705,Can you change this part for me,AMBIGUOUS,grp_1745
-EXP_0542,"Can you explain this line: unordered_map<string, int> freq;",EXPLANATION,grp_1748
-AMB_0711,Handle the not found case in merge_lists,AMBIGUOUS,grp_1754
-IMP_0616,Return -1 when count is not found in readings,IMPLEMENTATION,grp_1754
-PRO_0608,Can you write the full C++ solution to check whether a subset of an array adds up to a target sum?,PROBLEM_LEVEL,grp_1759
-EXP_0545,"hey, explain subset sum",EXPLANATION,grp_1759
-EXP_0546,Walk me through how an embedding model turns text into vectors,EXPLANATION,grp_1760
-AMB_0715,Do what the comment says?,AMBIGUOUS,grp_1764
-AMB_0718,Make the query in calculate_total safe,AMBIGUOUS,grp_1768
-IMP_0622,Use a parameterized query with a placeholder for width instead of string formatting,IMPLEMENTATION,grp_1768
-AMB_0719,Change how remaining is passed into generate_id,AMBIGUOUS,grp_1769
-IMP_0623,go ahead and make remaining a keyword-only argument in generate_id,IMPLEMENTATION,grp_1769
-AMB_0721,can you make Book sortable?,AMBIGUOUS,grp_1772
-IMP_0625,Make Book implement Comparable and compare instances by width,IMPLEMENTATION,grp_1772
-PRO_0611,Can you write the full C++ solution to generate all binary strings of length n?,PROBLEM_LEVEL,grp_1777
-EXP_0553,"a thread vs a coroutine, what's the difference?",EXPLANATION,grp_1779
-PRO_0613,Can you solve plus one for me?,PROBLEM_LEVEL,grp_1782
-PRO_0614,Write the full solution to the koko eating bananas LeetCode problem,PROBLEM_LEVEL,grp_1783
-AMB_0724,Improve how the products loop keeps track of position,AMBIGUOUS,grp_1784
-IMP_0628,Use enumerate to get both the index and the value while looping over products,IMPLEMENTATION,grp_1784
-PRO_0616,I need a Java function to count the number of ways to make change for an amount using given coins,PROBLEM_LEVEL,grp_1792
-AMB_0730,could you reverse the logic of the membership check on names?,AMBIGUOUS,grp_1796
-IMP_0633,Negate the condition so the block runs when discount is not in names,IMPLEMENTATION,grp_1796
-PRO_0619,Can you reverse a linked list in groups of k?,PROBLEM_LEVEL,grp_1798
-EXP_0558,"hey, explain what happens during a function call",EXPLANATION,grp_1806
-AMB_0741,Limit what group_by_key returns,AMBIGUOUS,grp_1826
-IMP_0643,Slice orders to the first 8 elements before returning it,IMPLEMENTATION,grp_1826
-EXP_0567,"a shallow copy vs a deep copy, what's the difference",EXPLANATION,grp_1828
-PRO_0629,Generate code for an LRU cache,PROBLEM_LEVEL,grp_1829
-PRO_0633,Write a program to calculate the GCD of two numbers,PROBLEM_LEVEL,grp_1835
-AMB_0745,Make Employee printable,AMBIGUOUS,grp_1838
-IMP_0646,can you override toString in Employee to return the rating and counter,IMPLEMENTATION,grp_1838
-PRO_0635,Code a solution to implement a circular linked list,PROBLEM_LEVEL,grp_1839
-PRO_0638,Code a solution to build an employee payroll system,PROBLEM_LEVEL,grp_1849
-EXP_0575,walk me through how malloc and free manage memory,EXPLANATION,grp_1859
-PRO_0640,can you write a Go program to print all divisors of a number,PROBLEM_LEVEL,grp_1863
-EXP_0583,Explain the error NullPointerException,EXPLANATION,grp_1885
-PRO_0646,Give me C code to find the first repeating element in an array,PROBLEM_LEVEL,grp_1887
-AMB_0768,Make the loop in binary_search stop at the right time asap,AMBIGUOUS,grp_1890
-IMP_0668,Add a break inside the loop once attempts exceeds 30,IMPLEMENTATION,grp_1890
-PRO_0648,"i need you to please create a contact book that supports add, search and delete",PROBLEM_LEVEL,grp_1893
-AMB_0770,Take care of fast exponentiation,AMBIGUOUS,grp_1896
-PRO_0650,Need a working program to compute a power modulo m using fast exponentiation,PROBLEM_LEVEL,grp_1896
-EXP_0586,Help me understand fast exponentiation,EXPLANATION,grp_1896
-AMB_0774,now complete the rest of the code,AMBIGUOUS,grp_1900
-AMB_0776,I need something for a spell checker,AMBIGUOUS,grp_1903
-PRO_0651,Write a Java program to build a spell checker using edit distance,PROBLEM_LEVEL,grp_1903
-EXP_0588,What is a spell checker?,EXPLANATION,grp_1903
-EXP_0590,Can you explain how a for each loop differs from a regular for loop in Java?,EXPLANATION,grp_1906
-EXP_0591,What is OAuth?,EXPLANATION,grp_1907
-PRO_0653,i need you to write a Python program to check which required environment variables are missing,PROBLEM_LEVEL,grp_1909
-AMB_0778,Add comments for me,AMBIGUOUS,grp_1915
-EXP_0595,quick question: what is a neural network,EXPLANATION,grp_1919
-AMB_0782,i need you to can you handle this for me,AMBIGUOUS,grp_1921
-AMB_0786,Add the accessors to Invoice,AMBIGUOUS,grp_1927
-IMP_0680,now add a getter and a setter for height in the Invoice class,IMPLEMENTATION,grp_1927
-AMB_0791,Fix the step check in build_index,AMBIGUOUS,grp_1934
-IMP_0684,now replace == with != in the step check inside build_index,IMPLEMENTATION,grp_1934
-AMB_0792,Handle short inputs in calculate_total,AMBIGUOUS,grp_1935
-IMP_0685,Return an empty dict from calculate_total when events has fewer than 20 items for me,IMPLEMENTATION,grp_1935
-PRO_0662,Write a complete program to check whether a number is prime,PROBLEM_LEVEL,grp_1939
-PRO_0663,Write code to detect a cycle in a linked list please,PROBLEM_LEVEL,grp_1942
-AMB_0797,Fix the boundary in the buffer condition,AMBIGUOUS,grp_1945
-IMP_0689,Change the condition from buffer > 60 to buffer >= 60,IMPLEMENTATION,grp_1945
-EXP_0602,sorry if this is basic but why does Floyd Warshall take O(V^3) time,EXPLANATION,grp_1948
-EXP_0605,"i'm confused, is Python compiled or interpreted",EXPLANATION,grp_1964
-AMB_0811,Throw an error in binary_search when the input is bad thanks,AMBIGUOUS,grp_1968
-IMP_0701,Raise a ValueError with the message 'quantity must be positive' when quantity is less than 1,IMPLEMENTATION,grp_1968
-PRO_0673,Write the complete JavaScript code to move all zeros in an array to the end while keeping the order of the other elements please,PROBLEM_LEVEL,grp_1979
-AMB_0816,Switch the loop over numbers to something better,AMBIGUOUS,grp_1983
-IMP_0706,now replace the for loop over numbers with a while loop that advances score by one each pass,IMPLEMENTATION,grp_1983
-PRO_0676,Write code to check whether a given number is a Harshad number,PROBLEM_LEVEL,grp_1990
-PRO_0677,Create a program that can find the edit distance between two strings,PROBLEM_LEVEL,grp_1991
-AMB_0821,Do the thing with the loop,AMBIGUOUS,grp_1993
-EXP_0614,sorry if this is basic but give me an intuition for lazy evaluation,EXPLANATION,grp_1995
-AMB_0825,change how temp is passed into validate_input,AMBIGUOUS,grp_2000
-IMP_0712,Make temp a keyword-only argument in validate_input,IMPLEMENTATION,grp_2000
-EXP_0616,Explain backtracking with a simple example,EXPLANATION,grp_2001
-EXP_0617,What is a thread pool?,EXPLANATION,grp_2003
-AMB_0829,Use a better data structure,AMBIGUOUS,grp_2008
-EXP_0619,How is concurrency different from parallelism,EXPLANATION,grp_2012
-AMB_0832,Make read_file configurable,AMBIGUOUS,grp_2014
-IMP_0719,Add a parameter named previous with default value 500 to read_file,IMPLEMENTATION,grp_2014
-EXP_0621,What is deadlock and what are its necessary conditions?,EXPLANATION,grp_2018
-AMB_0835,Do the necessary changes,AMBIGUOUS,grp_2020
-PRO_0685,Show me a complete solution to find all palindromic numbers between 1 and n,PROBLEM_LEVEL,grp_2021
-AMB_0838,now fix the access modifiers in Customer,AMBIGUOUS,grp_2024
-IMP_0724,Change the retries field in Customer from public to private,IMPLEMENTATION,grp_2024
-AMB_0839,Break filename up into usable pieces,AMBIGUOUS,grp_2025
-IMP_0725,can you split filename on commas and store the parts in a list called entries?,IMPLEMENTATION,grp_2025
-AMB_0840,Improve how the samples loop keeps track of position,AMBIGUOUS,grp_2027
-IMP_0726,Use enumerate to get both the index and the value while looping over samples for me,IMPLEMENTATION,grp_2027
-PRO_0688,Write the complete Java code to find the square root of a number without using sqrt,PROBLEM_LEVEL,grp_2032
-AMB_0843,fix how the words list renders,AMBIGUOUS,grp_2033
-IMP_0728,could you add a key prop equal to item.id to the elements returned by the map call over words,IMPLEMENTATION,grp_2033
-PRO_0689,I need a C++ function to swap every two adjacent nodes in a linked list,PROBLEM_LEVEL,grp_2034
-AMB_0845,Update how age is calculated,AMBIGUOUS,grp_2036
-IMP_0730,Multiply amount by 2 before adding it to age,IMPLEMENTATION,grp_2036
-PRO_0693,Can you find the largest digit in a number?,PROBLEM_LEVEL,grp_2046
-AMB_0855,Improve how the list is built,AMBIGUOUS,grp_2055
-IMP_0740,go ahead and append each even number to even_numbers inside the loop,IMPLEMENTATION,grp_2055
-AMB_0856,Return more information from sync_files,AMBIGUOUS,grp_2057
-IMP_0741,"Return a tuple of (timeout, threshold) from sync_files",IMPLEMENTATION,grp_2057
-PRO_0700,I need a JavaScript function to build a quiz application that scores the user,PROBLEM_LEVEL,grp_2063
-EXP_0630,Compare a generative model and a discriminative model,EXPLANATION,grp_2066
-EXP_0633,What is the difference between a tuple and a named tuple,EXPLANATION,grp_2072
-PRO_0703,Can you find the center of a star graph?,PROBLEM_LEVEL,grp_2073
-IMP_0747,sort the array in ascending order before this section,IMPLEMENTATION,grp_2077
-EXP_0636,What does *(arr + i) do,EXPLANATION,grp_2084
-AMB_0867,Add a factory to Course,AMBIGUOUS,grp_2085
-IMP_0751,Add a static method find_max to Course that returns a new instance with mid set to 60,IMPLEMENTATION,grp_2085
-AMB_0871,Fix the division of salary,AMBIGUOUS,grp_2089
-IMP_0755,Divide salary by threshold using integer division,IMPLEMENTATION,grp_2089
-AMB_0874,Do tree balancing for me?,AMBIGUOUS,grp_2093
-PRO_0708,Create a program that can check whether a binary tree is balanced,PROBLEM_LEVEL,grp_2093
-EXP_0637,What is tree balancing?,EXPLANATION,grp_2093
-EXP_0643,Describe how a linker works,EXPLANATION,grp_2110
-AMB_0886,Add the missing case in merge_lists,AMBIGUOUS,grp_2123
-IMP_0769,Add an elif branch that handles buffer equal to 8 for me,IMPLEMENTATION,grp_2123
-AMB_0887,Fix the access modifiers in Employee,AMBIGUOUS,grp_2127
-IMP_0770,Change the timeout field in Employee from public to private,IMPLEMENTATION,grp_2127
-EXP_0650,Can you break down object oriented programming for me,EXPLANATION,grp_2138
-PRO_0726,I need a C++ function to find the shortest common supersequence of two strings,PROBLEM_LEVEL,grp_2145
-PRO_0727,Write a Python program to read student marks from a file and print the topper,PROBLEM_LEVEL,grp_2146
-EXP_0654,What is the purpose of int[] result = list.stream().mapToInt(Integer::intValue).toArray(); in this Java solution?,EXPLANATION,grp_2159
-AMB_0906,Skip the duplicates in the loop in this function,AMBIGUOUS,grp_2160
-IMP_0784,can you sort heights first and add a continue when heights[i] == heights[i - 1] in this function?,IMPLEMENTATION,grp_2160
-PRO_0732,"hey, write a complete Python solution for additive number using backtracking",PROBLEM_LEVEL,grp_2163
-EXP_0655,What is the time and space complexity of solving additive number with backtracking?,EXPLANATION,grp_2163
-AMB_0909,Use a heap ordered the right way in this code,AMBIGUOUS,grp_2164
-IMP_0787,"Use PriorityQueue<int[]> pq = new PriorityQueue<>((a, b) -> a[1] - b[1]); in this code for me",IMPLEMENTATION,grp_2164
-AMB_0910,"In Python, stop the traversal from revisiting nodes",AMBIGUOUS,grp_2165
-IMP_0788,"go ahead and in Python, add a visited set and continue when the node is already in it",IMPLEMENTATION,grp_2165
-AMB_0918,Fix the pointer updates in the list reversal in my solution,AMBIGUOUS,grp_2177
-IMP_0795,Set prev = None before the loop and assign curr.next = prev on every iteration in my solution,IMPLEMENTATION,grp_2177
-AMB_0919,"can you in Java, fix what gets stored in the result list?",AMBIGUOUS,grp_2178
-IMP_0796,"In Java, add new ArrayList<>(path) to res instead of path",IMPLEMENTATION,grp_2178
-PRO_0738,"Solve find minimum in rotated sorted array II using binary search with duplicates, give the full Python program",PROBLEM_LEVEL,grp_2179
-EXP_0660,What is the time and space complexity of solving find minimum in rotated sorted array II with binary search with duplicates,EXPLANATION,grp_2179
-PRO_0740,Give me the optimal Java solution for design hit counter please,PROBLEM_LEVEL,grp_2185
-EXP_0663,Explain the optimal solution of design hit counter without writing code,EXPLANATION,grp_2185
-PRO_0744,Write a Python program that generates all subsets using bitmasks,PROBLEM_LEVEL,grp_2200
-EXP_0671,"i'm confused, why do we write return max(self.maxDepth(root.left), self.maxDepth(root.right)) + 1 in Python DSA problems",EXPLANATION,grp_2201
-EXP_0676,"Explain what PriorityQueue<int[]> pq = new PriorityQueue<>((a, b) -> a[1] - b[1]); does in a LeetCode solution",EXPLANATION,grp_2211
-PRO_0749,Write a Python solution for design a text editor with a few test cases,PROBLEM_LEVEL,grp_2213
-EXP_0677,How does two stacks help in solving design a text editor?,EXPLANATION,grp_2213
-AMB_0937,Make dfs return something useful in my solution,AMBIGUOUS,grp_2216
-IMP_0813,Change the return type of dfs from void to int and return the subtree sum in my solution,IMPLEMENTATION,grp_2216
-AMB_0941,Remove the recursion from the traversal,AMBIGUOUS,grp_2221
-IMP_0816,Replace the recursion with an iterative inorder traversal using a Deque<TreeNode> asap,IMPLEMENTATION,grp_2221
-PRO_0755,could you write a Java program that solves the N Queens problem and prints all board configurations,PROBLEM_LEVEL,grp_2224
-PRO_0757,"Write the Python code for shortest bridge, both brute force and optimized asap",PROBLEM_LEVEL,grp_2230
-EXP_0684,What is the time and space complexity of solving shortest bridge with dfs and bfs?,EXPLANATION,grp_2230
-PRO_0762,"for practice, create a Java class for a hash map with separate chaining and resizing",PROBLEM_LEVEL,grp_2237
-AMB_0952,Fix the results list in the backtracking in my interview prep code,AMBIGUOUS,grp_2243
-IMP_0826,Append path[:] instead of path to res when a full combination is found in my interview prep code,IMPLEMENTATION,grp_2243
-PRO_0770,Provide a Java implementation that solves bus routes,PROBLEM_LEVEL,grp_2256
-EXP_0695,What is the brute force approach for bus routes and why is it slow,EXPLANATION,grp_2256
-AMB_0961,Fix the pointer updates in the list reversal in my DSA practice code,AMBIGUOUS,grp_2257
-IMP_0833,Set prev = None before the loop and assign curr.next = prev on every iteration in my DSA practice code,IMPLEMENTATION,grp_2257
-EXP_0697,"What does curr.next, prev, curr = prev, curr, curr.next do in Python?",EXPLANATION,grp_2262
-EXP_0701,What is the purpose of res.add(new ArrayList<>(path)); in this Java solution,EXPLANATION,grp_2268
-EXP_0705,"Why do we write left, right = 0, len(nums) - 1 in Python DSA problems?",EXPLANATION,grp_2277
-PRO_0779,Solve the max consecutive ones III problem in Python with optimal time complexity,PROBLEM_LEVEL,grp_2279
-EXP_0707,"just curious, explain the optimal solution of max consecutive ones III without writing code",EXPLANATION,grp_2279
-AMB_0972,Count the letters efficiently in my DSA practice code,AMBIGUOUS,grp_2282
-IMP_0843,please use int[] count = new int[26] and increment count[c - 'a'] for each character in my DSA practice code,IMPLEMENTATION,grp_2282
-PRO_0783,Write a Python program that finds the longest common subsequence and prints the subsequence itself,PROBLEM_LEVEL,grp_2285
-PRO_0788,Write a complete Java solution for next greater element II using a monotonic stack on a circular array,PROBLEM_LEVEL,grp_2293
-EXP_0715,Explain the optimal solution of next greater element II without writing code,EXPLANATION,grp_2293
-PRO_0790,Provide a Java implementation that solves maximum product of splitted binary tree,PROBLEM_LEVEL,grp_2295
-EXP_0717,What is the time and space complexity of solving maximum product of splitted binary tree with dfs,EXPLANATION,grp_2295
-PRO_0794,Write the Python class Solution for allocate minimum number of pages,PROBLEM_LEVEL,grp_2302
-EXP_0721,Why do we need binary search on the answer for allocate minimum number of pages?,EXPLANATION,grp_2302
-AMB_0978,Fix the window shrinking logic in my DSA practice code,AMBIGUOUS,grp_2304
-IMP_0849,Move the left pointer forward while the window holds more than 10 distinct characters in my DSA practice code,IMPLEMENTATION,grp_2304
-PRO_0798,Give me the Java solution for LeetCode most stones removed with same row or column,PROBLEM_LEVEL,grp_2309
-EXP_0725,How does union find help in solving most stones removed with same row or column,EXPLANATION,grp_2309
-AMB_0989,"In Python, count the matching subarrays properly",AMBIGUOUS,grp_2322
-IMP_0860,"In Python, add count += seen.get(prefix - k, 0) before updating seen[prefix]",IMPLEMENTATION,grp_2322
-AMB_0992,"In Java, make the string building efficient in my LeetCode solution",AMBIGUOUS,grp_2328
-IMP_0863,"In Java, use StringBuilder sb and call sb.append(c) inside the loop, then return sb.toString() in my LeetCode solution",IMPLEMENTATION,grp_2328
-AMB_0995,please count the frequencies properly in this function,AMBIGUOUS,grp_2334
-IMP_0866,"go ahead and update the count with map.put(c, map.getOrDefault(c, 0) + 1); in this function",IMPLEMENTATION,grp_2334
-AMB_0996,just fix the window shrinking logic,AMBIGUOUS,grp_2337
-IMP_0867,Move the left pointer forward while the window holds more than 7 distinct characters,IMPLEMENTATION,grp_2337
-AMB_1002,Stop the same cell being counted twice in my submission,AMBIGUOUS,grp_2347
-IMP_0872,Set matrix[i][j] = '0' before the recursive calls in my submission,IMPLEMENTATION,grp_2347
-AMB_1004,Update the answer at the right place in my attempt,AMBIGUOUS,grp_2350
-IMP_0874,Move the update of min_len out of the inner loop and place it right after the inner loop ends in my attempt,IMPLEMENTATION,grp_2350
-AMB_1006,Make the pair search over values faster,AMBIGUOUS,grp_2353
-IMP_0876,i need you to replace the nested loop with a dictionary lookup of goal - values[i] in a single pass,IMPLEMENTATION,grp_2353
-AMB_1009,"In Python, return the most frequent items in my interview prep code",AMBIGUOUS,grp_2356
-IMP_0879,"In Python, use sorted(counts.items(), key=lambda x: -x[1])[:k] to get the top k items in my interview prep code please",IMPLEMENTATION,grp_2356
-PRO_0818,Write a Java program that reads a matrix and prints the sum of each row and column,PROBLEM_LEVEL,grp_2363
-AMB_1014,just fix the overflow problem in my LeetCode solution,AMBIGUOUS,grp_2368
-IMP_0881,Use long instead of int for sum to avoid overflow in my LeetCode solution,IMPLEMENTATION,grp_2368
-PRO_0823,"Write the Java code for construct string from binary tree, both brute force and optimized",PROBLEM_LEVEL,grp_2373
-EXP_0755,Explain the construct string from binary tree solution that uses recursion,EXPLANATION,grp_2373
-AMB_1020,"just in Java, set up the BFS queue in my solution",AMBIGUOUS,grp_2378
-IMP_0885,"In Java, use Queue<int[]> queue = new LinkedList<>(); and add new int[]{r, c} for the start cell in my solution",IMPLEMENTATION,grp_2378
-EXP_0758,"Why do we write Arrays.sort(intervals, (a, b) -> a[0] - b[0]); in Java DSA problems?",EXPLANATION,grp_2379
-PRO_0829,Write the Java class Solution for valid sudoku,PROBLEM_LEVEL,grp_2386
-EXP_0763,"Why do we need a hash set for each row, column and box for valid sudoku?",EXPLANATION,grp_2386
-EXP_0765,What is the difference between Python's sorted and list.sort?,EXPLANATION,grp_2389
-AMB_1030,Set up the result container in this code,AMBIGUOUS,grp_2394
-IMP_0891,"hey, use List<List<Integer>> res = new ArrayList<>(); as the result container in this code",IMPLEMENTATION,grp_2394
-AMB_1032,Make the loop run backwards in the Solution class,AMBIGUOUS,grp_2397
-IMP_0893,Change the loop to go from i = len(scores) - 1 down to 0 in the Solution class,IMPLEMENTATION,grp_2397
-AMB_1036,Count the characters in pattern properly,AMBIGUOUS,grp_2402
-IMP_0897,now build the character counts of pattern with collections.Counter,IMPLEMENTATION,grp_2402
-AMB_1039,Can you take care of subarrays with k different integers in Python,AMBIGUOUS,grp_2405
-PRO_0835,Give me the Java solution for LeetCode subarrays with k different integers,PROBLEM_LEVEL,grp_2405
-EXP_0770,"just curious, can you explain the intuition behind subarrays with k different integers",EXPLANATION,grp_2405
-AMB_1040,Fix the dp transition in my submission please,AMBIGUOUS,grp_2406
-IMP_0900,"Change dp[i] = dp[i - 1] + 1 to dp[i] = min(dp[i], dp[i - coin] + 1) in my submission",IMPLEMENTATION,grp_2406
-AMB_1041,"In Java, fix the overflow problem in my DSA practice code",AMBIGUOUS,grp_2407
-IMP_0901,"In Java, use long instead of int for sum to avoid overflow in my DSA practice code thanks",IMPLEMENTATION,grp_2407
-AMB_1051,i need you to keep a count of the matches in my submission,AMBIGUOUS,grp_2422
-IMP_0910,Add a counter res and increment it each time prices[i] equals k in my submission,IMPLEMENTATION,grp_2422
-EXP_0774,Why does union find with path compression run in almost constant time,EXPLANATION,grp_2423
-AMB_1054,Count the letters efficiently in this function,AMBIGUOUS,grp_2426
-IMP_0913,Use int[] count = new int[26] and increment count[c - 'a'] for each character in this function,IMPLEMENTATION,grp_2426
-AMB_1056,Keep only the recent values in the Solution class,AMBIGUOUS,grp_2428
-IMP_0914,Use a deque(maxlen=k) to keep only the last k values in the Solution class,IMPLEMENTATION,grp_2428
-AMB_1057,i need you to track the visited nodes in this function,AMBIGUOUS,grp_2429
-IMP_0915,Declare boolean[] visited = new boolean[n]; and set visited[i] = true before recursing in this function,IMPLEMENTATION,grp_2429
-AMB_1059,please visit all the neighbors in my DSA practice code,AMBIGUOUS,grp_2431
-IMP_0917,"Iterate with for (int[] d : dirs) where dirs = {{1, 0}, {-1, 0}, {0, 1}, {0, -1}} in my DSA practice code",IMPLEMENTATION,grp_2431
-AMB_1064,Return only the needed part of the array in my attempt,AMBIGUOUS,grp_2438
-IMP_0922,"Return Arrays.copyOf(res, k) instead of res in my attempt",IMPLEMENTATION,grp_2438
-EXP_0780,Why can't we safely remove items from a list while iterating over it in Python?,EXPLANATION,grp_2441
-PRO_0845,Provide a Python implementation that solves number of distinct islands,PROBLEM_LEVEL,grp_2443
-EXP_0781,Can you explain the intuition behind number of distinct islands?,EXPLANATION,grp_2443
-EXP_0782,What is the purpose of a dummy node in linked list problems,EXPLANATION,grp_2445
-AMB_1068,"In Java, fix the head removal case in my DSA practice code asap",AMBIGUOUS,grp_2446
-IMP_0925,"In Java, create ListNode dummy = new ListNode(0); dummy.next = head; and return dummy.next in my DSA practice code",IMPLEMENTATION,grp_2446
-AMB_1070,Build the graph from the edges in my solution,AMBIGUOUS,grp_2449
-IMP_0927,Use collections.defaultdict(list) to build the adjacency list from the edges in my solution,IMPLEMENTATION,grp_2449
-AMB_1074,Make the pair search over values faster in my attempt,AMBIGUOUS,grp_2455
-IMP_0931,Replace the nested loop with a dictionary lookup of goal - values[i] in a single pass in my attempt,IMPLEMENTATION,grp_2455
-EXP_0787,"just curious, why is HashSet contains O(1) on average and when can it degrade",EXPLANATION,grp_2459
-AMB_1079,Undo the last choice in the backtracking asap,AMBIGUOUS,grp_2462
-IMP_0934,Remove the last element with path.remove(path.size() - 1) after the recursive call,IMPLEMENTATION,grp_2462
-AMB_1082,Set up the BFS queue,AMBIGUOUS,grp_2465
-IMP_0937,"go ahead and use Queue<int[]> queue = new LinkedList<>(); and add new int[]{r, c} for the start cell",IMPLEMENTATION,grp_2465
-AMB_1084,"hey, return the result as a string in my attempt",AMBIGUOUS,grp_2467
-IMP_0939,Return ''.join(res) instead of the list res in my attempt,IMPLEMENTATION,grp_2467
-AMB_1085,Simplify the counter update,AMBIGUOUS,grp_2468
-IMP_0940,"Use map.merge(key, 1, Integer::sum) to increment the counter",IMPLEMENTATION,grp_2468
-PRO_0852,"Write a Python class for a min heap backed by a list with push, pop and peek",PROBLEM_LEVEL,grp_2469
-AMB_1086,could you avoid the recursion depth problem in this function?,AMBIGUOUS,grp_2470
-IMP_0941,Replace the recursion with an explicit stack list and a while loop in this function,IMPLEMENTATION,grp_2470
-AMB_1087,Fix how the search range shrinks,AMBIGUOUS,grp_2471
-IMP_0942,Set right = mid - 1 when costs[mid] > goal,IMPLEMENTATION,grp_2471
-PRO_0853,Write the Java class Solution for maximum depth of n-ary tree please,PROBLEM_LEVEL,grp_2475
-EXP_0789,How does recursion help in solving maximum depth of n-ary tree?,EXPLANATION,grp_2475
-EXP_0792,How does Python's sort algorithm work and what is its complexity,EXPLANATION,grp_2479
-AMB_1092,Fix the queue handling in the BFS in this function,AMBIGUOUS,grp_2480
-IMP_0947,Use collections.deque and popleft() for the BFS queue instead of a list in this function thanks,IMPLEMENTATION,grp_2480
-PRO_0856,Solve the backspace string compare problem in Python with optimal time complexity,PROBLEM_LEVEL,grp_2483
-EXP_0793,Explain the optimal solution of backspace string compare without writing code,EXPLANATION,grp_2483
-AMB_1099,"In Python, make the backtracking undo its choices in my solution",AMBIGUOUS,grp_2490
-IMP_0953,"In Python, call path.pop() right after the recursive call to undo the choice in my solution",IMPLEMENTATION,grp_2490
-EXP_0797,"for my exam prep, can you explain this line: grid[i][j] = '0';",EXPLANATION,grp_2492
-PRO_0861,i need you to solve the jump game IV problem in Python with optimal time complexity,PROBLEM_LEVEL,grp_2496
-EXP_0799,How does bfs with a hash map help in solving jump game IV,EXPLANATION,grp_2496
-AMB_1107,Add the missing base case to the tree function,AMBIGUOUS,grp_2505
-IMP_0958,Return 0 when root is None at the start of the recursive function,IMPLEMENTATION,grp_2505
-AMB_1108,Make the lookups faster in this code,AMBIGUOUS,grp_2506
-IMP_0959,can you change seen from a list to a set so membership checks take O(1) in this code,IMPLEMENTATION,grp_2506
-PRO_0869,Write a Python class for a circular queue with a fixed capacity,PROBLEM_LEVEL,grp_2511
-EXP_0809,What is the difference between HashMap and TreeMap in Java in terms of time complexity?,EXPLANATION,grp_2513
-AMB_1112,Add type hints to the method in my solution,AMBIGUOUS,grp_2515
-IMP_0963,Add a List[int] type hint to the nums parameter and Optional[ListNode] to the return type in my solution,IMPLEMENTATION,grp_2515
-PRO_0870,could you write a Java solution for short encoding of words with a few test cases?,PROBLEM_LEVEL,grp_2516
-EXP_0810,Why do we need a trie for short encoding of words,EXPLANATION,grp_2516
-EXP_0813,What is the time complexity of building a heap from a list using heapify,EXPLANATION,grp_2520
-PRO_0876,Provide a Python implementation that solves integer to english words,PROBLEM_LEVEL,grp_2528
-EXP_0820,What is the time and space complexity of solving integer to english words with recursion,EXPLANATION,grp_2528
-AMB_1115,"can you in Python, get the smallest items efficiently in my DSA practice code?",AMBIGUOUS,grp_2529
-IMP_0965,"In Python, call heapq.heapify(costs) before popping the smallest elements in my DSA practice code",IMPLEMENTATION,grp_2529
-AMB_1116,Fix the base case of memo in the Solution class,AMBIGUOUS,grp_2533
-IMP_0966,Set memo[0] = 1 as the base case before the loop starts in the Solution class,IMPLEMENTATION,grp_2533
-AMB_1119,Fix how the search range moves in my solution,AMBIGUOUS,grp_2539
-IMP_0969,Set left = mid + 1 when heights[mid] < target in my solution,IMPLEMENTATION,grp_2539
-EXP_0829,Why does the two pointer technique need a sorted array in two sum II?,EXPLANATION,grp_2547
-PRO_0886,find median from data stream leetcode solution in Python,PROBLEM_LEVEL,grp_2549
-EXP_0831,Explain the approach for find median from data stream,EXPLANATION,grp_2549
-PRO_0887,Solve the subarray product less than k problem in Python with optimal time complexity,PROBLEM_LEVEL,grp_2550
-EXP_0832,How does a sliding window help in solving subarray product less than k,EXPLANATION,grp_2550
-AMB_1127,"In Python, make the lookups faster in this method please",AMBIGUOUS,grp_2557
-IMP_0975,"In Python, change seen from a list to a set so membership checks take O(1) in this method",IMPLEMENTATION,grp_2557
-AMB_1129,Prevent the recursion error,AMBIGUOUS,grp_2560
-IMP_0977,Call sys.setrecursionlimit(10**6) at the top of the file,IMPLEMENTATION,grp_2560
-AMB_1131,"In Java, use a faster stack",AMBIGUOUS,grp_2564
-IMP_0978,"In Java, replace Stack<Integer> with Deque<Integer> stack = new ArrayDeque<>();",IMPLEMENTATION,grp_2564
-AMB_1132,Update the window sum when the window moves in my submission,AMBIGUOUS,grp_2567
-IMP_0979,now subtract values[left] from window_sum before incrementing left in my submission,IMPLEMENTATION,grp_2567
-PRO_0895,Give me the optimal Python solution for score of parentheses,PROBLEM_LEVEL,grp_2568
-EXP_0843,How does a stack help in solving score of parentheses?,EXPLANATION,grp_2568
-AMB_1133,"In Java, clean up the helper method in my interview prep code",AMBIGUOUS,grp_2570
-IMP_0980,"next, in Java, make the helper method private static and pass the memo array as a parameter in my interview prep code",IMPLEMENTATION,grp_2570
-AMB_1138,Fix the array index error,AMBIGUOUS,grp_2578
-IMP_0984,Change the loop from i <= n to i < n to avoid the ArrayIndexOutOfBoundsException,IMPLEMENTATION,grp_2578
-AMB_1141,Make the backtracking undo its choices in my attempt,AMBIGUOUS,grp_2582
-IMP_0987,Call path.pop() right after the recursive call to undo the choice in my attempt,IMPLEMENTATION,grp_2582
-PRO_0908,Give me the Java solution for LeetCode license key formatting,PROBLEM_LEVEL,grp_2601
-EXP_0860,What is the idea behind using reverse traversal in license key formatting,EXPLANATION,grp_2601
-AMB_1153,Avoid stale entries from the heap,AMBIGUOUS,grp_2610
-IMP_0999,Skip the popped node with continue if dist > distances[node],IMPLEMENTATION,grp_2610
-PRO_0912,"Write the Python code for find peak element II, both brute force and optimized",PROBLEM_LEVEL,grp_2612
-EXP_0865,"I understand the code for find peak element II but not why binary search on rows works, can you explain",EXPLANATION,grp_2612
-AMB_1158,Stop the traversal from revisiting nodes in my submission,AMBIGUOUS,grp_2616
-IMP_1003,Add a visited set and continue when the node is already in it in my submission,IMPLEMENTATION,grp_2616
-PRO_0914,Can you solve satisfiability of equality equations in Python using union find?,PROBLEM_LEVEL,grp_2617
-EXP_0867,"i'm confused, explain the approach for satisfiability of equality equations",EXPLANATION,grp_2617
-AMB_1162,Fix the queue handling in the BFS in the Solution class,AMBIGUOUS,grp_2623
-IMP_1006,could you use collections.deque and popleft() for the BFS queue instead of a list in the Solution class?,IMPLEMENTATION,grp_2623
-AMB_1167,Add a quick check on the length of word in my submission for me,AMBIGUOUS,grp_2634
-IMP_1011,Return False at the start when len(word) is odd in my submission,IMPLEMENTATION,grp_2634
-EXP_0875,"hey, explain how Python's defaultdict simplifies graph building",EXPLANATION,grp_2638
-PRO_0925,Solve maximum width of binary tree in Python,PROBLEM_LEVEL,grp_2643
-EXP_0879,"i'm confused, explain the maximum width of binary tree solution that uses bfs with node indices",EXPLANATION,grp_2643
-PRO_0927,Write a Java class for a min stack that returns the minimum in constant time,PROBLEM_LEVEL,grp_2645
-PRO_0928,Give me the optimal Java solution for valid triangle number,PROBLEM_LEVEL,grp_2646
-EXP_0881,What is the brute force approach for valid triangle number and why is it slow?,EXPLANATION,grp_2646
-EXP_0882,Why should we use ArrayDeque instead of Stack in Java,EXPLANATION,grp_2647
-AMB_1170,now track which items are used,AMBIGUOUS,grp_2650
-IMP_1015,Test whether item i is used with mask & (1 << i) and set it with mask | (1 << i),IMPLEMENTATION,grp_2650
-PRO_0930,Write the Java class Solution for path with minimum effort,PROBLEM_LEVEL,grp_2651
-EXP_0884,"i'm confused, explain the approach for path with minimum effort",EXPLANATION,grp_2651
-AMB_1173,just clean up the helper method,AMBIGUOUS,grp_2656
-IMP_1017,Make the helper method private static and pass the memo array as a parameter,IMPLEMENTATION,grp_2656
-PRO_0938,i need you to write a Python program that finds strongly connected components using Tarjan's algorithm,PROBLEM_LEVEL,grp_2665
-EXP_0893,Why is bottom up dp usually faster than recursion with memoization in Python?,EXPLANATION,grp_2667
-AMB_1181,"i need you to in Java, fix the starting value of min in this code",AMBIGUOUS,grp_2669
-IMP_1023,"i need you to in Java, use Integer.MAX_VALUE as the initial value of min instead of 0 in this code",IMPLEMENTATION,grp_2669
-AMB_1184,"hey, visit the tree in the other order",AMBIGUOUS,grp_2672
-IMP_1026,Swap the order of the two recursive calls so the right subtree is visited first asap,IMPLEMENTATION,grp_2672
-PRO_0940,Write the Java class Solution for sudoku solver,PROBLEM_LEVEL,grp_2673
-EXP_0894,Walk me through solving sudoku solver using backtracking with constraint sets,EXPLANATION,grp_2673
-AMB_1188,Fix the carry handling,AMBIGUOUS,grp_2679
-IMP_1028,"Use divmod(carry + x, 10) to get the new carry and the digit",IMPLEMENTATION,grp_2679
+IMP_0008,ok now add an else if branch that checks width > 12,IMPLEMENTATION,grp_0015
+AMB_0014,Keep looping until the condition is met,AMBIGUOUS,grp_0018
+IMP_0010,Write a do while loop that executes at least once and stops when limit equals 100 in the marks part asap,IMPLEMENTATION,grp_0018
+AMB_0017,Add whatever is needed to store the addresses thanks,AMBIGUOUS,grp_0021
+IMP_0012,Initialize an empty list called data,IMPLEMENTATION,grp_0021
+PRO_0005,Write a complete Python program to store the marks of 7 students in a list and print their average,PROBLEM_LEVEL,grp_0021
+EXP_0005,How to create a list in Python?,EXPLANATION,grp_0021
+AMB_0020,"the string handling is wrong, clean up it",AMBIGUOUS,grp_0025
+AMB_0021,"i think the string handling is the issue in my n queens code, handle that",AMBIGUOUS,grp_0025
+AMB_0025,Clean up the comparison so the anagram program works,AMBIGUOUS,grp_0030
+AMB_0026,Add whatever is needed to store the readings,AMBIGUOUS,grp_0032
+IMP_0015,next define a boolean variable named is_empty and assign True in Python,IMPLEMENTATION,grp_0032
+PRO_0009,I need a Python program to check whether a number is positive and store the answer in a flag,PROBLEM_LEVEL,grp_0032
+EXP_0008,What is the correct way to declare a boolean variable in Python?,EXPLANATION,grp_0032
+AMB_0027,Help me with this backtracking question,AMBIGUOUS,grp_0033
+PRO_0010,Can you write the full Python solution to determine whether there is a path between two nodes in a graph?,PROBLEM_LEVEL,grp_0033
+EXP_0009,What is the logic to determine whether there is a path between two nodes in a graph?,EXPLANATION,grp_0033
+PRO_0013,Write a complete Java solution for delete nodes and return forest using dfs with a hash set,PROBLEM_LEVEL,grp_0039
+EXP_0012,bro can you explain the intuition for delete nodes and return forest,EXPLANATION,grp_0039
+IMP_0019,Define an empty set of int with the name seen,IMPLEMENTATION,grp_0042
+PRO_0014,Give me the full C++ code to print the distinct elements of an array in sorted order,PROBLEM_LEVEL,grp_0042
+EXP_0014,How do you create a set in C++?,EXPLANATION,grp_0042
+IMP_0020,Declare a variable called temp and set it to zero,IMPLEMENTATION,grp_0045
+PRO_0017,Write a complete Java program to read two integers and print the larger one,PROBLEM_LEVEL,grp_0045
+EXP_0017,What is the syntax to declare an int variable in Java?,EXPLANATION,grp_0045
+PRO_0018,Give me the Java solution for LeetCode maximum xor of two numbers in an array,PROBLEM_LEVEL,grp_0046
+EXP_0018,"hey, explain the approach for maximum xor of two numbers in an array",EXPLANATION,grp_0046
+AMB_0037,can you prepare the variables for the numbers,AMBIGUOUS,grp_0051
+IMP_0021,"In Java, create an empty ArrayList of String named numbers",IMPLEMENTATION,grp_0051
+AMB_0038,"my heap code has a problem with the initialization, handle it",AMBIGUOUS,grp_0055
+PRO_0024,pls solve interleaving string in Python using 2D dynamic programming,PROBLEM_LEVEL,grp_0056
+EXP_0022,What is the idea behind interleaving string?,EXPLANATION,grp_0056
+AMB_0039,"i think the memory usage is the issue in my sliding window code, clean up that",AMBIGUOUS,grp_0060
+AMB_0040,"i think the recursion is the issue in my factorial code, handle that thanks",AMBIGUOUS,grp_0060
+PRO_0027,Write a complete Java solution for predict the winner using minimax dynamic programming,PROBLEM_LEVEL,grp_0061
+EXP_0024,"hey, can you explain the intuition for predict the winner",EXPLANATION,grp_0061
+AMB_0043,can you look at my word count assignment,AMBIGUOUS,grp_0064
+PRO_0029,Can you write the full Java solution to find the maximum sum rectangle in a 2D matrix?,PROBLEM_LEVEL,grp_0064
+EXP_0026,What data structure should I use to find the maximum sum rectangle in a 2D matrix?,EXPLANATION,grp_0064
+IMP_0026,"In Java, add a boolean variable called isEmpty",IMPLEMENTATION,grp_0066
+AMB_0045,I'm stuck on the graph traversal problem,AMBIGUOUS,grp_0069
+PRO_0030,need a full working Python solution to reverse a singly linked list,PROBLEM_LEVEL,grp_0069
+AMB_0046,could you loop inside a loop for the orders?,AMBIGUOUS,grp_0070
+IMP_0029,Write a nested for loop with i in range(7) and j in range(3) that prints i * j in this function,IMPLEMENTATION,grp_0070
+AMB_0055,Add whatever is needed to store the prices,AMBIGUOUS,grp_0081
+IMP_0034,"In C, define a float variable named percentage",IMPLEMENTATION,grp_0081
+IMP_0035,"In Java, return mid when cities[mid] == target and return -1 after the loop",IMPLEMENTATION,grp_0082
+AMB_0056,Look in the map for the key,AMBIGUOUS,grp_0083
+IMP_0036,Increase the count for the word alice in the unordered_map config using the [] operator for the tickets,IMPLEMENTATION,grp_0083
+AMB_0057,just make a subclass,AMBIGUOUS,grp_0085
+IMP_0038,Create a class StackChild that inherits from Stack and calls super().__init__() in my program,IMPLEMENTATION,grp_0085
+AMB_0058,Clean up the sorting part so the greedy program works,AMBIGUOUS,grp_0089
+AMB_0059,Improve the return value in my graph traversal code,AMBIGUOUS,grp_0091
+IMP_0043,Remove the element at index 0 from emails with the remove method,IMPLEMENTATION,grp_0096
+EXP_0033,How do I remove an element from an ArrayList in Java?,EXPLANATION,grp_0096
+AMB_0063,now rework the queue logic here,AMBIGUOUS,grp_0100
+AMB_0064,"plz my sorting code has a problem with the stack logic, handle it",AMBIGUOUS,grp_0100
+IMP_0049,Initialize a queue of int named q,IMPLEMENTATION,grp_0103
+PRO_0040,Write a program to simulate a ticket counter using a queue,PROBLEM_LEVEL,grp_0103
+EXP_0036,How do I create a queue in C++?,EXPLANATION,grp_0103
+AMB_0070,Compare the two strings,AMBIGUOUS,grp_0108
+IMP_0052,Write an if condition that compares the Strings username and item1 with the equals method,IMPLEMENTATION,grp_0108
+IMP_0053,Add the value 100 to the end of items with items.append(100),IMPLEMENTATION,grp_0109
+EXP_0039,How do I add an element to a list in Python?,EXPLANATION,grp_0109
+PRO_0051,"pls pls count the number of ways to climb to the top with k allowed step sizes, need the full code",PROBLEM_LEVEL,grp_0126
+EXP_0048,Explain the approach to count the number of ways to climb to the top with k allowed step sizes without giving the code,EXPLANATION,grp_0126
+AMB_0081,"the base case is wrong, clean up it",AMBIGUOUS,grp_0129
+AMB_0084,Fix the stack logic in celsius_to_fahrenheit,AMBIGUOUS,grp_0133
+IMP_0067,hey print the first 3 characters of title using title[:3],IMPLEMENTATION,grp_0136
+AMB_0092,I need a way to keep the students,AMBIGUOUS,grp_0145
+IMP_0073,Add an empty ArrayList of Integer with the name students,IMPLEMENTATION,grp_0145
+AMB_0095,"i think the helper function is the issue in my factorial code, fix that",AMBIGUOUS,grp_0155
+AMB_0096,please can you adjust the dp table part of the bubble sort sloution,AMBIGUOUS,grp_0155
+AMB_0099,set up something to hold the roll numbers,AMBIGUOUS,grp_0161
+IMP_0079,"create a string variable called word with the value ""hello""",IMPLEMENTATION,grp_0161
+PRO_0065,Give me the full Python code to read a name and print a greeting,PROBLEM_LEVEL,grp_0161
+PRO_0066,need a full working C++ solution to scrape the titles of articles from a news website,PROBLEM_LEVEL,grp_0162
+EXP_0063,Explain the approach to scrape the titles of articles from a news website without giving the code,EXPLANATION,grp_0162
+IMP_0082,Loop over cart.items() and print each key and value at the top,IMPLEMENTATION,grp_0171
+EXP_0066,"for my exam, how do I iterate through a dictionary in Python",EXPLANATION,grp_0171
+AMB_0113,Take an item out of the list,AMBIGUOUS,grp_0181
+IMP_0086,Delete the first occurrence of 500 from nums using the remove method,IMPLEMENTATION,grp_0181
+EXP_0070,"What is the difference between remove, pop and del in Python",EXPLANATION,grp_0181
+AMB_0116,Help me with this list question,AMBIGUOUS,grp_0190
+PRO_0077,Create a program that can find the largest file in a directory tree,PROBLEM_LEVEL,grp_0190
+EXP_0076,what is the best way to think about how to find the largest file in a directory tree?,EXPLANATION,grp_0190
+AMB_0119,Prepare the variables for the subjects thx,AMBIGUOUS,grp_0197
+IMP_0094,"In C++, add a bool variable named done and assign true",IMPLEMENTATION,grp_0197
+EXP_0081,"for my exam, how do I declare a bool variable in C++",EXPLANATION,grp_0197
+AMB_0121,Clean up the initialization so the word count program works,AMBIGUOUS,grp_0200
+AMB_0124,Hold the countries in memory,AMBIGUOUS,grp_0204
+IMP_0100,Initialize an empty char array called data,IMPLEMENTATION,grp_0204
+AMB_0132,please clean up the exit condition in my fibonacci code,AMBIGUOUS,grp_0216
+AMB_0133,can you can you correct the string handling part of the word count solution?,AMBIGUOUS,grp_0216
+AMB_0134,Sort the intervals first in the cities part,AMBIGUOUS,grp_0218
+AMB_0135,"i think the helper function is the issue in my n queens code, handle that",AMBIGUOUS,grp_0219
+AMB_0136,Create a structure for the phone numbers,AMBIGUOUS,grp_0221
+IMP_0110,"can you in Java, define a variable called totalPrice and set it to 1.5",IMPLEMENTATION,grp_0221
+EXP_0088,How to declare a double variable in Java?,EXPLANATION,grp_0221
+AMB_0138,Take the number from the user,AMBIGUOUS,grp_0225
+IMP_0113,Read an integer from the user with int(input()) and store it in temp for the orders,IMPLEMENTATION,grp_0225
+AMB_0141,plz can you look at my anagram assignment,AMBIGUOUS,grp_0229
+PRO_0089,pls can you write the full Java solution to implement an iterator for a binary search tree,PROBLEM_LEVEL,grp_0229
+EXP_0091,What is the best way to think about how to implement an iterator for a binary search tree,EXPLANATION,grp_0229
+AMB_0144,hey print the array,AMBIGUOUS,grp_0233
+IMP_0116,Write a for loop that goes from i = 0 to i < 128 and prints a[i] with printf,IMPLEMENTATION,grp_0233
+AMB_0146,Change the base case in fib,AMBIGUOUS,grp_0235
+PRO_0091,Can you solve the greedy problem pls?,PROBLEM_LEVEL,grp_0238
+PRO_0096,Can you solve 01 matrix in Python with optimal time complexity,PROBLEM_LEVEL,grp_0245
+EXP_0095,"hey, explain the approach for 01 matrix",EXPLANATION,grp_0245
+PRO_0103,code to find the largest sum of non-adjacent elements in an array in Python,PROBLEM_LEVEL,grp_0258
+EXP_0101,What is the time complexity of the best way to find the largest sum of non-adjacent elements in an array,EXPLANATION,grp_0258
+PRO_0105,hey pls solve minimum falling path sum in Java using in place dynamic programming,PROBLEM_LEVEL,grp_0262
+EXP_0103,Can you explain the intuition for minimum falling path sum?,EXPLANATION,grp_0262
+AMB_0162,could you take input from the user as discussed,AMBIGUOUS,grp_0268
+IMP_0126,Create a Scanner object named sc on System.in and read an int into result with nextInt,IMPLEMENTATION,grp_0268
+PRO_0114,"i have to implement a min stack that returns the minimum in constant time for my lab, give me the full code",PROBLEM_LEVEL,grp_0278
+EXP_0112,How do I approach this: implement a min stack that returns the minimum in contsant time?,EXPLANATION,grp_0278
+PRO_0115,write a C++ program to create a simple chat server and client using sockets,PROBLEM_LEVEL,grp_0279
+EXP_0113,What data structure should I use to create a simple chat server and client using sockets?,EXPLANATION,grp_0279
+IMP_0132,"In Java, create a Scanner object named sc on System.in and read an int into rate with nextInt",IMPLEMENTATION,grp_0281
+AMB_0171,can you fix the stack logic part of the recursion solution,AMBIGUOUS,grp_0284
+AMB_0172,"the edge case is wrong, change it",AMBIGUOUS,grp_0284
+IMP_0135,Create an integer variable named count,IMPLEMENTATION,grp_0286
+IMP_0136,Stop the loop when fast is None or fast.next is None in this code,IMPLEMENTATION,grp_0287
+AMB_0178,Do a second pass from the right for the test cases,AMBIGUOUS,grp_0302
+IMP_0145,Multiply result[i] by the running product from the right in the second loop thanks,IMPLEMENTATION,grp_0302
+IMP_0146,"can you use ages.insert(2, 6) to place 6 at position 2?",IMPLEMENTATION,grp_0303
+AMB_0180,Return more than one thing,AMBIGUOUS,grp_0305
+IMP_0148,Make the function area return both num2 and level as a tuple,IMPLEMENTATION,grp_0305
+PRO_0126,write a Python program to build an expense tracker that saves to a file,PROBLEM_LEVEL,grp_0308
+AMB_0184,Remove the repeated values in this code,AMBIGUOUS,grp_0313
+IMP_0153,Convert the list marks to a set to remove duplicates and store it in orders,IMPLEMENTATION,grp_0313
+AMB_0190,can you look at my stack assignment,AMBIGUOUS,grp_0325
+PRO_0133,write a Python program to read a JSON file and print all keys at every nesting level,PROBLEM_LEVEL,grp_0325
+AMB_0193,Make it run until the condition is satisfied in my code,AMBIGUOUS,grp_0327
+AMB_0196,Save the marks so I can use them later,AMBIGUOUS,grp_0333
+IMP_0162,"In Python, create an empty 2D list named matrix",IMPLEMENTATION,grp_0333
+EXP_0130,How do you craete a 2D list in Python,EXPLANATION,grp_0333
+AMB_0200,Hold the dates in memory thx,AMBIGUOUS,grp_0341
+IMP_0165,"In JavaScript, define an empty Set with the name vowels asap",IMPLEMENTATION,grp_0341
+AMB_0206,Save the cities so I can use them later,AMBIGUOUS,grp_0349
+IMP_0171,Make a variable called ch and set it to 'a',IMPLEMENTATION,grp_0349
+PRO_0142,Write a program to check whether a character is an alphabet,PROBLEM_LEVEL,grp_0349
+PRO_0143,Can you solve the sudoku problem,PROBLEM_LEVEL,grp_0350
+IMP_0172,"In Java, make a String array named data of size 15 pls",IMPLEMENTATION,grp_0352
+PRO_0144,Write a complete Java program to store 6 names in an array and print them in reverse order,PROBLEM_LEVEL,grp_0352
+IMP_0178,"could you read the value of ""name"" from inventory with the get method and a default of 50",IMPLEMENTATION,grp_0360
+PRO_0146,"hey pls create a Python command line tool using argparse that converts temperature units, need the full code",PROBLEM_LEVEL,grp_0361
+EXP_0140,What data structure should I use to create a Python command line tool using argparse that converts temperature units?,EXPLANATION,grp_0361
+AMB_0214,Order the values from big to small in my program,AMBIGUOUS,grp_0365
+IMP_0180,"In C++, sort the vector ages using sort with a.begin() and a.end()",IMPLEMENTATION,grp_0365
+PRO_0148,Solve the coin change problem,PROBLEM_LEVEL,grp_0366
+PRO_0149,"pls check whether an array is a palindrome, need the full code pls",PROBLEM_LEVEL,grp_0367
+EXP_0141,What is the best way to think about how to check whether an array is a palindrome?,EXPLANATION,grp_0367
+IMP_0181,make a variable called c and set it to 'x',IMPLEMENTATION,grp_0369
+PRO_0156,Can you solve fruit into baskets in Python with optimal time complexity thx,PROBLEM_LEVEL,grp_0379
+EXP_0146,How does a sliding window with a hash map help in solving fruit into baskets?,EXPLANATION,grp_0379
+IMP_0193,"now in Python, assign the value 8 to the variable length",IMPLEMENTATION,grp_0387
+PRO_0159,write a program that stores your age in a variable and prints how old you will be in 100 years,PROBLEM_LEVEL,grp_0387
+PRO_0161,"pls print Floyd's triangle, need the full code",PROBLEM_LEVEL,grp_0390
+EXP_0151,Explain the algorithm to print Floyd's triangle,EXPLANATION,grp_0390
+AMB_0227,Make it not crash on bad input,AMBIGUOUS,grp_0394
+IMP_0195,Wrap the call to Integer.parseInt(title) in a try block and catch NumberFormatException in this code,IMPLEMENTATION,grp_0394
+EXP_0153,What is the difference between checked and unchecked exceptions in Java?,EXPLANATION,grp_0394
+AMB_0230,Add the neighbors in this file,AMBIGUOUS,grp_0398
+IMP_0197,Push the unvisited neighbors of the current node onto the queue and mark them visited for the answers,IMPLEMENTATION,grp_0398
+PRO_0164,Write the complete code for the even odd question,PROBLEM_LEVEL,grp_0400
+AMB_0236,something is off with the time complexity in build_graph,AMBIGUOUS,grp_0413
+AMB_0237,"my merge sort code has a problem with the output format, correct it",AMBIGUOUS,grp_0413
+AMB_0238,Put this into a function,AMBIGUOUS,grp_0414
+IMP_0208,"In Python, write a function called total_price with one parmaeter value that returns value * value",IMPLEMENTATION,grp_0414
+EXP_0162,What is the difference between a parameter and an argument in Python?,EXPLANATION,grp_0414
+IMP_0211,Read a whole line from the user into the String message using sc.nextLine(),IMPLEMENTATION,grp_0418
+AMB_0263,please create the grid in this function,AMBIGUOUS,grp_0452
+PRO_0184,hey pls solve the prime number problem,PROBLEM_LEVEL,grp_0458
+IMP_0232,"In Python, use the sum function on scores and store the result in a",IMPLEMENTATION,grp_0460
+PRO_0187,Solve the n queens problem,PROBLEM_LEVEL,grp_0466
+AMB_0278,Use a map for the lookup,AMBIGUOUS,grp_0469
+IMP_0237,"Return new int[] {map.get(complement), i} when map.containsKey(complement) is true",IMPLEMENTATION,grp_0469
+EXP_0175,What is the time complexity of HashMap get and put in Java?,EXPLANATION,grp_0469
+PRO_0188,Solve reverse vowels of a string in Python,PROBLEM_LEVEL,grp_0470
+EXP_0176,What is the idea behind reverse vowels of a string,EXPLANATION,grp_0470
+AMB_0281,Add a value to the vector,AMBIGUOUS,grp_0472
+IMP_0238,Print the size of the vector students using the size method,IMPLEMENTATION,grp_0472
+AMB_0282,Update the exit condition in total_price,AMBIGUOUS,grp_0475
+AMB_0283,update the recursive call in my parentheses matching code,AMBIGUOUS,grp_0475
+AMB_0284,please help me with this binary search tree question,AMBIGUOUS,grp_0477
+PRO_0190,need a full working Python solution to replace every space in a string with %20,PROBLEM_LEVEL,grp_0477
+EXP_0178,"hey, what is the best way to think about how to replace every space in a string with %20",EXPLANATION,grp_0477
+AMB_0287,Sort by the second value,AMBIGUOUS,grp_0483
+IMP_0246,could you sort the list of pairs books by the first value in descending order using reverse=True?,IMPLEMENTATION,grp_0483
+PRO_0197,i need to pls solve the two pointers problem,PROBLEM_LEVEL,grp_0490
+AMB_0297,Check both of them,AMBIGUOUS,grp_0498
+IMP_0253,Use the and operator to combine the conditions width > 0 and count > 0 in one if statement,IMPLEMENTATION,grp_0498
+EXP_0189,What is the difference between and and & in Python,EXPLANATION,grp_0498
+AMB_0299,Help me with this matrix rotation question thanks,AMBIGUOUS,grp_0500
+PRO_0201,Solve maximum number of balloons in Java,PROBLEM_LEVEL,grp_0500
+EXP_0190,Why is character counting a good fit for maximum number of balloons?,EXPLANATION,grp_0500
+IMP_0257,next add a char variable called c,IMPLEMENTATION,grp_0504
+AMB_0304,Correct the loop in factorial,AMBIGUOUS,grp_0512
+PRO_0204,Write a program to find the pair of elements in an array whose sum is closest to zero,PROBLEM_LEVEL,grp_0514
+EXP_0194,Explain the algorithm to find the pair of elements in an array whose sum is closest to zero,EXPLANATION,grp_0514
+AMB_0306,something is off with the stack logic in display,AMBIGUOUS,grp_0517
+AMB_0314,Add whatever is needed to store the temperatures,AMBIGUOUS,grp_0529
+IMP_0272,can you initialize a double variable named temperature and assign 99.99,IMPLEMENTATION,grp_0529
+PRO_0209,I need a Java program to compute the area of a circle from its radius,PROBLEM_LEVEL,grp_0529
+AMB_0320,Set up something to hold the marks,AMBIGUOUS,grp_0540
+IMP_0278,"In Java, add an empty LinkedList of Integer named marks",IMPLEMENTATION,grp_0540
+PRO_0216,I need a Java program to implement a queue using a linked list,PROBLEM_LEVEL,grp_0540
+EXP_0206,How can I create a linked list in Java,EXPLANATION,grp_0540
+IMP_0279,"Write an if statement that compares index and height with == and prints ""same"" when they match",IMPLEMENTATION,grp_0541
+PRO_0217,"for my assignment, write a program that takes two numbers and tells whether they are equal, greater or smaller",PROBLEM_LEVEL,grp_0541
+AMB_0322,something is off with the edge case in greet asap,AMBIGUOUS,grp_0544
+AMB_0323,just correct the stack logic so the greedy program works,AMBIGUOUS,grp_0544
+AMB_0324,Hold the balances in memory,AMBIGUOUS,grp_0548
+IMP_0283,could you make a double variable named balance and set it to 99.99?,IMPLEMENTATION,grp_0548
+PRO_0221,"for practice, create a program that will calculate simple intreest",PROBLEM_LEVEL,grp_0548
+EXP_0209,How can I declare a double variable in C++,EXPLANATION,grp_0548
+AMB_0331,Sort students,AMBIGUOUS,grp_0561
+IMP_0291,Call sorted on stack with reverse=True and store the result in scores before returning,IMPLEMENTATION,grp_0561
+EXP_0219,Is the Python sort stable?,EXPLANATION,grp_0561
+AMB_0332,"i think the base case is the issue in my array reversal code, improve that",AMBIGUOUS,grp_0562
+PRO_0227,Write a complete Java solution for path with minimum effort using Dijkstra's algorithm,PROBLEM_LEVEL,grp_0567
+EXP_0222,How does Dijkstra's algorithm help in solving path with minimum effort,EXPLANATION,grp_0567
+AMB_0334,Redo the comparison in my tower of hanoi code,AMBIGUOUS,grp_0570
+IMP_0298,Import the math module and use math.sqrt on count,IMPLEMENTATION,grp_0576
+AMB_0341,please get the first few characters,AMBIGUOUS,grp_0583
+IMP_0303,reverse the string city using slicing with [::-1],IMPLEMENTATION,grp_0583
+AMB_0352,something is off with the stack logic in area,AMBIGUOUS,grp_0595
+IMP_0313,"In Python, add a finally block that prints ""done""",IMPLEMENTATION,grp_0596
+EXP_0237,bro how do I raise an exception in Python,EXPLANATION,grp_0596
+AMB_0353,Use a map for the lookup in this file,AMBIGUOUS,grp_0598
+AMB_0356,pls fix the middle index calculation in my solution,AMBIGUOUS,grp_0601
+IMP_0317,Return mid when arr[mid] == target and return -1 after the loop,IMPLEMENTATION,grp_0601
+AMB_0362,Fix the stack logic in my tower of hanoi code,AMBIGUOUS,grp_0618
+AMB_0365,please traverse the tree in order in the ages part,AMBIGUOUS,grp_0624
+AMB_0371,"my heap code has a problem with the output format, clean up it",AMBIGUOUS,grp_0629
+AMB_0372,can you rework the exit condition part of the binary search solution,AMBIGUOUS,grp_0629
+AMB_0378,Set up something to hold the heights,AMBIGUOUS,grp_0638
+IMP_0336,Create an empty object named sam in JavaScript,IMPLEMENTATION,grp_0638
+PRO_0250,pls write a program to store student details in an object and print them,PROBLEM_LEVEL,grp_0638
+EXP_0259,How do you create an object in JavaScript?,EXPLANATION,grp_0638
+AMB_0382,Set up the dp array pls,AMBIGUOUS,grp_0644
+IMP_0341,can you fill dp[i] with dp[i - 1] + dp[i - 2] in a loop from 2 to n,IMPLEMENTATION,grp_0644
+IMP_0345,"In Java, define a String variable named name and set it to an empty string",IMPLEMENTATION,grp_0650
+AMB_0385,Update the visited check so the factorial program works,AMBIGUOUS,grp_0651
+IMP_0347,Declare an int variable named b and initialize it to 1000,IMPLEMENTATION,grp_0653
+AMB_0391,Compare level and sum,AMBIGUOUS,grp_0664
+IMP_0352,Use an if condition to check if n and length are equal thanks,IMPLEMENTATION,grp_0664
+PRO_0263,Solve satisfiability of equality equations in Python,PROBLEM_LEVEL,grp_0668
+EXP_0272,Can you explain the intuition for satisfiability of equality equations?,EXPLANATION,grp_0668
+AMB_0394,Handle the pointer in my matrix roattion code,AMBIGUOUS,grp_0670
+AMB_0395,Improve the time complexity here,AMBIGUOUS,grp_0670
+AMB_0396,add an entry to the dictionary asap,AMBIGUOUS,grp_0675
+IMP_0358,"Add the key ""apple"" with the value 128 to the dictionary scores",IMPLEMENTATION,grp_0675
+PRO_0268,plz write a complete Python solution for set mismatch using index marking,PROBLEM_LEVEL,grp_0681
+EXP_0277,How does index marking help in solving set mismatch?,EXPLANATION,grp_0681
+IMP_0368,next add the element 9 to the ArrayList words using the add method,IMPLEMENTATION,grp_0692
+EXP_0282,How do I add an element to an ArrayList in Java?,EXPLANATION,grp_0692
+AMB_0409,Add an item to the list thanks,AMBIGUOUS,grp_0698
+IMP_0371,Add the element 30 to the ArrayList marks using the add method,IMPLEMENTATION,grp_0698
+PRO_0280,plz write the complete code for the sliding window question,PROBLEM_LEVEL,grp_0704
+AMB_0412,please change the base case here,AMBIGUOUS,grp_0709
+PRO_0282,"pls implement a doubly linked list with insert and delete operations, need the full code",PROBLEM_LEVEL,grp_0710
+EXP_0291,Explain the algorithm to implement a doubly linked list with insert and delete operations,EXPLANATION,grp_0710
+IMP_0379,"Add an else branch that prints ""minor"" after the if check on limit thanks",IMPLEMENTATION,grp_0713
+IMP_0384,Use forEach on queue to print each item,IMPLEMENTATION,grp_0720
+PRO_0286,I want you to find duplicate words in a sentence,PROBLEM_LEVEL,grp_0726
+EXP_0298,What is the logic to find duplicate words in a sentence?,EXPLANATION,grp_0726
+AMB_0422,Make a tree node,AMBIGUOUS,grp_0729
+IMP_0388,Return 0 when root is None as the base case of the recursive function find_average,IMPLEMENTATION,grp_0729
+IMP_0389,"In C++, sort the vector records using sort with a.begin() and a.end() in the orders part",IMPLEMENTATION,grp_0730
+PRO_0289,plz code to find the length of the longest consecutive sequence in an unsorted array in C++,PROBLEM_LEVEL,grp_0731
+EXP_0301,What is the time complexity of the best way to find the length of the longest consecutive sequence in an unsorted array?,EXPLANATION,grp_0731
+AMB_0423,Update the sorting part here,AMBIGUOUS,grp_0732
+PRO_0291,give me complete Java code to detect a cycle in an undirected graph,PROBLEM_LEVEL,grp_0738
+EXP_0304,bro walk me through the idea for how to detect a cycle in an undirected graph,EXPLANATION,grp_0738
+PRO_0293,I want you to clone an undirected graph,PROBLEM_LEVEL,grp_0741
+EXP_0305,What is the logic to clone an undirected graph?,EXPLANATION,grp_0741
+IMP_0399,"Override the method display in the subclass to print ""child""",IMPLEMENTATION,grp_0744
+EXP_0306,"for my exam, what does super() do in Python",EXPLANATION,grp_0744
+IMP_0406,"In C++, define a stack of int called st",IMPLEMENTATION,grp_0755
+PRO_0297,Write a complete C++ program to reverse an array using a stack asap,PROBLEM_LEVEL,grp_0755
+EXP_0310,How do I create a stack in C++?,EXPLANATION,grp_0755
+IMP_0408,Sort the intervals by start time with intervals.sort(key=lambda x: x[0]) in this code,IMPLEMENTATION,grp_0757
+PRO_0307,give me complete Python code to find the maximum sum of a subarray of size k,PROBLEM_LEVEL,grp_0771
+PRO_0308,"i have to serialize and deserialize a binary tree for my lab, give me the full code",PROBLEM_LEVEL,grp_0772
+EXP_0320,What is the logic to serialize and deserialize a binary tree,EXPLANATION,grp_0772
+PRO_0310,need the full Java code for top k frequent words,PROBLEM_LEVEL,grp_0779
+IMP_0420,Build a nested list called fruits using a list comprehension with 3 rows and 3 columns,IMPLEMENTATION,grp_0784
+AMB_0457,Store the usernames somewhere,AMBIGUOUS,grp_0790
+IMP_0424,Add an empty HashMap with String keys and Integer values with the name phonebook,IMPLEMENTATION,grp_0790
+IMP_0426,Declare an empty LinkedList of Integer called marks thx,IMPLEMENTATION,grp_0792
+IMP_0428,"now in Python, add the value 50 to the end of stack with stack.append(50)",IMPLEMENTATION,grp_0799
+AMB_0468,Store the tickets somewhere,AMBIGUOUS,grp_0807
+IMP_0432,Make a bool variable named hasError and set it to true,IMPLEMENTATION,grp_0807
+PRO_0321,Write a program to check whether a number is prime,PROBLEM_LEVEL,grp_0807
+EXP_0335,What is the syntax to declare a bool variable in C++,EXPLANATION,grp_0807
+IMP_0437,Import the math module and use math.sqrt on speed thx,IMPLEMENTATION,grp_0813
+AMB_0473,Create the node for the linked list,AMBIGUOUS,grp_0815
+IMP_0438,Define a class Node with an int field data and a Node field next,IMPLEMENTATION,grp_0815
+EXP_0340,What is a node in a linked list,EXPLANATION,grp_0815
+AMB_0480,hey sort orders here,AMBIGUOUS,grp_0822
+IMP_0442,"In Python, call sorted on values with reverse=True and store the result in orders",IMPLEMENTATION,grp_0822
+PRO_0327,need the full Python code for range sum query mutable,PROBLEM_LEVEL,grp_0828
+EXP_0342,How does a Fenwick tree help in solving range sum query mutable?,EXPLANATION,grp_0828
+PRO_0332,Create a program that can find the longest common subsequence of two strings,PROBLEM_LEVEL,grp_0835
+EXP_0346,What data structure should I use to find the longest common subsequence of two strings?,EXPLANATION,grp_0835
+PRO_0333,"Please create a contact book that supports add, search and delete and give the complete Python code",PROBLEM_LEVEL,grp_0836
+EXP_0347,"hey, what is the logic to create a contact book that supports add, search and delete",EXPLANATION,grp_0836
+AMB_0497,Adjust the comparison here,AMBIGUOUS,grp_0848
+AMB_0498,Update the counter in my queue code,AMBIGUOUS,grp_0848
+AMB_0499,I need a way to keep the marks,AMBIGUOUS,grp_0849
+IMP_0457,"In Python, define an empty tuple with the name marks",IMPLEMENTATION,grp_0849
+PRO_0337,plz create a program that will store coordinates in tuples and find the distance between two points,PROBLEM_LEVEL,grp_0849
+EXP_0352,Can you tell me how to create a tuple in Python,EXPLANATION,grp_0849
+IMP_0460,"just in Java, create an empty Scanner object with the name sc",IMPLEMENTATION,grp_0853
+AMB_0502,"the input handling is wrong, correct it",AMBIGUOUS,grp_0855
+AMB_0503,"i think the array access is the issue in my dynamic programming code, change that",AMBIGUOUS,grp_0855
+IMP_0467,Declare a boolean variable called visited,IMPLEMENTATION,grp_0866
+EXP_0359,How do I declare a boolean variable in Java,EXPLANATION,grp_0866
+IMP_0468,Create a stack of int called sam,IMPLEMENTATION,grp_0867
+AMB_0508,Count backwards,AMBIGUOUS,grp_0868
+IMP_0469,"Write a for loop with range(10, 0, -1) to count down",IMPLEMENTATION,grp_0868
+EXP_0360,What are the three arguments of range in Python?,EXPLANATION,grp_0868
+AMB_0518,"i think the pointer is the issue in my stack code, fix that",AMBIGUOUS,grp_0883
+AMB_0519,"the time complexity is wrong, clean up it",AMBIGUOUS,grp_0883
+AMB_0521,Get a value from the object,AMBIGUOUS,grp_0887
+IMP_0478,Create an empty object named marks and add a property ram with the value 128,IMPLEMENTATION,grp_0887
+AMB_0527,can you print every element?,AMBIGUOUS,grp_0893
+IMP_0481,"just in Java, use an enhanced for loop to iterate over the array arr",IMPLEMENTATION,grp_0893
+AMB_0528,now get the first few elements,AMBIGUOUS,grp_0894
+IMP_0482,Use orders[::-1] to create a reversed copy of orders,IMPLEMENTATION,grp_0894
+AMB_0533,Print the grade based on the marks for the test cases,AMBIGUOUS,grp_0899
+IMP_0485,ok now add an elif branch that handles n equal to 15,IMPLEMENTATION,grp_0899
+PRO_0357,I want you to find the element that appears once when every other element appears twice,PROBLEM_LEVEL,grp_0902
+EXP_0373,Explain the approach to find the element that appears once when every other element appears twice without giving the code,EXPLANATION,grp_0902
+PRO_0359,code to find the minimum number of jumps needed to reach the end of an array in Java,PROBLEM_LEVEL,grp_0907
+EXP_0375,How do I approach this: find the minimum number of jumps needed to reach the end of an array?,EXPLANATION,grp_0907
+AMB_0540,find the height of the tree before returning,AMBIGUOUS,grp_0913
+IMP_0490,"In Python, call the function recursively on root.left and then on root.right",IMPLEMENTATION,grp_0913
+PRO_0364,Solve smallest divisor given a threshold in Python,PROBLEM_LEVEL,grp_0915
+EXP_0380,Can you explain the intuition for smallest divisor given a threshold,EXPLANATION,grp_0915
+IMP_0492,Write a for loop that iterates over students and prints each element before returning,IMPLEMENTATION,grp_0916
+IMP_0496,"pls in Java, define an empty LinkedList of Integer with the name numbers",IMPLEMENTATION,grp_0921
+AMB_0545,Detect the cycle like the previous one,AMBIGUOUS,grp_0927
+IMP_0500,Stop the loop when fast is None or fast.next is None,IMPLEMENTATION,grp_0927
+PRO_0371,"for my assignment, create a program that can remove the nth node from the end of a linked list",PROBLEM_LEVEL,grp_0929
+EXP_0386,"for my exam, explain the approach to remove the nth node from the end of a linked list without giving the code",EXPLANATION,grp_0929
+IMP_0502,"just in Python, remove the whitespace at both ends of sentence using strip in the grades part",IMPLEMENTATION,grp_0933
+PRO_0375,Solve keys and rooms in Python,PROBLEM_LEVEL,grp_0936
+EXP_0391,Can you explain the intuition for keys and rooms,EXPLANATION,grp_0936
+AMB_0549,Get the input,AMBIGUOUS,grp_0939
+IMP_0505,plz use input() to read a line of text into the variable token,IMPLEMENTATION,grp_0939
+PRO_0379,Can you write the full Python solution to count the number of ways to make change for an amount using given coins,PROBLEM_LEVEL,grp_0943
+EXP_0392,bro walk me through the idea for how to count the number of ways to make change for an amount using given coins,EXPLANATION,grp_0943
+IMP_0513,"In Java, write a for loop that runs i from 0 to 30 - 1 and prints i with System.out.println",IMPLEMENTATION,grp_0951
+PRO_0387,Write a program to create a program that schedules CPU processes using round robin thanks,PROBLEM_LEVEL,grp_0959
+AMB_0559,Remove the key in my program pls,AMBIGUOUS,grp_0964
+IMP_0519,"Remove ""apple"" from config with the pop method",IMPLEMENTATION,grp_0964
+IMP_0521,Call the function recursively on root.left and then on root.right at the top thanks,IMPLEMENTATION,grp_0966
+IMP_0524,plz initialize an empty ArrayList of String called ids,IMPLEMENTATION,grp_0970
+PRO_0395,Can you write the full Python solution to create a chat app using websockets in Node.js asap?,PROBLEM_LEVEL,grp_0974
+EXP_0407,"hey, how do I approach this: create a chat app using websockets in Node.js",EXPLANATION,grp_0974
+AMB_0564,Prepare the variables for the roll numbers asap,AMBIGUOUS,grp_0982
+IMP_0532,Declare a string variable named text and assign an empty string,IMPLEMENTATION,grp_0982
+AMB_0567,Use a pointer,AMBIGUOUS,grp_0987
+IMP_0534,Dereference ptr and print the value it points to,IMPLEMENTATION,grp_0987
+IMP_0538,"Find the index of ""id"" in line using the find method",IMPLEMENTATION,grp_0991
+AMB_0574,Loop over the vector,AMBIGUOUS,grp_0998
+IMP_0543,Write a for loop that goes from i = 0 while i < 18 and increments i for the sizes,IMPLEMENTATION,grp_0998
+EXP_0416,What is the difference between ++i and i++ in a C++ loop,EXPLANATION,grp_0998
+AMB_0575,can you look at my linked list assignment?,AMBIGUOUS,grp_0999
+PRO_0405,I want you to implement bottom up merge sort,PROBLEM_LEVEL,grp_0999
+EXP_0417,What is the best way to think about how to implement bottom up merge sort?,EXPLANATION,grp_0999
+IMP_0544,now create a char array called data with 8 elements,IMPLEMENTATION,grp_1000
+EXP_0418,idk why but how to declare a string in C,EXPLANATION,grp_1000
+PRO_0406,can you find the minimum number of deletions to make a string a palindrome,PROBLEM_LEVEL,grp_1003
+EXP_0419,Walk me through the idea for how to find the minimum number of deletions to make a string a palindrome,EXPLANATION,grp_1003
+AMB_0578,Handle the small input,AMBIGUOUS,grp_1005
+IMP_0548,just add an early return of an empty list when prices is empty,IMPLEMENTATION,grp_1005
+IMP_0549,Define a public static method named totalPrice that takes two int parameters temp and total and returns their sum,IMPLEMENTATION,grp_1007
+AMB_0580,Put the larger one at the end,AMBIGUOUS,grp_1009
+IMP_0551,Swap tasks[i] and tasks[j] using tuple assignment,IMPLEMENTATION,grp_1009
+PRO_0407,Write a program to implement bubble sort,PROBLEM_LEVEL,grp_1009
+AMB_0582,I'm stuck on the two sum problem,AMBIGUOUS,grp_1011
+PRO_0408,Please convert a string to title case and give the complete C++ code,PROBLEM_LEVEL,grp_1011
+EXP_0423,What is the logic to convert a string to title case?,EXPLANATION,grp_1011
+PRO_0415,code to rotate an array to the right by k steps in Java,PROBLEM_LEVEL,grp_1027
+EXP_0432,Walk me through the idea for how to rotate an array to the right by k steps,EXPLANATION,grp_1027
+AMB_0591,Set up something to hold the grades,AMBIGUOUS,grp_1028
+IMP_0563,Declare an empty stack of int called history,IMPLEMENTATION,grp_1028
+AMB_0592,Help me with this searching question,AMBIGUOUS,grp_1029
+EXP_0433,sorry if this is dumb but what is the time complexity of the best way to build a rock paper scissors game against the computer,EXPLANATION,grp_1029
+IMP_0568,can you add an int variable named num1?,IMPLEMENTATION,grp_1034
+EXP_0434,bro what is the syntax to declare an integer variable in C++,EXPLANATION,grp_1034
+AMB_0597,Create a structure for the qusetions,AMBIGUOUS,grp_1037
+IMP_0570,ok now make an empty ArrayList of Integer called values,IMPLEMENTATION,grp_1037
+EXP_0436,How can I create an ArrayList of integers in Java?,EXPLANATION,grp_1037
+AMB_0598,Merge the oevrlapping ones,AMBIGUOUS,grp_1038
+IMP_0571,ok now sort the intervals by start time with intervals.sort(key=lambda x: x[0]) before returning,IMPLEMENTATION,grp_1038
+PRO_0417,Can you write the full Java solution to convert a number from any base to any other base?,PROBLEM_LEVEL,grp_1040
+AMB_0600,just keep track of visited nodes,AMBIGUOUS,grp_1044
+IMP_0576,"In Python, push the unvisited neighbors of the current node onto the queue and mark them visited",IMPLEMENTATION,grp_1044
+PRO_0418,Write a program to do BFS on a graph given as an adjacency list,PROBLEM_LEVEL,grp_1044
+IMP_0577,make a variable using let named n and assign zero,IMPLEMENTATION,grp_1045
+PRO_0420,need the full Python code for shortest palindrome,PROBLEM_LEVEL,grp_1052
+PRO_0425,hey need the full Java code for house robber III,PROBLEM_LEVEL,grp_1067
+EXP_0447,Explain the approach for house robber III,EXPLANATION,grp_1067
+AMB_0612,Set up something to hold the countries,AMBIGUOUS,grp_1072
+IMP_0596,"In C++, create a variable called counter and set it to 0",IMPLEMENTATION,grp_1072
+PRO_0428,can you implement an interval tree?,PROBLEM_LEVEL,grp_1074
+EXP_0450,Walk me through the idea for how to implement an interval tree,EXPLANATION,grp_1074
+IMP_0602,please sort the list of pairs prices by the first value in descending order using reverse=True,IMPLEMENTATION,grp_1082
+PRO_0432,Please encode a string using the Caesar cipher and give the complete Java code,PROBLEM_LEVEL,grp_1083
+EXP_0455,quick question: what is the time complexity of the best way to encode a string using the Caesar cipher,EXPLANATION,grp_1083
+IMP_0603,"Declare a string variable called sam with the value ""hello""",IMPLEMENTATION,grp_1084
+PRO_0441,give me complete C++ code to implement a browser history using two stacks,PROBLEM_LEVEL,grp_1099
+EXP_0463,How do I approach this: implement a browser history using two stacks?,EXPLANATION,grp_1099
+PRO_0444,code to watch a directory and print a message when a new file appears in Python,PROBLEM_LEVEL,grp_1105
+EXP_0465,How do I approach this: watch a directroy and print a message when a new file appears?,EXPLANATION,grp_1105
+IMP_0615,can you make an empty LinkedList of Integer called tasks,IMPLEMENTATION,grp_1106
+AMB_0625,Remember the numbers you have seen in this function,AMBIGUOUS,grp_1113
+IMP_0619,Use a hash map called seen to store each number and its index while looping,IMPLEMENTATION,grp_1113
+PRO_0448,Solve the two sum problem,PROBLEM_LEVEL,grp_1113
+EXP_0470,Why does the hash map approach make two sum O(n),EXPLANATION,grp_1113
+IMP_0622,"Write an if-elif-else chain that prints ""A"" when score is at least 90, ""B"" when it is at least 80, and ""C"" otherwise in my program",IMPLEMENTATION,grp_1116
+AMB_0631,just help me with this palindrome question,AMBIGUOUS,grp_1130
+PRO_0458,Can you write the full Java solution to find the first uppercase letter in a string using recursion?,PROBLEM_LEVEL,grp_1130
+EXP_0477,What is the logic to find the first uppercase letter in a string using recursion,EXPLANATION,grp_1130
+PRO_0460,"for practice, can you solve number of connected components in an undirected graph in Python with optimal time complexity",PROBLEM_LEVEL,grp_1135
+EXP_0479,"hey, can you explain the intuition for number of connected components in an undirected graph",EXPLANATION,grp_1135
+PRO_0466,need the full Java code for shortest unsorted continuous subarray,PROBLEM_LEVEL,grp_1148
+EXP_0483,"i'm new to coding, how does a monotonic stack help in solving shortest unsorted continuous subarray",EXPLANATION,grp_1148
+IMP_0648,"In JavaScript, define an array named grades",IMPLEMENTATION,grp_1157
+IMP_0650,Define an empty char array called prices,IMPLEMENTATION,grp_1159
+IMP_0652,Create an int variable named price,IMPLEMENTATION,grp_1163
+PRO_0474,I want you to count the number of consonants in a string,PROBLEM_LEVEL,grp_1166
+EXP_0491,quick question: walk me through the idea for how to count the number of consonants in a string,EXPLANATION,grp_1166
+AMB_0647,Clean up the string before returning,AMBIGUOUS,grp_1170
+IMP_0657,"Replace every ""alice"" in message with ""banana"" using the replace method",IMPLEMENTATION,grp_1170
+AMB_0651,Make this if else shorter for this question,AMBIGUOUS,grp_1178
+IMP_0665,Assign temp using a one line if else expression thx,IMPLEMENTATION,grp_1178
+PRO_0478,code to interleave two strings character by character in C++,PROBLEM_LEVEL,grp_1180
+EXP_0498,Explain the algorithm to interleave two strings character by character,EXPLANATION,grp_1180
+AMB_0652,Make a list,AMBIGUOUS,grp_1181
+IMP_0666,Create a list named sam,IMPLEMENTATION,grp_1181
+IMP_0667,Declare an empty list called numbers,IMPLEMENTATION,grp_1181
+PRO_0479,Write a complete program to sort a list,PROBLEM_LEVEL,grp_1181
+PRO_0480,Can you solve the list problem?,PROBLEM_LEVEL,grp_1181
+EXP_0499,How do I create a list in Python?,EXPLANATION,grp_1181
+AMB_0654,Keep track of the cities,AMBIGUOUS,grp_1184
+IMP_0670,Make an empty queue of int named line in C++,IMPLEMENTATION,grp_1184
+EXP_0500,How can I create a queue in C++,EXPLANATION,grp_1184
+PRO_0482,Create a program that can solve the stock span problem,PROBLEM_LEVEL,grp_1189
+EXP_0504,What data structure should I use to solve the stock span problem,EXPLANATION,grp_1189
+AMB_0661,pls make this a function,AMBIGUOUS,grp_1199
+IMP_0679,Convert the function getMax to an arrow function,IMPLEMENTATION,grp_1199
+EXP_0510,"i'm new to coding, what does this mean inside an arrow function",EXPLANATION,grp_1199
+AMB_0668,Set up the dp array for this question,AMBIGUOUS,grp_1212
+IMP_0693,"pls in Java, initialize an empty String array called numbers",IMPLEMENTATION,grp_1216
+PRO_0491,Write a program to store 50 names in an array and print them in reverse order asap,PROBLEM_LEVEL,grp_1216
+EXP_0516,How can I declare a String array in Java,EXPLANATION,grp_1216
+AMB_0673,hey find the largest while looping in the loop part,AMBIGUOUS,grp_1221
+IMP_0696,"Add a finally block that prints ""done"" asap",IMPLEMENTATION,grp_1223
+EXP_0519,When does the finally block run in Python?,EXPLANATION,grp_1223
+AMB_0674,could you save the output to a file?,AMBIGUOUS,grp_1225
+IMP_0698,Open the file alice.txt in read mode with a with statement and read all its lines into numbers,IMPLEMENTATION,grp_1225
+EXP_0520,Why should I use a with statement when opening a file in Python?,EXPLANATION,grp_1225
+AMB_0675,please save the scores so I can use them later,AMBIGUOUS,grp_1226
+IMP_0699,"could you in Java, make a double variable named radius?",IMPLEMENTATION,grp_1226
+EXP_0521,How can I declare a double variable in Java?,EXPLANATION,grp_1226
+IMP_0700,Add a base case to get_grade that returns 1 when n == 0 in this code,IMPLEMENTATION,grp_1227
+AMB_0678,Delete the first eleemnt,AMBIGUOUS,grp_1232
+IMP_0703,Remove the element at index 0 from cities with the rmeove method in this code asap,IMPLEMENTATION,grp_1232
+EXP_0523,What happens when I call get with an invalid index on an ArrayList?,EXPLANATION,grp_1232
+IMP_0707,"Check whether ""ram"" is in counts using the in operator",IMPLEMENTATION,grp_1238
+PRO_0499,pls solve valid triangle number in Python using sorting and two pointers,PROBLEM_LEVEL,grp_1239
+EXP_0526,Why is sorting and two pointers a good fit for valid triangle number?,EXPLANATION,grp_1239
+AMB_0681,Get rid of 3 from ages,AMBIGUOUS,grp_1243
+IMP_0710,Delete the first occurrence of 20 from numbers using the remove method in my program,IMPLEMENTATION,grp_1243
+AMB_0683,please pick the last item,AMBIGUOUS,grp_1251
+IMP_0717,Access the third element of stack using index 2 and store it in amount in my program,IMPLEMENTATION,grp_1251
+AMB_0685,please swap the elements,AMBIGUOUS,grp_1256
+IMP_0718,could you swap items[i] and items[j] using tuple assignment,IMPLEMENTATION,grp_1256
+IMP_0720,"Find the index of ""java"" in city using the find method in my solution",IMPLEMENTATION,grp_1259
+EXP_0536,idk why but what does find return when the substring is missing in Python,EXPLANATION,grp_1259
+PRO_0509,"for practice, please count the trailing zeros in n factorial and give the complete C++ code",PROBLEM_LEVEL,grp_1260
+EXP_0537,What is the time complexity of the best way to count the trailing zeros in n factorial?,EXPLANATION,grp_1260
+AMB_0687,just do the comparison pass,AMBIGUOUS,grp_1261
+IMP_0721,Use a temporary int variable temp to swap arr[j] and arr[j + 1] when arr[j] > arr[j + 1],IMPLEMENTATION,grp_1261
+EXP_0538,Why does bubble sort need n minus 1 passes,EXPLANATION,grp_1261
+PRO_0510,can you check which required environment variables are missing?,PROBLEM_LEVEL,grp_1263
+EXP_0539,Explain the algorithm to check which required environment variables are missing,EXPLANATION,grp_1263
+AMB_0689,can you save the usernames so I can use them later,AMBIGUOUS,grp_1264
+IMP_0723,Add a Set named visited,IMPLEMENTATION,grp_1264
+PRO_0511,Write a complete JavaScript program to remove duplicates from an array using a Set,PROBLEM_LEVEL,grp_1264
+EXP_0540,How do I create a Set in JavaScript?,EXPLANATION,grp_1264
+AMB_0691,can you look at my binary search assignment thanks?,AMBIGUOUS,grp_1269
+PRO_0514,hey permutation in string leetcode solution in Java,PROBLEM_LEVEL,grp_1269
+EXP_0542,Why is a fixed size sliding window a good fit for permutation in string,EXPLANATION,grp_1269
+AMB_0697,could you need help with searching?,AMBIGUOUS,grp_1276
+PRO_0517,I want you to implement a sparse matrix class,PROBLEM_LEVEL,grp_1276
+EXP_0548,sorry if this is dumb but how do I approach this: implement a sparse matrix class,EXPLANATION,grp_1276
+AMB_0698,make a variable for it in my assignment,AMBIGUOUS,grp_1277
+IMP_0730,"In JavaScript, declare a constant named side using const and assign it 2 pls",IMPLEMENTATION,grp_1277
+PRO_0518,i need to give me the Java solution for LeetCode 132 pattern,PROBLEM_LEVEL,grp_1278
+EXP_0549,How does a monotonic stack help in solving 132 pattern,EXPLANATION,grp_1278
+IMP_0737,Split the string text on spaces using split and store the words in items in this code,IMPLEMENTATION,grp_1287
+AMB_0708,Break the sentence into words,AMBIGUOUS,grp_1295
+IMP_0743,can you split the string token on spaces using split and store the words in stack?,IMPLEMENTATION,grp_1295
+AMB_0710,Make it run until the condition is satisfied,AMBIGUOUS,grp_1298
+AMB_0711,Check the dictionary for price,AMBIGUOUS,grp_1299
+IMP_0745,"write an if statement that tests ""math"" in cart",IMPLEMENTATION,grp_1299
+PRO_0525,"I want you to build a calculator that handles addition, subtraction, multiplication and division",PROBLEM_LEVEL,grp_1303
+EXP_0557,"bro how do I approach this: build a calculator that handles addition, subtraction, multiplication and division",EXPLANATION,grp_1303
+AMB_0715,hold the heights in memory,AMBIGUOUS,grp_1304
+IMP_0749,"In C++, add an empty set of int called sam",IMPLEMENTATION,grp_1304
+EXP_0558,idk why but how do I create a set in C++,EXPLANATION,grp_1304
+AMB_0716,See if the number is even or odd like the previous one,AMBIGUOUS,grp_1307
+IMP_0752,"Write an if statement that checks num1 % 2 == 0 and prints ""even"" in the emails part",IMPLEMENTATION,grp_1307
+PRO_0526,pls write a program to check whether a number is even or odd,PROBLEM_LEVEL,grp_1307
+IMP_0754,please initialize an empty 2D list called items,IMPLEMENTATION,grp_1310
+PRO_0528,Give me the full Python code to read a 6 by 6 matrix and print its transpose,PROBLEM_LEVEL,grp_1310
+PRO_0529,i want you to remove the minimum number of invalid parentheses from a string asap,PROBLEM_LEVEL,grp_1311
+AMB_0717,make a place for the temperatures,AMBIGUOUS,grp_1312
+IMP_0755,Initialize a variable called temperature and set it to 1.5,IMPLEMENTATION,grp_1312
+PRO_0530,Write a program to convert a temperature from Celsius to Fahrenheit,PROBLEM_LEVEL,grp_1312
+EXP_0561,Can you tell me how to declare a float variable in Python?,EXPLANATION,grp_1312
+AMB_0724,pls add whatever is needed to store the words,AMBIGUOUS,grp_1326
+IMP_0763,"can you in Java, define a Scanner object named input?",IMPLEMENTATION,grp_1326
+EXP_0569,Can you tell me how to create a Scanner to read input in Java?,EXPLANATION,grp_1326
+IMP_0764,"please in JavaScript, declare a Set called sam",IMPLEMENTATION,grp_1327
+PRO_0538,Give me the full JavaScript code to remove duplicates from an array using a Set,PROBLEM_LEVEL,grp_1327
+EXP_0570,Can you tell me how to create a Set in JavaScript?,EXPLANATION,grp_1327
+IMP_0765,Wrap the division m / height in a try block and catch ZeroDivisionError,IMPLEMENTATION,grp_1329
+EXP_0572,How does try except work in Python,EXPLANATION,grp_1329
+AMB_0725,I need a way to keep the books,AMBIGUOUS,grp_1330
+IMP_0766,Create an empty vector of string with the name books,IMPLEMENTATION,grp_1330
+PRO_0540,Create a program that will sort a list of names alphabetically,PROBLEM_LEVEL,grp_1330
+AMB_0735,Make a place for the letters,AMBIGUOUS,grp_1349
+IMP_0776,Add an empty unordered_map from string to int with the name sam,IMPLEMENTATION,grp_1349
+EXP_0585,How do you create an unordered_map in C++?,EXPLANATION,grp_1349
+PRO_0555,i need to maximum length of repeated subarray leetcode solution in Python,PROBLEM_LEVEL,grp_1354
+EXP_0590,How does 2D dynamic programming help in solving maximum length of repeated subarray,EXPLANATION,grp_1354
+IMP_0779,Make a 2D int array called grades with 20 elements,IMPLEMENTATION,grp_1356
+PRO_0557,Write a complete Java program to add two 4 by 4 matrices,PROBLEM_LEVEL,grp_1356
+EXP_0591,How do I declare a 2D array in Java?,EXPLANATION,grp_1356
+AMB_0738,Add an item to the array,AMBIGUOUS,grp_1357
+IMP_0780,Use the map method on prices to create a new array with each number doubled in this function,IMPLEMENTATION,grp_1357
+PRO_0558,Write a JavaScript program that removes duplicates from an array,PROBLEM_LEVEL,grp_1357
+AMB_0741,make a place for the tasks,AMBIGUOUS,grp_1363
+IMP_0784,"ok now in Java, add a String variable named word and set it to an empty string",IMPLEMENTATION,grp_1363
+PRO_0563,pls give me the full Java code to read a name and print its length,PROBLEM_LEVEL,grp_1363
+IMP_0785,Declare an empty LinkedList of Integer with the name fruits,IMPLEMENTATION,grp_1364
+PRO_0564,pls create a program that will implement a queue using a linked list,PROBLEM_LEVEL,grp_1364
+EXP_0596,Can you tell me how to create a linked list in Java,EXPLANATION,grp_1364
+AMB_0745,Set up a string,AMBIGUOUS,grp_1371
+IMP_0789,Declare an int variable named m and initialize it to 6 asap,IMPLEMENTATION,grp_1371
+AMB_0748,plz set up something to hold the orders,AMBIGUOUS,grp_1374
+IMP_0792,Declare an int variable named maxVal and assign 1,IMPLEMENTATION,grp_1374
+EXP_0601,How to declare an int variable in Java?,EXPLANATION,grp_1374
+AMB_0751,need help with stack,AMBIGUOUS,grp_1380
+PRO_0572,code to print the left view of a binary tree in Java,PROBLEM_LEVEL,grp_1380
+EXP_0603,What is the time complexity of the best way to print the left view of a binary tree?,EXPLANATION,grp_1380
+AMB_0752,could you add whatever is needed to store the grades,AMBIGUOUS,grp_1381
+IMP_0797,"pls in C++, make an empty vector of int with the name grades",IMPLEMENTATION,grp_1381
+PRO_0573,Give me the full C++ code to read 64 numbers into a vector and print their sum,PROBLEM_LEVEL,grp_1381
+EXP_0604,How do I create a vector of integers in C++?,EXPLANATION,grp_1381
+AMB_0756,could you loop inside a loop,AMBIGUOUS,grp_1385
+IMP_0801,Write a nested for loop with i in range(7) and j in range(5) that pritns i * j,IMPLEMENTATION,grp_1385
+AMB_0760,Do a DFS in the second function,AMBIGUOUS,grp_1391
+IMP_0805,"In Java, write a recursive method dfs(int node) that marks the node visited and calls dfs on each unvisited neighbor",IMPLEMENTATION,grp_1391
+AMB_0763,Add a default for the parameter in my homework code,AMBIGUOUS,grp_1395
+IMP_0809,Change the function helper to take an optional argument named height that defaults to None thx,IMPLEMENTATION,grp_1395
+AMB_0767,need help with prime number,AMBIGUOUS,grp_1402
+PRO_0581,can you give me complete Python code to check whether a password is strong?,PROBLEM_LEVEL,grp_1402
+PRO_0583,Write a complete Java solution for employee free time using a sweep line,PROBLEM_LEVEL,grp_1404
+EXP_0617,Can you explain the intuition for employee free time,EXPLANATION,grp_1404
+IMP_0821,Create a StringBuilder named sb and append the String sentence to it,IMPLEMENTATION,grp_1417
+EXP_0623,What is the difference between StringBuilder and StringBuffer in Java?,EXPLANATION,grp_1417
+AMB_0779,Hold the numbers in memory thx,AMBIGUOUS,grp_1424
+IMP_0825,Create an ArrayList of Integer named numbers,IMPLEMENTATION,grp_1424
+PRO_0594,I need a Java program to store numbers in an ArrayList and remove the even ones,PROBLEM_LEVEL,grp_1424
+EXP_0628,How do I create an ArrayList of integers in Java?,EXPLANATION,grp_1424
+IMP_0827,Use push to add 25 to the end of the array scores asap,IMPLEMENTATION,grp_1426
+EXP_0629,How does filter work in JavaScript?,EXPLANATION,grp_1426
+AMB_0781,Store the salaries somewhere,AMBIGUOUS,grp_1427
+IMP_0828,Make a variable called found and set it to True,IMPLEMENTATION,grp_1427
+PRO_0596,Please find the smallest number divisible by all numbers from 1 to n and give the complete Python code,PROBLEM_LEVEL,grp_1429
+EXP_0631,What is the time complexity of the best way to find the smallest number divisible by all numbers from 1 to n,EXPLANATION,grp_1429
+PRO_0601,Please check whether two strings are isomorphic and give the complete C++ code,PROBLEM_LEVEL,grp_1437
+IMP_0837,"In C++, define an empty stack of int called history asap",IMPLEMENTATION,grp_1446
+PRO_0607,Give me the full C++ code to reevrse an array using a stack,PROBLEM_LEVEL,grp_1446
+EXP_0641,What is the correct way to create a stack in C++?,EXPLANATION,grp_1446
+PRO_0609,i need to give me the Java solution for LeetCode replace words,PROBLEM_LEVEL,grp_1448
+EXP_0643,How does a trie help in solving replace words?,EXPLANATION,grp_1448
+AMB_0789,Make a node class for the linked list in this code thx,AMBIGUOUS,grp_1454
+IMP_0839,Create a variable called dummy as ListNode(0) and set dummy.next to head,IMPLEMENTATION,grp_1454
+AMB_0793,now count how many times each word appears,AMBIGUOUS,grp_1462
+IMP_0843,increase the count for the word java in the unordered_map users using the [] operator in this function,IMPLEMENTATION,grp_1462
+EXP_0652,What happens when I access a missing key with [] in a C++ map,EXPLANATION,grp_1462
+PRO_0620,I want you to write a program that solves the tower of hanoi for n disks,PROBLEM_LEVEL,grp_1466
+EXP_0655,Explain the approach to write a program that solves the tower of hanoi for n disks without giving the code,EXPLANATION,grp_1466
+AMB_0797,Do my list homework,AMBIGUOUS,grp_1468
+PRO_0622,I want you to implement a priority queue,PROBLEM_LEVEL,grp_1468
+EXP_0657,What is the best way to think about how to implement a priority queue,EXPLANATION,grp_1468
+AMB_0798,Prepare the variables for the scores,AMBIGUOUS,grp_1469
+IMP_0847,Make an empty HashSet of Integer named vowels,IMPLEMENTATION,grp_1469
+PRO_0623,I need a Java program to find the unique elements in an array,PROBLEM_LEVEL,grp_1469
+EXP_0658,What is the correct way to cerate a HashSet in Java,EXPLANATION,grp_1469
+PRO_0626,write a Java program to build a bank management system with multiple accounts and transfers,PROBLEM_LEVEL,grp_1472
+EXP_0660,What is the time complexity of the best way to build a bank management system with multiple accounts and transfers?,EXPLANATION,grp_1472
+PRO_0629,"for practice, create a program that can find the majority element in an array",PROBLEM_LEVEL,grp_1476
+EXP_0663,What data structure should I use to find the majority element in an array?,EXPLANATION,grp_1476
+PRO_0643,I want you to find the sum of the diagonals of a sqaure matrix,PROBLEM_LEVEL,grp_1494
+EXP_0677,How do I approach this: find the sum of the diagonals of a square matrix?,EXPLANATION,grp_1494
+IMP_0858,ok now add an empty unordered_map from string to int called prices,IMPLEMENTATION,grp_1497
+EXP_0680,"for my exam, how can I create an unordered_map in C++",EXPLANATION,grp_1497
+PRO_0650,"i have to solve the box stacking problem for my lab, give me the full code",PROBLEM_LEVEL,grp_1512
+EXP_0689,How do I approach this: solve the box stacking problem?,EXPLANATION,grp_1512
+AMB_0826,Make a place for the usernames,AMBIGUOUS,grp_1516
+IMP_0871,"In C++, create a string variable called username",IMPLEMENTATION,grp_1516
+PRO_0661,Please partition a linked list around a value x and give the complete Java code,PROBLEM_LEVEL,grp_1528
+EXP_0698,"for my exam, how do I approach this: partition a linked list around a value x",EXPLANATION,grp_1528
+AMB_0836,plz save the orders so I can use them later,AMBIGUOUS,grp_1539
+IMP_0879,"Define a string variable named text and set it to ""sam""",IMPLEMENTATION,grp_1539
+PRO_0667,pls write a program to print all subsets of an array,PROBLEM_LEVEL,grp_1540
+EXP_0704,Explain the approach to print all subsets of an array without giving the code,EXPLANATION,grp_1540
+PRO_0670,hey can you solve sum of subarray minimums in Java with optimal time complexity,PROBLEM_LEVEL,grp_1544
+EXP_0707,Why is a monotonic stack a good fit for sum of subarray minimums,EXPLANATION,grp_1544
+AMB_0846,Loop through the array in this file,AMBIGUOUS,grp_1558
+IMP_0888,Use an enhanced for loop to iterate over the array fruits,IMPLEMENTATION,grp_1558
+AMB_0850,Save the roll numbers so I can use them later,AMBIGUOUS,grp_1566
+IMP_0892,"next in Python, add an empty dictionary named word_count",IMPLEMENTATION,grp_1566
+AMB_0853,Store the tasks somewhere,AMBIGUOUS,grp_1570
+IMP_0895,now declare a double variable named interest and set it to 3.14,IMPLEMENTATION,grp_1570
+PRO_0698,pls create a program that can reverse the digits of an integer,PROBLEM_LEVEL,grp_1588
+EXP_0738,Explain the approach to reverse the digits of an integer without giving the code,EXPLANATION,grp_1588
+AMB_0864,Store the dates somewhere,AMBIGUOUS,grp_1589
+IMP_0905,plz declare an array called nums,IMPLEMENTATION,grp_1589
+EXP_0739,What is the correct way to create an array in JavaScript,EXPLANATION,grp_1589
+PRO_0703,pls solve remove k digits in Java using a monotonic stack,PROBLEM_LEVEL,grp_1595
+EXP_0745,Why is a monotonic stack a good fit for remove k digits,EXPLANATION,grp_1595
+IMP_0910,Make an empty ArrayList of String called names,IMPLEMENTATION,grp_1599
+PRO_0705,can you write a program to keep a list of names and sort it alphabetically?,PROBLEM_LEVEL,grp_1599
+EXP_0747,sorry if this is dumb but how can I create an ArrayList of srtings in Java,EXPLANATION,grp_1599
+PRO_0719,Write a complete Java solution for count good nodes in binary tree using dfs carrying the maximum so far,PROBLEM_LEVEL,grp_1616
+EXP_0759,Explain the approach for count good nodes in binary tree,EXPLANATION,grp_1616
+IMP_0916,Use two nested loops to print a 200 by 200 grid of stars,IMPLEMENTATION,grp_1620
+PRO_0721,hey write a program to print a pyramid pattern of stars,PROBLEM_LEVEL,grp_1620
+AMB_0877,can you set up a string like the previous one,AMBIGUOUS,grp_1621
+IMP_0917,Declare a char array named title of size 50,IMPLEMENTATION,grp_1621
+AMB_0882,Handle each option in my homework code,AMBIGUOUS,grp_1626
+AMB_0883,hey add up all the numbers in this code,AMBIGUOUS,grp_1627
+IMP_0922,Use the sum function on stack and store the result in y,IMPLEMENTATION,grp_1627
+EXP_0762,"for my exam, how does the sum function work in Python",EXPLANATION,grp_1627
+AMB_0888,need help with even odd,AMBIGUOUS,grp_1634
+PRO_0726,need a full working Python solution to encrypt and decrypt a text file using a simple XOR cipher,PROBLEM_LEVEL,grp_1634
+EXP_0766,How do I approach this: encrypt and decrypt a text file using a simple XOR cipher,EXPLANATION,grp_1634
+IMP_0934,Write a for loop that runs i from 0 to 128 - 1 and prints i with System.out.println thx,IMPLEMENTATION,grp_1648
+EXP_0773,How does the for loop work in Java?,EXPLANATION,grp_1648
+IMP_0935,"In Python, create a boolean variable called has_error with the value False",IMPLEMENTATION,grp_1650
+PRO_0734,Give me the full Python code to check whether a number is positive and store the answer in a flag,PROBLEM_LEVEL,grp_1650
+EXP_0775,How to declare a boolean variable in Python?,EXPLANATION,grp_1650
+PRO_0735,need the full Python code for critical connections in a network,PROBLEM_LEVEL,grp_1651
+EXP_0776,What is the idea behind critical connections in a network?,EXPLANATION,grp_1651
+PRO_0737,"i have to find the next greater element for every element of an array for my lab, give me the full code",PROBLEM_LEVEL,grp_1653
+EXP_0778,What is the best way to think about how to find the next greater element for every element of an array?,EXPLANATION,grp_1653
+IMP_0937,"In JavaScript, define an empty Map with the name students pls",IMPLEMENTATION,grp_1655
+EXP_0780,sorry if this is dumb but can you tell me how to create a Map in JavaScript,EXPLANATION,grp_1655
+PRO_0742,i need to need the full Java code for construct binary tree from inorder and postorder traversal,PROBLEM_LEVEL,grp_1661
+EXP_0784,How does recursion with a hash map help in solving construct binary tree from inorder and postorder traversal?,EXPLANATION,grp_1661
+AMB_0900,plz see whether the key exists in the map in this code,AMBIGUOUS,grp_1664
+IMP_0943,"next in Java, use phonebook.getOrDefault(""java"", 0) to read the value for ""java""",IMPLEMENTATION,grp_1664
+PRO_0744,"for my assignment, write a Java program that counts the frequency of each word using a HashMap",PROBLEM_LEVEL,grp_1664
+EXP_0785,How does a HashMap work in Java,EXPLANATION,grp_1664
+PRO_0746,can you print an inverted half pyramid of numbers,PROBLEM_LEVEL,grp_1669
+EXP_0789,What is the logic to print an inverted half pyramid of numbers,EXPLANATION,grp_1669
+IMP_0947,Sort the list of pairs matrix by the first value in descending order using reverse=True in the temps part,IMPLEMENTATION,grp_1676
+EXP_0795,How do I sort a list of tuples in Python?,EXPLANATION,grp_1676
+PRO_0752,Write a complete Java solution for remove duplicates from sorted array II using two pointers,PROBLEM_LEVEL,grp_1677
+EXP_0796,Can you explain the intuition for remove duplicates from sorted array II,EXPLANATION,grp_1677
+PRO_0755,code to find the peak element in an array in Java,PROBLEM_LEVEL,grp_1680
+EXP_0799,What is the logic to find the peak element in an array?,EXPLANATION,grp_1680
+AMB_0908,hey set up something to hold the passwords,AMBIGUOUS,grp_1682
+IMP_0948,Create a LinkedList of Integer called values,IMPLEMENTATION,grp_1682
+PRO_0757,need the full Python code for flatten nested list iterator,PROBLEM_LEVEL,grp_1683
+PRO_0758,can you print a number pyramid?,PROBLEM_LEVEL,grp_1685
+EXP_0802,Explain the approach to print a number pyramid without giving the code,EXPLANATION,grp_1685
+PRO_0760,Give me the Java solution for LeetCode car pooling pls,PROBLEM_LEVEL,grp_1687
+EXP_0804,Why is a difference array a good fit for car pooling?,EXPLANATION,grp_1687
+IMP_0951,"In C, add an int variable called max_val pls",IMPLEMENTATION,grp_1688
+PRO_0761,hey create a program that will find the sum of two numbers,PROBLEM_LEVEL,grp_1688
+IMP_0956,Use Math.max to store the larger of a and price in marks,IMPLEMENTATION,grp_1698
+AMB_0921,Make a function that swaps them,AMBIGUOUS,grp_1707
+IMP_0963,Define a function named sumList that takes two int references and swaps them using a temporary variable,IMPLEMENTATION,grp_1707
+EXP_0812,What is the difference between pass by value and pass by reference in C++,EXPLANATION,grp_1707
+AMB_0922,Add whatever is needed to store the books,AMBIGUOUS,grp_1708
+IMP_0964,Create an empty HashMap with String keys and Integer values named counts,IMPLEMENTATION,grp_1708
+EXP_0813,"hey, how can I create a HashMap in Java",EXPLANATION,grp_1708
+IMP_0968,"ok now in JavaScript, define a variable using let named age",IMPLEMENTATION,grp_1713
+PRO_0774,I need a JavaScript program to build a counter that increases on every click pls,PROBLEM_LEVEL,grp_1713
+PRO_0775,Write a complete Java solution for assign cookies using greedy sorting,PROBLEM_LEVEL,grp_1715
+EXP_0818,Can you explain the intuition for assign cookies?,EXPLANATION,grp_1715
+PRO_0781,Please write a Spring Boot controller for managing books and give the complete Java code,PROBLEM_LEVEL,grp_1727
+EXP_0826,What is the best way to think about how to write a Spring Boot controller for managing books?,EXPLANATION,grp_1727
+PRO_0785,Solve my calendar I in Python,PROBLEM_LEVEL,grp_1731
+EXP_0828,idk why but how does a sorted list of intervals help in solving my calendar I,EXPLANATION,grp_1731
+AMB_0943,please i'm stuck on the sliding window problem,AMBIGUOUS,grp_1750
+PRO_0796,can you remove duplicates from an unsorted linked list,PROBLEM_LEVEL,grp_1750
+EXP_0838,Explain the approach to remove duplicates from an unsorted linked list without giving the code,EXPLANATION,grp_1750
+AMB_0946,Keep track of the tasks,AMBIGUOUS,grp_1755
+IMP_0992,Define a boolean variable called isEmpty in Java,IMPLEMENTATION,grp_1755
+EXP_0841,Can you tell me how to declare a boolean variable in Java?,EXPLANATION,grp_1755
+AMB_0955,Store the distances somewhere,AMBIGUOUS,grp_1765
+IMP_0999,Declare an int variable called counter pls,IMPLEMENTATION,grp_1765
+AMB_0958,can you print the array in the main part?,AMBIGUOUS,grp_1775
+IMP_1006,Write a for loop that goes from i = 0 to i < 100 and prints a[i] with printf,IMPLEMENTATION,grp_1775
+PRO_0805,Write a C program to find the largest element in an array pls,PROBLEM_LEVEL,grp_1775
+EXP_0853,"hey, why do we need to call free in C",EXPLANATION,grp_1775
+PRO_0809,plz give me the Java solution for LeetCode sliding puzzle,PROBLEM_LEVEL,grp_1783
+EXP_0857,Why is bfs over board states a good fit for sliding puzzle,EXPLANATION,grp_1783
+PRO_0810,Write a complete Python solution for sqrt(x) using binary search,PROBLEM_LEVEL,grp_1786
+EXP_0858,"i'm new to coding, can you explain the intuition for sqrt(x)",EXPLANATION,grp_1786
+AMB_0967,Build the string efficiently,AMBIGUOUS,grp_1792
+IMP_1016,Create a StringBuilder named sb and append the String message to it,IMPLEMENTATION,grp_1792
+EXP_0862,Why is StringBuilder faster than string concatenation in Java?,EXPLANATION,grp_1792
+AMB_0968,I'm stuck on the even odd problem,AMBIGUOUS,grp_1793
+PRO_0814,need the full Python code for string compression,PROBLEM_LEVEL,grp_1793
+EXP_0863,how does two pointers help in solving string compression,EXPLANATION,grp_1793
+PRO_0815,code to find and replace a word in every text file of a folder in C++,PROBLEM_LEVEL,grp_1794
+EXP_0864,quick question: explain the approach to find and replace a word in every text file of a folder without giving the code,EXPLANATION,grp_1794
+AMB_0970,Print each item with its position,AMBIGUOUS,grp_1796
+IMP_1018,Use enumerate to loop over items and print the index and the value,IMPLEMENTATION,grp_1796
+PRO_0817,hey need a full working Java solution to find the inverse of a 3 by 3 matrix,PROBLEM_LEVEL,grp_1798
+EXP_0865,bro walk me through the idea for how to find the inverse of a 3 by 3 matrix,EXPLANATION,grp_1798
+AMB_0975,Help me with this linked list question,AMBIGUOUS,grp_1806
+PRO_0823,plz minimum number of refueling stops leetcode solution in Java,PROBLEM_LEVEL,grp_1806
+EXP_0871,How does a max heap help in solving minimum number of refueling stops,EXPLANATION,grp_1806
+AMB_0976,can you look at my palindrome assignment?,AMBIGUOUS,grp_1809
+PRO_0826,Please write a lexer for a small programming language and give the complete Java code,PROBLEM_LEVEL,grp_1809
+EXP_0874,quick question: how do I approach this: write a lexer for a small programming language,EXPLANATION,grp_1809
+IMP_1025,Initialize an empty 2D list with the name scores,IMPLEMENTATION,grp_1810
+PRO_0827,can you write a complete Python program to read a 7 by 7 matrix and print its transpose?,PROBLEM_LEVEL,grp_1810
+AMB_0986,I'm stuck on the binary search tree problem,AMBIGUOUS,grp_1824
+PRO_0835,pls give me the Java solution for LeetCode design browser history,PROBLEM_LEVEL,grp_1824
+EXP_0881,What is the idea behind design browser history,EXPLANATION,grp_1824
+AMB_0987,Find how many times each letter appears,AMBIGUOUS,grp_1825
+IMP_1036,Create a dictionary called freq and increment freq[ch] for each chaarcter ch in the string str1 before returning,IMPLEMENTATION,grp_1825
+EXP_0882,What does Counter do in Python?,EXPLANATION,grp_1825
+AMB_0988,Hold the grades in memory,AMBIGUOUS,grp_1826
+IMP_1037,Declare an empty list called grades,IMPLEMENTATION,grp_1826
+PRO_0836,Create a program that will store the marks of 1000 students in a list and print their average,PROBLEM_LEVEL,grp_1826
+AMB_0989,I need a way to keep the emails,AMBIGUOUS,grp_1827
+IMP_1038,Initialize an empty stack of int called history,IMPLEMENTATION,grp_1827
+AMB_0996,Make the loop run at least once pls,AMBIGUOUS,grp_1840
+IMP_1044,Use a while loop that runs while limit < 25 and increments limit inside the body,IMPLEMENTATION,grp_1840
+PRO_0844,can you insert a node at a given position in a linked list?,PROBLEM_LEVEL,grp_1842
+EXP_0892,How do I approach this: insert a node at a given position in a linked list?,EXPLANATION,grp_1842
+AMB_0998,Check all the combinations,AMBIGUOUS,grp_1843
+IMP_1046,Add a nested loop with j starting at i + 1 to compare every pair in cities,IMPLEMENTATION,grp_1843
+EXP_0893,How do I reduce a nested loop to a single pass?,EXPLANATION,grp_1843
+PRO_0845,Write a program to implement a segment tree for range sum queries,PROBLEM_LEVEL,grp_1845
+EXP_0894,What is the best way to think about how to implement a segment tree for range sum queries?,EXPLANATION,grp_1845
+PRO_0853,pls write a program to implement bucket sort,PROBLEM_LEVEL,grp_1857
+EXP_0903,Explain the algorithm to implement bucket sort,EXPLANATION,grp_1857
+PRO_0855,give me complete C++ code to check whether a string can be rearranged to form a palindrome,PROBLEM_LEVEL,grp_1861
+IMP_1057,Create a variable called temp and set it to 1,IMPLEMENTATION,grp_1865
+PRO_0857,Create a program that will read two integers and print their sum,PROBLEM_LEVEL,grp_1865
+AMB_1011,Hold the cities in memory,AMBIGUOUS,grp_1870
+IMP_1060,"please in C++, create a string variable named city and set it to an empty string",IMPLEMENTATION,grp_1870
+PRO_0860,Write a complete C++ program to check whether a string is a palindrome,PROBLEM_LEVEL,grp_1870
+EXP_0909,How can I declare a string variable in C++,EXPLANATION,grp_1870
+PRO_0863,can you remove all vowels from a string thx?,PROBLEM_LEVEL,grp_1873
+AMB_1014,Store the value somewhere asap,AMBIGUOUS,grp_1874
+IMP_1062,Declare a variable with let named balance and set it to 4,IMPLEMENTATION,grp_1874
+IMP_1071,"In C++, initialize an empty vector of int called students",IMPLEMENTATION,grp_1889
+PRO_0870,"for my assignment, create a program that will read 7 numbers into a vector and print their sum",PROBLEM_LEVEL,grp_1889
+PRO_0873,"Please implement a randomized set with constant time insert, delete and getRandom and give the complete Python code thx",PROBLEM_LEVEL,grp_1892
+EXP_0919,"How do I approach this: implement a randomized set with constant time insert, delete and getRandom",EXPLANATION,grp_1892
+AMB_1024,Pick a random number,AMBIGUOUS,grp_1893
+IMP_1073,"In Python, import the math module and use math.sqrt on m in my solution",IMPLEMENTATION,grp_1893
+EXP_0920,How do I install a package in Python,EXPLANATION,grp_1893
+IMP_1075,Define a char variable called ch in C,IMPLEMENTATION,grp_1897
+EXP_0922,What is the syntax to declare a char variable in C?,EXPLANATION,grp_1897
+PRO_0880,code to find the center of a star graph in C++,PROBLEM_LEVEL,grp_1905
+EXP_0926,"hey, what data structure should I use to find the center of a star graph",EXPLANATION,grp_1905
+IMP_1080,Make a variable using let called limit,IMPLEMENTATION,grp_1910
+EXP_0930,How do you declare a variable with let in JavaScript?,EXPLANATION,grp_1910
+AMB_1039,now exchange width and num2,AMBIGUOUS,grp_1921
+IMP_1087,Swap total and length using a third variable called temp in the matrix part,IMPLEMENTATION,grp_1921
+PRO_0890,Write a program to swap two numbers entered by the user,PROBLEM_LEVEL,grp_1921
+EXP_0936,"for my exam, how do I swap two variables in Python without a temp variable",EXPLANATION,grp_1921
+IMP_1090,Create an empty array of int called prices,IMPLEMENTATION,grp_1925
+PRO_0894,"for my assignment, write a complete C++ program to find the second largest number in an array",PROBLEM_LEVEL,grp_1925
+AMB_1044,plz don't let it crash,AMBIGUOUS,grp_1929
+IMP_1092,"In Python, add an except ValueError block that prints ""invalid number"" after the int() call",IMPLEMENTATION,grp_1929
+PRO_0897,need the full Python code for number of distinct islands,PROBLEM_LEVEL,grp_1932

@@ -18,8 +18,8 @@ from sklearn.model_selection import StratifiedGroupKFold
 # --------------------------------------------------
 
 DATA_PATH = Path("intent_ml/data/development.csv")
-MODEL_PATH = Path("intent_ml/selected_model.joblib")
-METADATA_PATH = Path("intent_ml/model_metadata.json")
+MODEL_PATH = Path("intent_ml/models/selected_model.joblib")
+METADATA_PATH = Path("intent_ml/models/model_metadata.json")
 
 df = pd.read_csv(DATA_PATH)
 
@@ -178,7 +178,7 @@ metadata = {
         "n_splits": 3,
         "random_state": 42
     },
-    "authorization_threshold": 0.90,
+    "authorization_threshold": 0.85,
     "training_dataset": str(DATA_PATH),
     "training_rows": len(df),
     "unique_groups": int(groups.nunique()),
