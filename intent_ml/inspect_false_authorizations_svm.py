@@ -1,24 +1,34 @@
 
 import pandas as pd
 
-df = pd.read_csv("intent_ml/data/oof_predictions_svm.csv")
-
-false_auth = df[
-    (df["actual_label"] != "IMPLEMENTATION") &
-    (df["predicted_label"] == "IMPLEMENTATION")
-].sort_values(
-    "implementation_probability",
-    ascending=False
+df = pd.read_csv(
+    "intent_ml/data/oof_predictions_svm.csv"
 )
 
-print("\nSVM FALSE AUTHORIZATIONS")
-print("=" * 90)
+for threshold in [0.95, 0.96, 0.98]:
 
-for _, row in false_auth.iterrows():
-    print(f"\nID: {row.get('id', 'N/A')}")
-    print(f"Text: {row['text']}")
-    print(f"Actual: {row['actual_label']}")
-    print(f"Predicted: {row['predicted_label']}")
-    print(f"Implementation probability: {row['implementation_probability']:.6f}")
+    errors = df[
+        (df["predicted_label"] == "IMPLEMENTATION")
+        &
+        (df["implementation_probability"] >= threshold)
+        &
+        (df["actual_label"] != "IMPLEMENTATION")
+    ].sort_values(
+        "implementation_probability",
+        ascending=False
+    )
 
-print("\nTotal false authorizations:", len(false_auth))
+    print("\n" + "=" * 75)
+    print("THRESHOLD:", threshold)
+    print("FALSE AUTHORIZATIONS:", len(errors))
+    print("=" * 75)
+
+    for _, row in errors.iterrows():
+
+        print("\nInstruction:", row["text"])
+        print("Actual:", row["actual_label"])
+        print("Predicted:", row["predicted_label"])
+        print(
+            "Implementation probability:",
+            row["implementation_probability"]
+        )

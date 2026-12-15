@@ -51,3 +51,25 @@ dist/
 # Temporary files
 *.tmp
 *.bak
+
+# Python environments
+venv/
+speech_venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+
+# RealtimeSTT cloned source
+realtimestt-src/
